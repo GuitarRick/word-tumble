@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Barbie's Super Word Tumble</title>
+<meta name="claude:search" content="A word dice game for a phone. Shake a tray of shiny prismatic lettered dice, drag across touching letters to spell words, and beat a three-minute timer. Has grids from 4 by 4 to 10 by 10, four levels, hints, definitions, a board that grows to fill the screen and spins with a two-finger twist, and silver controls on a confetti background. Similar to classic letter-grid word games.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#43207a">
+<meta name="description" content="A word dice game for your phone. Link touching letters, spell words, beat the three-minute timer.">
+<meta property="og:title" content="Barbie's Super Word Tumble">
+<meta property="og:description" content="Link touching letters, spell words, beat the three-minute timer.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Word Tumble">
+<link rel="apple-touch-icon" href="pictures/icon.png">
+<link rel="icon" href="pictures/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&family=Pacifico&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+
+<main id="app">
+  <header>
+    <h1 id="title" aria-label="Barbie's Super Word Tumble"></h1>
+    <button id="growButton" class="silver"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="growIcon" d="M14 10l6-6m-5 0h5v5M10 14l-6 6m5 0H4v-5"/></svg><span id="growText">Grow</span></button>
+    <button id="menuButton" class="silver" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </header>
+
+  <section id="status" class="panel" aria-label="Score and time">
+    <div id="clock" role="timer"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle id="ring" cx="32" cy="32" r="28" pathLength="100"/></svg><b id="clockText">3:00</b></div>
+    <div id="points"><span>Score</span><b id="score">0</b></div>
+    <div id="progress">
+      <p><b id="count">0 words</b><b id="rank"></b></p>
+      <div id="tube" role="progressbar" aria-label="Words found" aria-valuemin="0" aria-valuemax="100"><i></i><u style="left:10%"></u><u style="left:25%"></u><u style="left:50%"></u><u style="left:75%"></u></div>
+      <small id="bonus"></small>
+      <output id="live" aria-hidden="true"></output>
+    </div>
+    <nav aria-label="Change the game"><button id="sizeButton">4 × 4 ▾</button><button id="modeButton">Classic ▾</button><button id="levelButton">Basic ▾</button><button id="pauseButton">Pause</button></nav>
+  </section>
+
+  <section id="board" aria-label="Letter dice"></section>
+
+  <section id="wordRow">
+    <div id="wordBox" class="panel"><button id="clearButton" hidden>Clear</button><output id="word"></output><p id="message" role="status"></p><button id="enterButton" class="main" hidden>Enter</button></div>
+  </section>
+
+  <button id="info" class="panel"></button>
+  <button id="bubble" class="panel" aria-label="Close this" hidden></button>
+
+  <section id="foot">
+    <button id="hintButton" class="silver">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 27C5 27 2 22 4 17 3 11 8 7 13 8c3-6 13-6 16 0 6 0 9 5 7 10 2 5-2 10-8 9-3 4-12 4-16 0Z" fill="#ffd84a"/><circle cx="10" cy="33" r="3" fill="#ffd84a"/><circle cx="5" cy="37.500" r="1.500" fill="#ffd84a"/><path d="M15.500 14.500c.5-6 9.500-5.500 9 .5-.3 3-4.300 3-4.400 6" stroke="#b0125b" stroke-width="3.400"/><circle cx="20" cy="25.300" r="1.200" fill="#b0125b" stroke="#b0125b"/></svg>
+      <span><b>Hint</b><small id="hintNote">first</small></span></button>
+    <button id="wordsButton" class="silver">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25 25l11 11" stroke-width="7"/><path d="M25 25l11 11" stroke="#ff8a3c" stroke-width="3.500"/><circle cx="16.500" cy="16.500" r="13" fill="#9fe6ff"/><path d="M10 17l5 5 9-10" stroke="#128a45" stroke-width="4.200"/></svg>
+      <span><b>Found</b><small id="foundNote">0 words</small></span></button>
+    <button id="dictButton" class="silver">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10C15 5 8 5 3 7v25c5-2 12-2 17 3 5-5 12-5 17-3V7c-5-2-12-2-17 3Z" fill="#8f6bff"/><path d="M20 10C16 7 11 7 6.500 8.500V28c4.500-1 9.500-.5 13.500 3 4-3.500 9-4 13.500-3V8.500C29 7 24 7 20 10Z" fill="#fff6df"/><path d="M20 10v21"/><path d="M9 23l3.500-10L16 23m-6-3h5" stroke="#b0125b"/><path d="M24.500 15.500h5l-5 7h5" stroke="#0b6fa8"/></svg>
+      <span><b>Dictionary</b><small>look up</small></span></button>
+  </section>
+</main>
+
+<div id="veil" hidden></div>
+<div id="sheets">
+  <section class="sheet" id="setup" role="dialog" aria-label="New game" hidden>
+    <h2>New game</h2>
+    <p id="changeNote" class="warn" hidden>Your change needs a fresh board, so this game would end.</p>
+    <h3>Mode</h3><div class="chips" id="modeChips"></div><p id="modeNote" class="note"></p>
+    <h3>Level</h3><div class="chips" id="levelChips"></div><p id="levelNote" class="note"></p>
+    <h3>Grid</h3><div class="chips" id="sizeChips"></div>
+    <div class="pair"><div><h3>Shortest word</h3><div class="chips" id="minChips"></div></div><div><h3>Timer</h3><div class="chips" id="timerChips"></div></div></div>
+    <p id="loading" class="note" role="status">Opening the dictionary…</p>
+    <div class="actions"><button id="cancelSetup" hidden>Cancel</button><button id="playButton" class="main big" disabled>Shake the dice</button></div>
+  </section>
+
+  <section class="sheet" id="menu" role="dialog" aria-label="Menu" hidden>
+    <div class="stack"><button class="main big" data-do="resume">Keep playing</button><button class="big" data-do="new">New game</button><button class="big" data-do="scores">Scores</button><button class="big" data-do="help">How to play</button><button class="big" data-do="end" id="endButton">End this game</button><button class="big" id="shareButton" hidden>Share this game</button><claude-share hidden><button class="big">Share</button></claude-share></div>
+    <div class="pair"><label class="check"><input type="checkbox" id="sound"> Sound</label><label class="check"><input type="checkbox" id="upright"> Keep letters upright</label></div>
+  </section>
+
+  <section class="sheet" id="pause" role="dialog" aria-label="Paused" hidden>
+    <h2 id="pauseTitle">Paused</h2><p id="pauseNote"></p>
+    <div class="stack"><button id="resumeButton" class="main big" data-do="resume">Keep playing</button><button id="pauseNew" class="big" data-do="new">New game</button></div>
+  </section>
+
+  <section class="sheet" id="time" role="dialog" aria-label="Time is up" hidden>
+    <h2 id="timeTitle">Time!</h2><b class="huge" id="timeScore"></b><p id="timeNote"></p>
+    <div class="stack"><button class="main big" id="extendButton">Play another 3 minutes</button><button class="big" id="untimedButton">Turn off the timer and keep going</button><button class="big" data-do="end">End the game</button></div>
+  </section>
+
+  <section class="sheet" id="result" role="dialog" aria-label="Game over" hidden>
+    <h2 id="resultTitle">Game over</h2>
+    <div class="pair"><div><h3 id="resultLabel">Score</h3><b class="huge" id="resultScore"></b></div><div><h3>Words found</h3><b class="huge second" id="resultWords"></b></div></div>
+    <p id="resultNote"></p>
+    <div class="actions"><button id="browseButton" class="big">See every word</button><button class="main big" data-do="new">New game</button></div>
+  </section>
+
+  <section class="sheet" id="scores" role="dialog" aria-label="Best classic scores" hidden>
+    <div class="top"><h2>Best classic scores</h2><button class="main" data-do="close">Close</button></div>
+    <label class="check"><input type="checkbox" id="sameSetup"> Only this mode, level and grid</label>
+    <div id="scoreList"></div>
+  </section>
+
+  <section class="sheet" id="help" role="dialog" aria-label="How to play" hidden>
+    <div class="top"><h2>How to play</h2><button class="main" data-do="close">Close</button></div>
+    <h3>Find words</h3><p>Link letters that touch: up, down, sideways or diagonally. Each die can be used once in a word. The Qu die counts as two letters.</p>
+    <h3>Enter a word</h3><p>Drag your finger across the dice and let go. Or tap them one at a time, then tap the last one again to enter it. Sliding back a die takes it off.</p>
+    <h3>Points</h3><p>3 or 4 letters: 1 &nbsp; 5: 2 &nbsp; 6: 3 &nbsp; 7: 5 &nbsp; 8 or more: 11</p>
+    <h3>Shortest word</h3><p>Three letters on a 4 × 4 grid, and on every grid at Basic level. Bigger grids need four at the other levels.</p>
+    <h3>Grid, mode and level</h3><p>Tap the small buttons under the score to change them, or choose New game in the menu. A change deals a fresh board. If you have already found words, you are asked first.</p>
+    <h3>Modes</h3><p>Classic takes ordinary dictionary words. Rebel also takes slang, proper nouns and curse words.</p>
+    <h3>Time</h3><p>You have three minutes. When they are up your classic score is saved for good. Then play another three minutes, as often as you like, or turn the timer off, or stop. The clock waits while a panel is open.</p>
+    <h3>Progress</h3><p>The tube fills as you find the words your level counts. Words rarer than that are a bonus: they score, but are not part of the total.</p>
+    <h3>Hints</h3><p>Tap Hint to see what the next hint will tell you and what it costs, then take it or cancel. Each hint says more about the same word: where it starts and how long it is, then what it means, then half its path, then the word itself. A word that is shown to you scores nothing.</p>
+    <h3>Spin the board</h3><p>Put two fingers on the board and twist, like turning a knob. It clicks round to the next side. One finger never moves the board.</p>
+    <h3>Grow and shrink</h3><p>Grow makes the board as big as the screen allows. Your word then shows in the score area as you spell it. Shrink brings back the word and definition strips.</p>
+    <h3>Definitions</h3><p>When the board is shrunk, each word you find shows its meaning underneath. Tap it to read more. At any size, tap Found and then a word to see its path and meaning, or look up any other word in the Dictionary.</p>
+    <h3>Stopping for now</h3><p>Just leave. Your board, words, score, hints and time are kept on this phone, and are there when you come back in the same browser.<span id="spareNote"> The page address holds a spare copy of your game, so leave the page open if you can. If you copy that address to someone, they get your board too.</span></p>
+    <h3>On your Home Screen</h3><p>In Safari, tap Share, then Add to Home Screen. The icon may keep its own games and scores, apart from Safari, so pick one place to play.</p>
+    <p><button data-do="credits">Word list, definition credits</button></p>
+  </section>
+
+  <section class="sheet" id="credits" role="dialog" aria-label="Credits" hidden>
+    <div class="top"><h2>Credits</h2><button class="main" data-do="help">Back</button></div><pre id="creditText">Opening…</pre>
+  </section>
+
+  <section class="sheet small" id="hint" role="dialog" aria-label="Hint" hidden>
+    <h2 id="hintTitle"></h2><p id="hintAbout"></p><p id="hintSoFar" class="note"></p>
+    <p id="hintCost"></p>
+    <div class="actions"><button id="hintCancel" class="big" data-do="close">Cancel</button><button id="hintYes" class="main big">Get the hint</button></div>
+  </section>
+
+  <section class="sheet low" id="pick" role="dialog" aria-label="Choose" hidden>
+    <div class="top"><h2 id="pickTitle"></h2><button data-do="close">Cancel</button></div><div class="chips" id="pickChips"></div>
+  </section>
+
+  <section class="sheet low" id="words" role="dialog" aria-label="Found words" hidden>
+    <div class="top"><h2 id="listTitle">Your words</h2><button class="main" data-do="close">Close</button></div>
+    <div class="chips" id="listTabs" hidden></div>
+    <div id="lengths"></div>
+    <p id="listEmpty" class="note"></p><div id="wordList"></div>
+  </section>
+
+  <section class="sheet low" id="dictionary" role="dialog" aria-label="Dictionary" hidden>
+    <div class="top"><h2>Dictionary</h2><button class="main" data-do="close">Close</button></div>
+    <form id="lookup"><input id="lookupBox" type="text" maxlength="30" placeholder="Look up a word" aria-label="Word to look up" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"><button>Define</button></form>
+    <div class="top"><h3 id="defWord"></h3><a id="moreOnline" hidden>More online</a></div>
+    <div id="defText"></div>
+  </section>
+
+</div>
+
+<script src="rules.js"></script>
+<script src="board.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
