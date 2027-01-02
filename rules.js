@@ -27,7 +27,7 @@ class Lexicon {
   }
 
   constructor(text, starts, base) {
-    const room = 700000;
+    const room = 800000;
     this.letter = new Uint8Array(room);
     this.child = new Int32Array(room);
     this.next = new Int32Array(room);
@@ -198,7 +198,10 @@ class Rules {
   /** Three letters on 4x4 and at Basic level; four everywhere else. Players may ask for more, never less. */
   get minLength() { return Math.max(this.size === 4 || this.level === 0 ? 3 : 4, this.extra); }
   get targetTier() { return [35, 50, 60, 70][this.level]; }
-  hintCost(step) { return [[0, 0, 0, 0], [0, 1, 2, 3], [1, 1, 2, 3], [1, 2, 3, 5], [1, 3, 4, 6]][step][this.level]; }
+  /** Words are counted by length, with everything from eight letters up together. */
+  static slot(letters) { return Math.min(letters, 8); }
+  /** Asking for a word of a certain length costs a point more for each letter past four. Slot 0 means any word. */
+  hintCost(step, slot = 0) { return [[0, 0, 0, 0], [0, 1, 2, 3], [1, 1, 2, 3], [1, 2, 3, 5], [1, 3, 4, 6]][step][this.level] + (step === HINT.start ? Math.max(0, slot - 4) : 0); }
   static points(letters) { return letters < 3 ? 0 : letters <= 4 ? 1 : letters === 5 ? 2 : letters === 6 ? 3 : letters === 7 ? 5 : 11; }
 }
 
@@ -260,17 +263,21 @@ class Round {
   }
 
   // ---- Hints: each press says more about the same word, until it is found or shown
-  get nextHint() { return this.hint ? this.hint.step + 1 : [...this.targets].some(t => !this.have.has(t)) ? HINT.start : HINT.none; }
+  missing(slot = 0) { return [...this.targets].filter(t => !this.have.has(t) && (!slot || Rules.slot(this.lexicon.text(t).length) === slot)); }
+  /** What a hint would tell next. Asking for another length than the word being hinted at starts afresh with a new word. */
+  hintFor(slot) { return this.hint && (!slot || slot === Rules.slot(this.hint.text.length)) ? this.hint.step + 1 : this.missing(slot).length ? HINT.start : HINT.none; }
+  get nextHint() { return this.hintFor(0); }
   get nextHintCost() { return this.rules.hintCost(this.nextHint); }
 
-  takeHint() {
-    const step = this.nextHint;
+  /** Takes a hint for any word, or for one of a certain length (see Rules.slot). */
+  takeHint(slot = 0) {
+    const step = this.hintFor(slot);
     if (step === HINT.none) return {};
-    this.hintPoints += this.rules.hintCost(step);
+    this.hintPoints += this.rules.hintCost(step, slot);
     this.hintsUsed++;
     if (step === HINT.start) {
       // Prefer words with a definition to offer, and common ones over rare ones.
-      const left = shuffle([...this.targets].filter(t => !this.have.has(t))).slice(0, 12).sort((a, b) => this.lexicon.tier(a) - this.lexicon.tier(b));
+      const left = shuffle(this.missing(slot)).slice(0, 12).sort((a, b) => this.lexicon.tier(a) - this.lexicon.tier(b));
       const id = left.find(t => this.lexicon.explained(t)) ?? left[0];
       this.hint = { id, step, path: this.playable.get(id), text: this.lexicon.text(id) };
       return { hint: this.hint };

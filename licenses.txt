@@ -1,3 +1,15 @@
+Extra slang and British words: Wiktionary
+=========================================
+About 12,900 words and 15,000 or so short meanings come from the English
+Wiktionary (https://en.wiktionary.org), written by its contributors, through
+the word files of Wiktextract at https://kaikki.org (Tatu Ylonen, LREC 2022).
+Changes: words were picked out, and meanings shortened and reworded.
+Licence: Creative Commons Attribution-ShareAlike 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). This part of the word list
+and its meanings may be shared under the same licence. Each word's page, with
+its authors, is at https://en.wiktionary.org/wiki/ followed by the word.
+
+
 Word lists: SCOWL 2020.12.07
 ===========================
 The collective work is Copyright 2000-2018 by Kevin Atkinson as well
@@ -281,3 +293,32 @@ advertising or publicity pertaining to distribution of the software
 and/or database.  Title to copyright in this software, database and  
 any associated documentation shall at all times remain with  
 Princeton University and LICENSEE agrees to preserve same.
+
+
+Pit bull puppy photos: Pexels
+=============================
+Used under the Pexels License (https://www.pexels.com/license/).
+Photo numbers: 4436390, 5214405, 6662720, 6662721, 9181978, 9182005,
+11957690, 14724254, 16272489, 23351088, 28367577, 33338377.
+Each can be seen at https://www.pexels.com/photo/ followed by its number.
+Pine forest photo: number 15613278, same licence.
+Magens Bay from the water: number 7054604, same licence, colours brightened.
+Reef film: https://www.pexels.com/video/8452650/ by Ekachai Lojanaphiwat,
+same licence.
+
+
+Virgin Islands beach photos: Unsplash
+=====================================
+Used under the Unsplash License (https://unsplash.com/license). Each can be
+seen at https://unsplash.com/photos/ followed by its code.
+Magens Bay from above: Island Guides, 3GChTfD4Pgs.
+Beach with black rocks: Candice Brown, iBjow4JiQpU.
+Magens Bay from the sand: Toni Osmundson, 0QX5HgxjyHQ, colours brightened.
+Trunk Bay: Josh Duncan, nRZoLSr0mEE.
+
+
+Mushroom logo: Trippen Entertainment, Reno
+==========================================
+The Trippen Entertainment name, logo and mushrooms belong to Trippen
+Entertainment (https://trippenentertainment.com) and are used with their
+permission.

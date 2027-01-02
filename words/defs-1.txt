@@ -1,8 +1,161 @@
+amorrow	s|dialect: alternative form of tomorrow
+amort	a|utterly cast down
+amortisation	n|the reduction of the value of an asset by prorating its cost over a period of years	n|payment of an obligation in a series of installments or transfers
+amortise	v|liquidate gradually
+amortization	n|the reduction of the value of an asset by prorating its cost over a period of years	n|payment of an obligation in a series of installments or transfers
+amortize	v|liquidate gradually
+amos	n|a Hebrew shepherd and minor prophet	n|an Old Testament book telling Amos's prophecies
+amount	n|a quantity of money; "he borrowed a large sum"; "the amount he had in cash was insufficient"	n|the relative magnitude of something with reference to a criterion; "an adequate amount of food for four people"	n|how much there is or how many there are of something that you can quantify	v|be tantamount or equivalent to; "Her action amounted to a rebellion"	v|add up in number or quantity; "The bills amounted to $2,000"; "The bill came to $2,000"	v|develop into; "This idea will never amount to anything"; "nothing came of his grandiose plans"
+amour	n|a usually secretive or illicit sexual relationship
+amoxicillin	n|an antibiotic; a semisynthetic oral penicillin (trade names Amoxil and Larotid and Polymox and Trimox and Augmentin) used to treat bacterial infections
+amp	n|the basic unit of electric current adopted under the Systeme International d'Unites; "a typical household circuit carries 15 to 50 amps"
+ampassy	s|dialect: synonym of ampersand
+amperage	n|the strength of an electrical current measured in amperes
+ampere	n|a former unit of electric current (slightly smaller than the SI ampere)	n|the basic unit of electric current adopted under the Systeme International d'Unites; "a typical household circuit carries 15 to 50 amps"
+ampersand	n|a punctuation mark (&) used to represent conjunction (and)
+ampery	s|British dialect: Covered with pimples; also Weak; unhealthy; beginning to decay
+amphetamine	n|a central nervous system stimulant that increases energy and decreases appetite; used to treat narcolepsy and some forms of depression
+amphibia	n|the class of vertebrates that live on land but breed in water; frogs; toads; newts; salamanders; caecilians
+amphibian	n|a flat-bottomed motor vehicle that can travel on land or water	n|an airplane designed to take off and land on water	n|cold-blooded vertebrate typically living on land but breeding in water; aquatic larvae undergo metamorphosis into adult form	a|relating to or characteristic of animals of the class Amphibia
+amphibiotic	a|having an aquatic early or larval form and a terrestrial adult form
+amphibious	a|relating to or characteristic of animals of the class Amphibia	a|operating or living on land and in water; "amphibious vehicles"; "amphibious operations"; "amphibious troops"; "frogs are amphibious animals"
+amphibole	n|a mineral or mineral variety belonging to the amphibole group
+amphibolite	n|a metamorphic rock composed chiefly of amphibole and plagioclase
+amphibology	n|an ambiguous grammatical construction; e.g., `they are flying planes' can mean either that someone is flying planes or that something is flying planes
+amphiboly	n|an ambiguous grammatical construction; e.g., `they are flying planes' can mean either that someone is flying planes or that something is flying planes
+amphibrach	n|a metrical unit with unstressed-stressed-unstressed syllables (e.g., `remember')
+amphictyony	n|an association of neighboring states or tribes in ancient Greece; established originally to defend a common religious center
+amphidiploid	n|(genetics) an organism or cell having a diploid set of chromosomes from each parent
+amphidiploidy	n|the condition of being amphidiploid
+amphigory	n|nonsensical writing (usually verse)
+amphimixis	n|reproduction involving the union or fusion of a male and a female gamete	n|union of sperm and egg in sexual reproduction
+amphimorpho	s|slang: a fictional open species of extraterrestrial shapeshifter, with a long mammalian body and ears, and four or six limbs
+amphioxus	n|small translucent lancet-shaped burrowing marine animal; primitive forerunner of the vertebrates
+amphipod	n|a kind of malacostracan crustacean
+amphiprostyle	a|marked by columniation having free columns in porticoes either at both ends or at both sides of a structure
+amphiprotic	a|having characteristics of both an acid and a base and capable of reacting as either
+amphisbaena	n|(classical mythology) a serpent with a head at each end of its body
+amphistylar	a|having columns either at both ends or at both sides	a|marked by columniation having free columns in porticoes either at both ends or at both sides of a structure
+amphitheater	n|a sloping gallery with seats for spectators (as in an operating room or theater)	n|an oval large stadium with tiers of seats; an arena in which contests and spectacles are held
+amphitheatre	n|a sloping gallery with seats for spectators (as in an operating room or theater)	n|an oval large stadium with tiers of seats; an arena in which contests and spectacles are held
+amphitheatric	a|of or related to an amphitheater
+amphitheatrical	a|of or related to an amphitheater
+amphitropous	a|(of a plant ovule) partly inverted; turned back 90 degrees on its stalk
+amphora	n|an ancient jar with two handles and a narrow neck; used to hold oil or wine
+amphoric	a|the sound heard in auscultation resembling the hollow sound made by blowing across the mouth of a bottle; "amphoric breathing indicates a cavity in the lung"
+amphoteric	a|having characteristics of both an acid and a base and capable of reacting as either
+ampicillin	n|semisynthetic penicillin (trade names Principen and Polycillin and SK-Ampicillin)
+ample	a|more than enough in size or scope or capacity; "had ample food for the party"; "an ample supply"	a|affording an abundant supply; "had ample food for the party"; "copious provisions"; "food is plentiful"; "a plenteous grape harvest"; "a rich supply"	a|fairly large in size; "a sizable fortune"; "an ample waistline"; "of ample proportions"
+ampleness	n|the property of being more than sufficient; comfortable sufficiency; "the ampleness of her servings more than satisfied his hunger"	n|the property of impressive largeness in size; "he admired the ampleness of its proportions"
+amplification	n|addition of extra material or illustration or clarifying detail; "a few remarks added in amplification and defense"; "an elaboration of the sketch followed"	n|the amount of increase in signal power or voltage or current expressed as the ratio of output to input	n|(electronics) the act of increasing voltage or power or current
+amplifier	n|electronic equipment that increases strength of signals passing through it
+amplify	v|increase in size, volume or significance; "Her terror was magnified in her mind"	v|to enlarge beyond bounds or the truth; "tended to romanticize and exaggerate this `gracious Old South' imagery"	v|exaggerate or make bigger; "The charges were inflated"
+amplitude	n|(physics) the maximum displacement of a periodic wave	n|the property of copious abundance	n|greatness of magnitude
+amply	r|to an ample degree or in an ample manner; "these voices were amply represented"; "we benefited richly"	r|sufficiently; more than adequately; "the evidence amply (or fully) confirms our suspicions"; "they were fully (or amply) fed"
+ampoule	n|a small bottle that contains a drug (especially a sealed sterile container for injection by needle)
+ampul	n|a small bottle that contains a drug (especially a sealed sterile container for injection by needle)
+ampule	n|a small bottle that contains a drug (especially a sealed sterile container for injection by needle)
+ampulla	n|the dilated portion of a canal or duct especially of the semicircular canals of the ear	n|a flask that has two handles; used by Romans for wines or oils
+ampullar	a|of or related to an ampulla
+ampullary	a|of or related to an ampulla
+amputate	v|remove surgically; "amputate limbs"
+amputation	n|a condition of disability resulting from the loss of one or more limbs	n|a surgical removal of all or part of a limb
+amputator	n|a surgeon who removes part or all of a limb
+amputee	n|someone who has had a limb removed by amputation
+amsterdam	n|an industrial center and the nominal capital of the Netherlands; center of the diamond-cutting industry; seat of an important stock exchange; known for its canals and art museum
+amuck	a|wildly frenzied and out of control; "the soldier was completely amuck"; "berserk with grief"; "a berserk worker smashing windows"	r|wildly; without self-control; "when the restaurant caught fire the patrons ran amuck, blocking the exit"	r|in a murderous frenzy; "rioters running amuck and throwing sticks and bottles and stones"
+amulet	n|a trinket or piece of jewelry usually hung about the neck and thought to be a magical protection against evil or disease
+amundsen	n|Norwegian explorer who was the first to traverse the Northwest Passage and in 1911 the first to reach the South Pole (1872-1928)
+amur	n|an Asian river between China and Russia; flows into the Sea of Okhotsk
+amuse	v|occupy in an agreeable, entertaining or pleasant fashion; "The play amused the ladies"	v|make (somebody) laugh; "The clown amused the children"
+amused	a|pleasantly occupied; "We are not amused" -Queen Victoria
+amusement	n|a feeling of delight at being entertained	n|an activity that is diverting and that holds the attention
+amusing	a|providing enjoyment; pleasantly entertaining; "an amusing speaker"; "a diverting story"	a|arousing or provoking laughter; "an amusing film with a steady stream of pranks and pratfalls"; "an amusing fellow"; "a comic hat"; "a comical look of surprise"; "funny stories that made everybody laugh"; "a very funny writer"; "it would have been laughable if it hadn't hurt so much"; "a mirthful experience"; "risible courtroom antics"
+amusingly	r|in an entertaining and amusing manner; "Hollywood has grown too sophisticated to turn out anything really amusingly bad these days"
+amusive	a|providing enjoyment; pleasantly entertaining; "an amusing speaker"; "a diverting story"
+amygdala	n|an almond-shaped neural structure in the anterior part of the temporal lobe of the cerebrum; intimately connected with the hypothalamus and the hippocampus and the cingulate gyrus; as part of the limbic system it plays an important role in motivation and emotional behavior
+amygdalin	n|a bitter cyanogenic glucoside extracted from the seeds of apricots and plums and bitter almonds
+amygdaline	a|related to or resembling an almond
+amygdaloid	n|volcanic rock in which rounded cavities formed by expanding gas have subsequently become filled with mineral deposits	a|shaped like an almond
+amygdaloidal	a|shaped like an almond
+amyl	n|a hydrocarbon radical that occurs in many organic compounds
+amylaceous	a|resembling starch
+amylase	n|any of a group of proteins found in saliva and pancreatic juice and parts of plants; help convert starch to sugar
+amyloid	n|a non-nitrogenous food substance consisting chiefly of starch; any substance resembling starch	n|(pathology) a waxy translucent complex protein resembling starch that results from degeneration of tissue	a|resembling starch
+amyloidal	a|resembling starch
+amyloidosis	n|a disorder characterized by deposit of amyloid in organs or tissues; often secondary to chronic rheumatoid arthritis or tuberculosis or multiple myeloma
+amylolysis	n|conversion of starch to sugar
+amylolytic	a|of or related to the process of amylolysis
+amylum	n|a complex carbohydrate found chiefly in seeds, fruits, tubers, roots and stem pith of plants, notably in corn, potatoes, wheat, and rice; an important foodstuff and used otherwise especially in adhesives and as fillers and stiffeners for paper and textiles
+amyotonia	n|lack of normal muscular tension or tonus
+amyotrophy	n|progressive wasting of muscle tissues
+ana	n|a collection of anecdotes about a person or place
+anabatic	a|of an air current or wind; rising especially up a slope; "an anabatic wind"
+anabiosis	n|suspended animation in organisms during periods of extreme drought from which they revive when moisture returns
+anabiotic	a|of or related to the state of anabiosis
+anabolic	a|of or related to the synthetic phase of metabolism	a|characterized by or promoting constructive metabolism; "some athletes take anabolic steroids to increase muscle size temporarily"
+anabolism	n|the synthesis in living organisms of more complex substances (e.g., living tissue) from simpler ones together with the storage of energy
+anachronic	a|chronologically misplaced; "English public schools are anachronistic"
+anachronism	n|something located at a time when it could not have existed or occurred	n|an artifact that belongs to another time	n|a person who seems to be displaced in time; who belongs to another age
+anachronistic	a|chronologically misplaced; "English public schools are anachronistic"
+anachronistically	r|in an anachronistic manner; "let's look at this phenomenon anachronistically"
+anachronous	a|chronologically misplaced; "English public schools are anachronistic"
+anaclinal	a|of valleys and rivers; progressing in a direction opposite to the dip in surrounding rock strata
+anaclisis	n|(psychoanalysis) relationship marked by strong dependence on others; especially a libidinal attachment to e.g. a parental figure
+anaclitic	a|of or related to relationships that are characterized by the strong dependence of one person on another
+anacoluthia	n|an abrupt change within a sentence from one syntactic structure to another
+anacoluthic	a|of or related to syntactic inconsistencies of the sort known as anacoluthons
+anacoluthon	n|an abrupt change within a sentence from one syntactic structure to another
+anaconda	n|large arboreal boa of tropical South America
+anadiplosis	n|repetition of the final words of a sentence or line at the beginning of the next
+anadromous	a|migrating from the sea to fresh water to spawn
+anaemia	n|a lack of vitality	n|a deficiency of red blood cells
+anaemic	a|relating to anemia or suffering from anemia	a|lacking vigor or energy; "an anemic attempt to hit the baseball"
+anaerobe	n|an organism (especially a bacterium) that does not require air or free oxygen to live
+anaerobic	a|living or active in the absence of free oxygen; "anaerobic bacteria"	a|not aerobic; "isometric exercises are anaerobic"
+anaerobiotic	a|living or active in the absence of free oxygen; "anaerobic bacteria"
+anaesthesia	n|loss of bodily sensation with or without loss of consciousness
+anaesthesiology	s|British: alternative spelling of anesthesiology
+anaesthetic	n|a drug that causes temporary loss of bodily sensations	a|relating to or producing insensibility	a|characterized by insensibility; "the young girls are in a state of possession--blind and deaf and anesthetic"; "an anesthetic state"
+anaesthetise	v|administer an anesthetic drug to; "The patient must be anesthetized before the operation"; "anesthetize the gum before extracting the teeth"
+anaesthetist	n|a specialist who administers an anesthetic to a patient before he is treated
+anaesthetize	v|administer an anesthetic drug to; "The patient must be anesthetized before the operation"; "anesthetize the gum before extracting the teeth"
+anaglyph	n|moving or still pictures in contrasting colors that appear three-dimensional when superimposed	n|anything carved in low relief
+anaglyphic	a|related to anaglyphs or anaglyphy
+anaglyptic	a|related to anaglyphs or anaglyphy
+anagoge	n|a mystical or allegorical interpretation (especially of Scripture)
+anagogic	a|based on or exemplifying anagoge
+anagogical	a|based on or exemplifying anagoge
+anagram	n|a word or phrase spelled by rearranging the letters of another word or phrase	v|read letters out of order to discover a hidden meaning
+anagrammatic	a|related to anagrams or containing or making an anagram
+anagrammatical	a|related to anagrams or containing or making an anagram
+anagrammatise	v|read letters out of order to discover a hidden meaning
+anagrammatize	v|read letters out of order to discover a hidden meaning
+anagrams	n|a game whose object is to form words from a group of randomly chosen letters
+anaheim	n|a city in southern California (southeast of Los Angeles); site of Disneyland
+anal	a|of or related to the anus; "anal thermometer"	a|a stage in psychosexual development when the child's interest is concentrated on the anal region; fixation at this stage is said to result in orderliness, meanness, stubbornness, compulsiveness, etc.
+analecta	n|a collection of excerpts from a literary work
+analects	n|a collection of excerpts from a literary work
+analeptic	n|a medication used as a stimulant to the central nervous system	a|stimulating the central nervous system; "an analeptic drug stimulates the central nervous system"
+analgesia	n|absence of the sense of pain without loss of consciousness
+analgesic	n|a medicine used to relieve pain	a|capable of relieving pain; "the anodyne properties of certain drugs"; "an analgesic effect"
+analgetic	a|capable of relieving pain; "the anodyne properties of certain drugs"; "an analgesic effect"
+analog	n|something having the property of being analogous to something else	a|of a circuit or device having an output that is proportional to the input; "analogue device"; "linear amplifier"
+analogical	a|expressing, composed of, or based on an analogy; "the analogical use of a metaphor"
+analogise	v|make an analogy
+analogist	n|someone who looks for analogies or who reasons by analogy
+analogize	v|make an analogy
+analogous	a|similar or equivalent in some respects though otherwise dissimilar; "brains and computers are often considered analogous"; "salmon roe is marketed as analogous to caviar"	a|corresponding in function but not in evolutionary origin; "the wings of a bee and those of a hummingbird are analogous"
+analogously	r|in an analogous manner; "analogously, we have a variable"
+analogue	n|something having the property of being analogous to something else	a|of a circuit or device having an output that is proportional to the input; "analogue device"; "linear amplifier"
+analogy	n|an inference that if things agree in some respects they probably agree in others	n|drawing a comparison in order to show a similarity in some respect; "the operation of a computer presents and interesting analogy to the working of the brain"; "the models show by analogy how matter is built up"	n|the religious belief that between creature and creator no similarity can be found so great but that the dissimilarity is always greater; any analogy between God and humans will always be inadequate
 analphabet	n|an illiterate person who does not know the alphabet
 analphabetic	n|an illiterate person who does not know the alphabet	a|relating to or expressed by a writing system that is not alphabetic	a|not alphabetic; "an analphabetic arrangement of letters"; "Jesperson's system of phonetic transcription is analphabetic"	a|having little acquaintance with writing; "special tutorials to assist the unlettered sector of society"
 analphabetism	n|an inability to read
+analysable	s|British: alternative spelling of analyzable
 analysand	n|a person undergoing psychoanalysis
 analyse	v|consider in detail and subject to an analysis in order to discover essential features or meaning; "analyze a sonnet by Shakespeare"; "analyze the evidence in a criminal trial"; "analyze your real motives"	v|break down into components or essential features; "analyze today's financial market"	v|make a mathematical, chemical, or grammatical analysis of; break down into components or essential features; "analyze a specimen"; "analyze a sentence"; "analyze a chemical compound"
+analyser	n|an instrument that performs analyses
 analysis	n|an investigation of the component parts of a whole and their relations in making up the whole	n|the abstract separation of a whole into its constituent parts in order to study the parts and their relations	n|a form of literary criticism in which the structure of a piece of writing is analyzed
 analyst	n|someone who is skilled at analyzing data	n|an expert who studies financial data (on credit or securities or sales or financial patterns etc.) and recommends appropriate business actions	n|a licensed practitioner of psychoanalysis
 analytic	a|using or subjected to a methodology using algebra and calculus; "analytic statics"	a|using or skilled in using analysis (i.e., separating a whole--intellectual or substantial--into its elemental parts or basic principles); "an analytic experiment"; "an analytic approach"; "a keenly analytic man"; "analytical reasoning"; "an analytical mind"	a|expressing a grammatical category by using two or more words rather than inflection
@@ -20,6 +173,7 @@ anamorphism	n|the evolution of one type of organism from another by a long serie
 anamorphosis	n|the evolution of one type of organism from another by a long series of gradual changes	n|a distorted projection or perspective; especially an image distorted in such a way that it becomes visible only when viewed in a special manner
 ananas	n|large sweet fleshy tropical fruit with a terminal tuft of stiff leaves; widely cultivated
 ananias	n|a habitual liar (after a New Testament character who was struck dead for lying)
+anapaest	n|a metrical unit with unstressed-unstressed-stressed syllables
 anapest	n|a metrical unit with unstressed-unstressed-stressed syllables
 anapestic	a|(of a metric foot) characterized by two short syllables followed by a long one
 anaphase	n|the stage of meiosis or mitosis when chromosomes move toward opposite ends of the nuclear spindle
@@ -53,6 +207,8 @@ anastomosis	n|a natural or surgical joining of parts or branches of tubular stru
 anastomotic	a|of or relating to or exhibiting anastomosis
 anastrophe	n|the reversal of the normal order of words
 anathema	n|a detested person; "he is an anathema to me"	n|a formal ecclesiastical curse accompanied by excommunication
+anathematisation	n|the formal act of pronouncing (someone or something) accursed
+anathematise	v|curse or declare to be evil or anathema or threaten with divine punishment
 anathematization	n|the formal act of pronouncing (someone or something) accursed
 anathematize	v|curse or declare to be evil or anathema or threaten with divine punishment
 anatolia	n|a peninsula in southwestern Asia that forms the Asian part of Turkey
@@ -60,11 +216,13 @@ anatolian	n|an extinct branch of the Indo-European family of languages known fro
 anatomic	a|of or relating to the structure of the body; "anatomical features"	a|of or relating to the branch of morphology that studies the structure of organisms; "anatomical research"
 anatomical	n|an expression that relates to anatomy	a|of or relating to the structure of the body; "anatomical features"	a|of or relating to the branch of morphology that studies the structure of organisms; "anatomical research"
 anatomically	r|with respect to anatomy; "anatomically correct"
+anatomise	v|dissect in order to analyze; "anatomize the bodies of the victims of this strange disease"
 anatomist	n|an expert in anatomy
 anatomize	v|dissect in order to analyze; "anatomize the bodies of the victims of this strange disease"	v|analyze down to the smallest detail; "This writer anatomized the depth of human behavior"
 anatomy	n|the branch of morphology that deals with the structure of animals	n|alternative names for the body of a human being; "Leonardo studied the human body"; "he has a strong physique"; "the spirit is willing but the flesh is weak"	n|a detailed analysis; "he studied the anatomy of crimes"
 anatoxin	n|a bacterial toxin that has been weakened until it is no longer toxic but is strong enough to induce the formation of antibodies and immunity to the specific disease caused by the toxin; "diphtheria toxoid"
 anatropous	a|(of a plant ovule) completely inverted; turned back 180 degrees on its stalk
+anaw	s|Scots: and all; as well
 anaxagoras	n|a presocratic Athenian philosopher who maintained that everything is composed of very small particles that were arranged by some eternal intelligence (500-428 BC)
 ancestor	n|someone from whom you are descended (but usually more remote than a grandparent)
 ancestral	a|inherited or inheritable by established rules (usually legal rules) of descent; "ancestral home"; "ancestral lore"; "hereditary monarchy"; "patrimonial estate"; "transmissible tradition"	a|of or belonging to or inherited from an ancestor
@@ -84,11 +242,13 @@ anciently	r|in ancient times; long ago; "a concern with what may have happened a
 ancientness	n|extreme oldness
 ancients	n|people who lived in times long past (especially during the historical period before the fall of the Roman Empire in western Europe)
 ancillary	a|furnishing added support; "an ancillary pump"; "an adjuvant discipline to forms of mysticism"; "The mind and emotions are auxiliary to each other"
+and	s|British dialect: Breath; also Sea smoke; steam fog
 andalusia	n|a region in southern Spain on the Atlantic and the Mediterranean; formerly a center of Moorish civilization
 andalusian	a|in or relating to Andalusia
 andante	n|a moderately slow tempo (a walking pace)	n|a musical composition or musical passage to be performed moderately slow	a|(of tempo) moderately slow	r|at a moderately slow tempo; "this passage must be played andante"
 andantino	a|(of tempo) moderately fast
 andean	a|relating to the Andes and their inhabitants
+andele	s|American slang: hurry up; come on; get a move on
 andersen	n|a Danish author remembered for his fairy stories (1805-1875)
 anderson	n|United States author whose works were frequently autobiographical (1876-1941)	n|United States physicist who studied the electronic structure of magnetic and disordered systems (1923-)	n|United States dramatist (1888-1959)
 andes	n|a mountain range in South America running 5000 miles along the Pacific coast
@@ -104,13 +264,16 @@ androgen	n|male sex hormone that is produced in the testes and responsible for t
 androgenesis	n|male parthenogenesis in which the embryo contains only paternal chromosomes due to the failure of the egg nucleus to participate in fertilization
 androgenetic	a|of or related to androgenesis
 androgenic	a|of or related to the male hormone androgen
+androgenise	s|British: Non-Oxford British English standard spelling of androgenize
 androgenous	a|of or related to androgenesis
 androgyne	n|one having both male and female sexual characteristics and organs; at birth an unambiguous assignment of male or female cannot be made
+androgynise	s|British: Non-Oxford British English standard spelling of androgynize
 androgynous	a|relating to or exhibiting both female and male sex organs but with a predominantly female appearance	a|having both male and female characteristics
 androgyny	n|showing characteristics of both sexes
 android	n|an automaton that resembles a human being
 andromeda	n|broad-leaved evergreen Asiatic shrub with glossy leaves and drooping clusters of white flowers	n|any of several shrubs of the genus Andromeda having leathery leaves and clusters of small flowers
 androsterone	n|an androgenic hormone that is less active than testosterone
+andy	s|slang: android
 ane	a|used of a single unit or thing; not two or more; "`ane' is Scottish"
 anecdotal	a|having the character of an anecdote; "anecdotal evidence"	a|characterized by or given to telling anecdotes; "anecdotal conversation"; "an anecdotal history of jazz"; "he was at his anecdotic best"
 anecdote	n|short account of an incident (especially a biographical one)
@@ -121,6 +284,7 @@ anechoic	a|not having or producing echoes; sound-absorbent; "an anechoic chamber
 anele	v|administer an oil or ointment to; often in a religious ceremony of blessing
 anemia	n|a deficiency of red blood cells	n|a lack of vitality
 anemic	a|lacking vigor or energy; "an anemic attempt to hit the baseball"	a|relating to anemia or suffering from anemia
+anemization	s|British: the process or result of anemizing
 anemographic	a|pertaining to the recording of wind measurements
 anemography	n|recording anemometrical measurements
 anemometer	n|a gauge for recording the speed and direction of wind
@@ -129,9 +293,11 @@ anemometrical	a|pertaining to the measurement of wind speed and direction
 anemometry	n|measuring wind speed and direction
 anemone	n|any woodland plant of the genus Anemone grown for its beautiful flowers and whorls of dissected leaves	n|marine polyps that resemble flowers but have oral rings of tentacles; differ from corals in forming no hard skeleton
 anemophilous	a|of flowering plants (especially grasses etc) that are pollinated by the wind
+anence	s|Irish: alternative form of anenst
 anencephalia	n|a defect in brain development resulting in small or missing brain hemispheres
 anencephalic	a|characterized by partial or total absence of a brain
 anencephaly	n|a defect in brain development resulting in small or missing brain hemispheres
+anend	s|dialect: How; come again; say what
 anergy	n|reduction or lack of an immune response to a specific antigen	n|inactivity and lack of energy
 aneroid	n|a barometer that measures pressure without using fluids	a|containing no liquid or actuated without the use of liquid; "aneroid barometer"
 anesthesia	n|loss of bodily sensation with or without loss of consciousness
@@ -146,6 +312,7 @@ anestrus	n|applies to nonhuman mammals: a state or interval of sexual inactivity
 aneuploid	a|having a chromosome number that is not an exact multiple of the haploid number
 aneuploidy	n|an abnormality involving a chromosome number that is not an exact multiple of the haploid number (one chromosome set is incomplete)
 aneurin	n|a B vitamin that prevents beriberi; maintains appetite and growth
+aneurism	n|a cardiovascular disease characterized by a saclike widening of an artery resulting from weakening of the artery wall
 aneurismal	a|relating to or affected by an aneurysm
 aneurysm	n|a cardiovascular disease characterized by a saclike widening of an artery resulting from weakening of the artery wall
 aneurysmal	a|relating to or affected by an aneurysm
@@ -159,10 +326,12 @@ angelica	n|any of various tall and stout herbs of the genus Angelica having pinn
 angelical	a|of or relating to angels; "angelic messenger"	a|having a sweet nature befitting an angel or cherub; "an angelic smile"; "a cherubic face"; "looking so seraphic when he slept"; "a sweet disposition"	a|marked by utter benignity; resembling or befitting an angel or saint; "angelic beneficence"; "a beatific smile"; "a saintly concern for his fellow men"; "my sainted mother"
 angelically	r|like an angel; "the child was sleeping angelically"
 angelique	n|any of various tall and stout herbs of the genus Angelica having pinnately compound leaves and small white or greenish flowers in compound umbels
+angelise	s|British: Non-Oxford British English standard spelling of angelize
 angelology	n|the branch of theology that is concerned with angels
 angelus	n|the sound of a bell rung in Roman Catholic churches to announce the time when the Angelus should be recited
 anger	n|a strong emotion; a feeling that is oriented toward some real or supposed grievance	n|the state of being angry	n|belligerence aroused by a real or supposed wrong (personified as one of the deadly sins)	v|make angry; "The news angered him"	v|become angry; "He angers easily"
 angered	a|marked by extreme anger; "the enraged bull attached"; "furious about the accident"; "a furious scowl"; "infuriated onlookers charged the police who were beating the boy"; "could not control the maddened crowd"
+angersome	s|Scots: Causing or arousing anger; vexatious; irritating
 angevin	n|a resident of Anjou
 angina	n|any disease of the throat or fauces marked by spasmodic attacks of intense suffocative pain	n|a heart condition marked by paroxysms of chest pain due to reduced oxygen to the heart
 anginal	a|of or related to the pain of angina pectoris
@@ -183,14 +352,18 @@ angiospermous	a|of or related to or characteristic of plants that are angiosperm
 angiotensin	n|any of several vasoconstrictor substances (trade name Hypertensin) that cause narrowing of blood vessels
 angle	n|the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians	n|a biased way of looking at or presenting something	v|move or proceed at an angle; "he angled his way into the room"	v|to incline or bend from a vertical position; "She leaned over the banister"	v|seek indirectly; "fish for compliments"
 angled	a|forming or set at an angle; "angled parking"
+angledog	s|dialect: an earthworm
 angledozer	n|a bulldozer with an angled moldboard to push earth to one side
+anglefraud	s|slang: a self-portrait photograph taken from a favourable angle in order to conceal or mitigate a perceived negative physical…
 angler	n|a scheming person; someone who schemes to gain an advantage	n|a fisherman who uses a hook and line	n|fishes having large mouths with a wormlike filament attached for luring prey
 anglerfish	n|fishes having large mouths with a wormlike filament attached for luring prey
 angleworm	n|terrestrial worm that burrows into and helps aerate soil; often surfaces when the ground is cool or wet; used as bait by anglers
 anglia	n|the Latin name for England
 anglican	n|a Protestant who is a follower of Anglicanism	a|of or pertaining to or characteristic of the Anglican church; "an Anglican bishop"
 anglicanism	n|the faith and doctrine and practice of the Anglican Church
+anglicise	v|make English in appearance; "She anglicised her name after moving from Paris to London"
 anglicize	v|make English in appearance; "She anglicised her name after moving from Paris to London"
+anglimaniac	s|slang: a keen angler; a devotee of the sport of fishing
 angling	n|fishing with a hook and line (and usually a pole)
 anglophil	n|an admirer of England and things English
 anglophile	n|an admirer of England and things English
@@ -204,6 +377,7 @@ angrily	r|with anger; "he angrily denied the accusation"
 angriness	n|the state of being angry
 angry	a|feeling or showing anger; "angry at the weather"; "angry customers"; "an angry silence"; "sending angry letters to the papers"	a|(of the elements) as if showing violent anger; "angry clouds on the horizon"; "furious winds"; "the raging sea"	a|severely inflamed and painful; "an angry sore"
 angst	n|an acute but unspecific feeling of anxiety; usually reserved for philosophical anxiety about the world or about personal freedom
+angstfic	s|slang: a fanfic which deals with tragic situations and themes; also Such fan fiction collectively
 angstrom	n|a metric unit of length equal to one ten billionth of a meter (or 0.0001 micron); used to specify wavelengths of electromagnetic radiation
 anguilla	n|a British colony in the West Indies	n|type genus of the Anguillidae: eels
 anguine	a|of or related to or resembling a snake
@@ -229,6 +403,8 @@ animadvert	v|express one's opinion openly and without fear or hesitation; "John 
 animal	n|a living organism characterized by voluntary movement	a|marked by the appetites and passions of the body; "animal instincts"; "carnal knowledge"; "fleshly desire"; "a sensual delight in eating"; "music is the only sensual pleasure without vice"
 animalcule	n|microscopic organism such as an amoeba or paramecium
 animalculum	n|microscopic organism such as an amoeba or paramecium
+animalisation	n|an act that makes people cruel or lacking normal human qualities
+animalise	v|represent in the form of an animal	v|make brutal, unfeeling, or inhuman; "Life in the camps had brutalized him"	v|become brutal or insensitive and unfeeling
 animalism	n|the doctrine that human beings are purely animal in nature and lacking a spiritual nature	n|preoccupation with satisfaction of physical drives and appetites
 animalistic	a|of or pertaining to animalism
 animality	n|the physical (or animal) side of a person as opposed to the spirit or intellect
@@ -244,10 +420,12 @@ animatism	n|the attribution of consciousness and personality to natural phenomen
 animator	n|someone who imparts energy and vitality and spirit to other people	n|the technician who produces animated cartoons
 animatronics	n|the construction of robots to look like animals (developed for Disneyland)
 anime	n|a hard copal derived from an African tree	n|any of various resins or oleoresins	n|a style of animation developed in Japan, characterized by stylized colorful art and often adult themes
+animeverse	s|slang: an anime universe
 animism	n|the doctrine that all natural objects and the universe itself have souls; "animism is common among primitive peoples"
 animist	n|one who accepts the doctrine of animism	a|of or pertaining to the doctrine of animism
 animistic	a|of or pertaining to the doctrine of animism
 animosity	n|a feeling of ill will arousing active hostility
+animule	s|dialect: an animal
 animus	n|a feeling of ill will arousing active hostility
 anion	n|a negatively charged ion
 anionic	n|a class of synthetic detergents in which the molecules do not ionize in aqueous solutions	a|of or relating to anions
@@ -263,6 +441,7 @@ anisogamy	n|(biology) reproduction by the union or fusion of two differing gamet
 anisometric	a|having unsymmetrical parts or unequal dimensions or measurements
 anisometropia	n|difference in the refractive power of the two eyes
 anisometropic	a|relating to a difference in the refractive power of the two eyes
+anisong	s|slang: an anime song; anime music
 anisotropic	a|not invariant with respect to direction; "anisotropic crystals"
 anisotropically	r|in an anisotropic manner
 anisotropy	n|the property of being anisotropic; having a different value when measured in different directions
@@ -279,6 +458,7 @@ ankylosis	n|abnormal adhesion and rigidity of the bones of a joint
 ankylotic	a|relating to or characteristic of the abnormality ankylosis
 anlage	n|an organ in its earliest stage of development; the foundation for subsequent development
 anna	n|a former copper coin of Pakistan and India
+annalise	s|British: Non-Oxford British English standard spelling of annalize
 annalist	n|a historian who writes annals
 annalistic	a|relating to annals; "a book with an annalistic approach"
 annals	n|reports of the work of a society or learned body etc	n|a chronological account of events in successive years
@@ -290,16 +470,19 @@ anneal	v|bring to a desired consistency, texture, or hardness by a process of gr
 annealing	n|hardening something by heat treatment
 annelid	n|worms with cylindrical bodies segmented both internally and externally	a|relating to or belonging to or characteristic of any worms of the phylum Annelida
 annelidan	a|relating to or belonging to or characteristic of any worms of the phylum Annelida
+annet	s|Scots: the common eider (Somateria mollissima); also a duck or drake
 annex	n|an addition that extends a main building	v|take (territory) as if by conquest; "Hitler annexed Lithuania"	v|attach to
 annexation	n|incorporation by joining or uniting	n|the formal act of acquiring something (especially territory) by conquest or occupation; "the French annexation of Madagascar as a colony in 1896"; "a protectorate has frequently been a first step to annexation"
 annexational	a|relating to annexation
 annexe	n|an addition that extends a main building
+annexure	s|British: the process of annexing; also something annexed
 annihilate	v|kill in large numbers; "the plague wiped out an entire population"
 annihilated	a|destroyed completely
 annihilating	a|wreaking or capable of wreaking complete destruction; "possessing annihilative power"; "a devastating hurricane"; "the guns opened a withering fire"	a|making light of; "afire with annihilating invective"; "a devastating portrait of human folly"; "to compliments inflated I've a withering reply"- W.S.Gilbert
 annihilation	n|destruction by annihilating something	n|total destruction; "bomb tests resulted in the annihilation of the atoll"
 annihilative	a|wreaking or capable of wreaking complete destruction; "possessing annihilative power"; "a devastating hurricane"; "the guns opened a withering fire"
 annihilator	n|a total destroyer
+annish	s|slang: Issue of a periodical that marks the anniversary of its first publication
 anniversary	n|the date on which an event occurred in some previous year (or the celebration of it)
 annotate	v|add explanatory notes to or supply with critical comments; "The scholar annotated the early edition of a famous novel"	v|provide interlinear explanations for words or phrases; "He annotated on what his teacher had written"
 annotating	n|the act of adding notes
@@ -311,6 +494,7 @@ announcement	n|a formal public statement; "the government made an announcement a
 announcer	n|someone who proclaims a message publicly	n|reads news, commercials on radio or television
 annoy	v|cause annoyance in; disturb, especially by minor irritations; "Mosquitoes buzzing in my ear really bothers me"; "It irritates me that she never closes the door after she leaves"
 annoyance	n|the psychological state of being irritated or annoyed	n|anger produced by some annoying irritation	n|an unpleasant person who is annoying or exasperating
+annoybot	s|slang: a bot within an IRC channel that sends annoying messages to online participants
 annoyed	a|aroused to impatience or anger; "made an irritated gesture"; "feeling nettled from the constant teasing"; "peeved about being left out"; "felt really pissed at her snootiness"; "riled no end by his lies"; "roiled by the delay"	a|troubled persistently especially with petty annoyances; "harassed working mothers"; "a harried expression"; "her poor pestered father had to endure her constant interruptions"; "the vexed parents of an unruly teenager"
 annoyer	n|someone given to teasing (as by mocking or stirring curiosity)
 annoying	n|the act of troubling or annoying someone	a|causing irritation or annoyance; "tapping an annoying rhythm on his glass with his fork"; "aircraft noise is particularly bothersome near the airport"; "found it galling to have to ask permission"; "an irritating delay"; "nettlesome paperwork"; "a pesky mosquito"; "swarms of pestering gnats"; "a plaguey newfangled safety catch"; "a teasing and persistent thought annoyed him"; "a vexatious child"; "it is vexing to have to admit you are wrong"
@@ -334,8 +518,13 @@ anoa	n|small buffalo of the Celebes having small straight horns
 anodal	a|of or at or relating to an anode
 anode	n|a positively charged electrode by which electrons leave an electrical device	n|the negatively charged terminal of a voltaic cell or storage battery that supplies current
 anodic	a|of or at or relating to an anode
+anodisation	s|British: Non-Oxford British English standard spelling of anodization
+anodise	v|coat a metal with an oxide coat
 anodize	v|coat a metal with an oxide coat
 anodyne	n|a medicine used to relieve pain	a|capable of relieving pain; "the anodyne properties of certain drugs"; "an analgesic effect"
+anoestrous	a|of or relating to anestrus
+anoestrum	n|applies to nonhuman mammals: a state or interval of sexual inactivity between two periods of estrus
+anoestrus	n|applies to nonhuman mammals: a state or interval of sexual inactivity between two periods of estrus
 anoint	v|choose by or as if by divine intervention; "She was anointed the head of the Christian fundamentalist group"	v|administer an oil or ointment to; often in a religious ceremony of blessing
 anointer	n|one who anoints as a religious ceremony
 anointing	n|the act of applying oil or an oily liquid
@@ -348,14 +537,17 @@ anomaly	n|deviation from the normal or common order or form or rule	n|a person w
 anomia	n|inability to name objects or to recognize written or spoken names of objects
 anomic	a|socially disoriented; "anomic loners musing over their fate"; "we live in an age of rootless alienated people"
 anomie	n|personal state of isolation and anxiety resulting from a lack of social control and regulation	n|lack of moral standards in a society
+anomy	n|personal state of isolation and anxiety resulting from a lack of social control and regulation	n|lack of moral standards in a society
 anon	r|at another time; "ever and anon"	r|(old-fashioned or informal) in a little while; "see you anon"
 anonym	n|a fictitious name used when the person performs a particular social role
 anonymity	n|the state of being anonymous
 anonymous	a|having no known name or identity or known source; "anonymous authors"; "anonymous donors"; "an anonymous gift"	a|not known or lacking marked individuality; "brown anonymous houses"; "anonymous bureaucrats in the Civil Service"
+anonymouse	s|slang: a person who posts to an online forum, or otherwise distributes information anonymously
 anonymously	r|without giving a name; "she wrote these letters anonymously"
 anopheline	n|any mosquito of the genus Anopheles	a|relating to or characteristic of malaria mosquitoes
 anopia	n|sightlessness (especially because of a structural defect in or the absence of an eye)
 anorak	n|a kind of heavy jacket (`windcheater' is a British term)
+anorakish	s|British: Obsessively absorbed in a subject, especially an unusual or obscure subject
 anorectal	a|pertaining to the anus and rectum considered together
 anorectic	n|a person suffering from anorexia nervosa	a|suffering from anorexia nervosa; pathologically thin	a|causing loss of appetite; "an anorectic (or anorexigenic) drug"
 anorexia	n|a prolonged disorder of eating due to loss of appetite
@@ -374,6 +566,8 @@ anoxemia	n|abnormally low oxygen content in arterial blood
 anoxemic	a|relating to or marked by abnormally little oxygen in arterial blood
 anoxia	n|severe hypoxia; absence of oxygen in inspired gases or in arterial blood or in the tissues
 anoxic	a|relating to or marked by a severe deficiency of oxygen in tissues or organs
+ansafone	s|British: alternative form of answerphone
+ansaphone	s|British: alternative form of answerphone
 anselm	n|an Italian who was a Benedictine monk; was archbishop of Canterbury from 1093 to 1109; one of the founders of scholasticism; best known for his proof of the existence of God
 anserine	a|of or resembling a goose	a|having or revealing stupidity; "ridiculous anserine behavior"; "a dopey answer"; "a dopey kid"; "some fool idea about rewriting authors' books"
 answer	n|a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation; "I waited several days for his answer"; "he wrote replies to several of his critics"	n|a statement that solves a problem or explains how to solve the problem; "they were trying to find a peaceful solution"; "the answers were in the back of the book"; "he computed the result to four decimal places"	n|the speech act of replying to a question	v|react verbally; "She didn't want to answer"; "answer the question"; "We answered that we would accept the invitation"	v|respond to a signal; "answer the door"; "answer the telephone"	v|give the correct answer or solution to; "answer a question"; "answer the riddle"
@@ -382,8 +576,10 @@ answerable	a|capable of being answered	a|morally or legally responsible to a hig
 answerableness	n|responsibility to someone or for some activity
 answerer	n|someone who responds
 answering	a|replying; "an answering glance"; "an answering smile"
+answerphone	s|Irish: synonym of answering machine, especially one built into a telephone
 ant	n|social insect living in organized colonies; characteristically the males and fertile queen have wings during breeding season; wingless sterile females are the workers
 antacid	n|an agent that counteracts or neutralizes acidity (especially in the stomach)	a|acting to neutralize acid (especially in the stomach)
+antagonise	v|act in opposition to	v|provoke the hostility of; "Don't antagonize your boss"
 antagonism	n|a state of deep-seated ill-will	n|the relation between opposing principles or forces or factors; "the inherent antagonism of capitalism and socialism"	n|an actively expressed feeling of dislike and hostility
 antagonist	n|someone who offers opposition	n|a muscle that relaxes while another contracts; "when bending the elbow the triceps are the antagonist"	n|a drug that neutralizes or counteracts the effects of another drug
 antagonistic	a|indicating opposition or resistance	a|characterized by antagonism or antipathy; "slaves antagonistic to their masters"; "antipathetic factions within the party"	a|arousing animosity or hostility; "his antagonistic brusqueness"; "Europe was antagonistic to the Unites States"
@@ -432,6 +628,7 @@ antheridium	n|the male sex organ of spore-producing plants; produces antherozoid
 antherozoid	n|a motile male gamete of a plant such as an alga or fern or gymnosperm
 anthesis	n|the time and process of budding and unfolding of blossoms
 anthill	n|a mound of earth made by ants as they dig their nest
+anthologise	v|compile an anthology
 anthologist	n|an editor who makes selections for an anthology
 anthologize	v|compile an anthology
 anthology	n|a collection of selected literary passages
@@ -443,8 +640,10 @@ anthracite	n|a hard natural coal that burns slowly and gives intense heat
 anthracitic	a|relating to or resembling anthracite coal
 anthracosis	n|lung disease caused by inhaling coal dust
 anthrax	n|a highly infectious animal disease (especially cattle and sheep); it can be transmitted to people	n|a disease of humans that is not communicable; caused by infection with Bacillus anthracis followed by septicemia
+anthro	s|slang: an anthropomorphic character, typically used to refer to characters with humanoid forms in contrast with feral characters
 anthropic	a|relating to mankind or the period of mankind's existence
 anthropical	a|relating to mankind or the period of mankind's existence
+anthropise	s|British: Non-Oxford British English standard spelling of anthropize
 anthropocentric	a|human-centered; "our anthropocentric view of the world"
 anthropocentricity	n|an inclination to evaluate reality exclusively in terms of human values
 anthropocentrism	n|an inclination to evaluate reality exclusively in terms of human values
@@ -462,6 +661,7 @@ anthropometric	a|of or relating to anthropometry
 anthropometrical	a|of or relating to anthropometry
 anthropometry	n|measurement and study of the human body and its parts and capacities
 anthropomorphic	a|suggesting human characteristics for animals or inanimate things
+anthropomorphise	v|ascribe human features to something
 anthropomorphism	n|the representation of objects (especially a god) as having human form or traits
 anthropomorphize	v|ascribe human features to something
 anthropomorphous	a|suggesting human characteristics for animals or inanimate things
@@ -475,7 +675,9 @@ anti	n|a person who is opposed (to an action or policy or practice etc.); "the a
 antiadrenergic	a|relating to blocking or reducing adrenergic effects in the body
 antiaircraft	n|artillery designed to shoot upward at airplanes	a|designed for defense from a surface position against air attack
 antialiasing	n|(computer graphics) a technique that is used to smooth jagged distortions in curves and diagonal lines so they appear smoother
+antianaesthetic	s|British: alternative spelling of antianesthetic
 antiapartheid	a|opposing the policy of apartheid in South Africa; "an antiapartheid leader"
+antiarmour	s|British: alternative spelling of antiarmor
 antiarrhythmic	n|a drug used to treat an abnormal heart rhythm
 antiauthoritarian	a|opposed to authoritarianism
 antibacterial	n|any drug that destroys bacteria or inhibits their growth	a|destroying bacteria or inhibiting their growth
@@ -484,9 +686,11 @@ antibiosis	n|an association between organisms that is harmful to one of them or 
 antibiotic	n|a chemical substance derivable from a mold or bacterium that can kill microorganisms and cure bacterial infections; "when antibiotics were first discovered they were called wonder drugs"	a|of or relating to antibiotic drugs
 antiblack	a|discriminatory especially on the basis of race or religion
 antibody	n|any of a large variety of proteins normally present in the body or produced in response to an antigen which it neutralizes, thus producing an immune response
+antiburgher	s|Scots: a member of a faction of the Scottish Presbyterian Church that refused to take the burgess oath in 1747; since reunited
 antic	n|a ludicrous or grotesque act done for fun and amusement	v|act as or like a clown	a|ludicrously odd; "Hamlet's assumed antic disposition"; "fantastic Halloween costumes"; "a grotesque reflection in the mirror"
 anticancer	a|used in the treatment of cancer; "anticancer drug"; "an antineoplastic effect"
 anticatalyst	n|(chemistry) a substance that retards a chemical reaction or diminishes the activity of a catalyst
+antichav	s|British: Opposed to chavs or chav culture
 anticholinergic	n|a substance that opposes or blocks the action of acetylcholine	a|inhibiting or blocking the action of acetylcholine at a receptor site; "anticholinergic drugs"
 anticholinesterase	n|a medicine that inhibits cholinesterase by combining with it and so has a cholinergic effect
 antichrist	n|(Christianity) the adversary of Christ (or Christianity) mentioned in the New Testament; the Antichrist will rule the world until overthrown by the Second Coming of Christ
@@ -510,6 +714,7 @@ anticyclonic	a|of or relating to or characteristic of the atmosphere around a hi
 antidepressant	n|any of a class of drugs used to treat depression; often have undesirable side effects
 antidiabetic	n|a drug used to treat diabetes mellitus
 antidiarrheal	n|a drug used to control or stop diarrhea
+antidiarrhoeic	s|British: alternative form of antidiarrheic
 antidiuretic	n|a drug that limits the formation of urine
 antidotal	a|counteracting the effects of a poison
 antidote	n|a remedy that stops or controls the effects of a poison
@@ -524,14 +729,18 @@ antiferromagnetism	n|magnetic field creates parallel but opposing spins; varies 
 antifertility	a|capable of preventing conception or impregnation; "contraceptive devices and medications"
 antifreeze	n|a liquid added to the water in a cooling system to lower its freezing point
 antifungal	n|any agent that destroys or prevents the growth of fungi	a|capable of destroying fungi
+antifur	s|slang: someone opposed to the furry fandom
 antigen	n|any substance (as a toxin or enzyme) that stimulates an immune response in the body (especially the production of antibodies)
 antigenic	a|of or relating to antigens
+antigodlin	s|dialect: crosswise; askew; not straight or directly opposite or adjacent
+antigoglin	s|dialect: Not straight; crooked, askew, out of line
 antigone	n|(Greek mythology) the daughter of King Oedipus who disobeyed her father and was condemned to death
 antigua	n|the largest of the islands comprising Antigua and Barbuda
 antihero	n|a protagonist who lacks the characteristics that would make him a hero (or her a heroine)
 antihistamine	n|a medicine used to treat allergies and hypersensitive reactions and colds; works by counteracting the effects of histamine on a receptor site
 antihypertensive	n|a drug that reduces high blood pressure
 antiknock	n|any of various compounds that are added to gasoline to reduce engine knocking	a|suppressing or eliminating engine knock in combustion engines; "antiknock properties"; "antiknock rating"
+antilabour	s|British: alternative spelling of antilabor
 antilepton	n|the antiparticle of a lepton
 antilles	n|a group of islands in the West Indies
 antilog	n|the number of which a given number is the logarithm
@@ -557,11 +766,15 @@ antinomianism	n|the theological doctrine that by faith and God's grace a Christi
 antinomy	n|a contradiction between two statements that seem equally reasonable
 antioch	n|a town in southern Turkey; ancient commercial center and capital of Syria; an early center of Christianity
 antioxidant	n|substance that inhibits oxidation or inhibits reactions promoted by oxygen or peroxides
+antioxidise	s|British: Non-Oxford British English standard spelling of antioxidize
 antiparallel	a|(especially of vectors) parallel but oppositely directed; "antiparallel vectors"
 antiparticle	n|a particle that has the same mass as another particle but has opposite values for its other properties; interaction of a particle and its antiparticle results in annihilation and the production of radiant energy
+antipassivise	s|British: Non-Oxford British English standard spelling of antipassivize
+antipassivised	s|British: Non-Oxford British English standard spelling of antipassivized
 antipasto	n|a course of appetizers in an Italian meal
 antipathetic	a|(usually followed by `to') strongly opposed; "antipathetic to new ideas"; "averse to taking risks"; "loath to go on such short notice"; "clearly indisposed to grant their request"	a|characterized by antagonism or antipathy; "slaves antagonistic to their masters"; "antipathetic factions within the party"
 antipathetical	a|(usually followed by `to') strongly opposed; "antipathetic to new ideas"; "averse to taking risks"; "loath to go on such short notice"; "clearly indisposed to grant their request"	a|characterized by antagonism or antipathy; "slaves antagonistic to their masters"; "antipathetic factions within the party"
+antipathise	s|British: Non-Oxford British English standard spelling of antipathize
 antipathy	n|a feeling of intense dislike	n|the object of a feeling of intense aversion; something to be avoided; "cats were his greatest antipathy"
 antipersonnel	a|designed to inflict death or personal injury rather than material destruction
 antiperspirant	n|an astringent substance applied to the skin to reduce perspiration
@@ -583,6 +796,7 @@ antipsychotic	n|tranquilizer used to treat psychotic conditions when a calming e
 antipyresis	n|medication with antipyretics to treat a fever
 antipyretic	n|any medicine that lowers body temperature to prevent or alleviate fever	a|preventing or alleviating fever
 antiquarian	n|an expert or collector of antiquities	a|of or relating to persons who study or deal in antiques or antiquities	a|of or relating to antiques or antiquities
+antiquarianise	s|British: Non-Oxford British English standard spelling of antiquarianize
 antiquark	n|the antiparticle of a quark
 antiquary	n|an expert or collector of antiquities
 antiquate	v|make obsolete or old-fashioned	v|give an antique appearance to; "antique furniture"
@@ -594,16 +808,23 @@ antisemitic	a|relating to or characterized by anti-Semitism; hating Jews
 antisemitism	n|the intense dislike for and prejudice against Jewish people
 antisepsis	n|(of non-living objects) the state of being free of pathogenic organisms	n|the process of inhibiting the growth and multiplication of microorganisms
 antiseptic	n|a substance that destroys micro-organisms that carry disease without harming body tissues	a|thoroughly clean and free of or destructive to disease-causing organisms; "doctors in antiseptic green coats"; "the antiseptic effect of alcohol"; "it is said that marjoram has antiseptic qualities"	a|clean and honest; "antiseptic financial practices"	a|freeing from error or corruption; "the antiseptic effect of sturdy criticism"
+antisepticise	s|British: Non-Oxford British English standard spelling of antisepticize
 antisepticize	v|disinfect with an antiseptic; "The animals were antisepticized by the veterinarian before the operation"
 antiserum	n|blood serum containing antibodies against specific antigens; provides immunity to a disease
+antiship	s|slang: Pertaining to the activities of anti-shippers; also to participate in the activities of anti-shippers
+antishipping	s|slang: the activities of antishippers
 antisocial	a|shunning contact with others; "standoffish and antisocial"; "he's not antisocial; just shy"	a|hostile to or disruptive of normal standards of social behavior; "criminal behavior or conduct that violates the rights of other individuals is antisocial"; "crimes...and other asocial behavior"; "an antisocial deed"
 antispasmodic	n|a drug used to relieve or prevent spasms (especially of the smooth muscles)
 antistrophe	n|the section of a choral ode answering a previous strophe in classical Greek drama; the second of two metrically corresponding sections in a poem
 antistrophic	a|of or relating to an antistrophe
 antisubmarine	a|defensive against enemy submarines
+antisymmetrise	s|British: Non-Oxford British English standard spelling of antisymmetrize
+antisymmetrised	s|British: Non-Oxford British English standard spelling of antisymmetrized
+antisymmetriser	s|British: Non-Oxford British English standard spelling of antisymmetrizer
 antisyphilitic	n|a drug (or other chemical agent) that is effective against syphilis
 antitank	a|designed for defense against armored vehicles
 antithesis	n|exact opposite; "his theory is the antithesis of mine"	n|the juxtaposition of contrasting words or ideas to give a feeling of balance
+antithesise	s|British: Non-Oxford British English standard spelling of antithesize
 antithetic	a|sharply contrasted in character or purpose; "practices entirely antithetical to her professed beliefs"; "hope is antithetic to despair"
 antithetical	a|sharply contrasted in character or purpose; "practices entirely antithetical to her professed beliefs"; "hope is antithetic to despair"
 antithetically	r|with antithesis; in an antithetical manner
@@ -631,6 +852,7 @@ antony	n|Roman general under Julius Caesar in the Gallic wars; repudiated his wi
 antonym	n|a word that expresses a meaning opposed to the meaning of another word, in which case the two words are antonyms of each other; "to him the antonym of `gay' was `depressed'"
 antonymous	a|of words: having opposite meanings
 antonymy	n|the semantic relation that holds between two words that can (in a given context) express opposite meanings
+antrin	s|Scots: Strange, rare, unusual
 antrorse	a|bent or curved forward or upward; "a plant having antrorse hairs on the stem"
 antrum	n|a natural cavity or hollow in a bone
 antsy	a|nervous and unable to relax; "a constant fretful stamping of hooves"; "a restless child"
@@ -644,18 +866,25 @@ anuric	a|of or relating to an inability to urinate
 anurous	a|not having a tail; "anurous toads and frogs"
 anus	n|the excretory opening at the end of the alimentary canal
 anvil	n|a heavy block of iron or steel on which hot metals are shaped by hammering	n|the ossicle between the malleus and the stapes
+anvilicious	s|slang: Conveyed in a heavy-handed, unsubtle way; preachy
 anxiety	n|(psychiatry) a relatively permanent state of worry and nervousness occurring in a variety of mental disorders, usually accompanied by compulsive behavior or attacks of panic	n|a vague unpleasant emotion that is experienced in anticipation of some (usually ill-defined) misfortune
 anxiolytic	n|a tranquilizer used to relieve anxiety and reduce tension and irritability	a|anxiety relieving
 anxious	a|eagerly desirous; "anxious to see the new show at the museum"; "dying to hear who won"	a|causing or fraught with or showing anxiety; "spent an anxious night waiting for the test results"; "cast anxious glances behind her"; "those nervous moments before takeoff"; "an unquiet mind"
 anxiously	r|with anxiety or apprehension; "we watched anxiously"
 anxiousness	n|(psychiatry) a relatively permanent state of worry and nervousness occurring in a variety of mental disorders, usually accompanied by compulsive behavior or attacks of panic	n|a feeling of mild anxiety about possible developments
+anxom	s|northern English dialect: Anxious
 any	a|one or some or every or all without specification; "give me any peaches you don't want"; "not any milk is left"; "any child would know that"; "pick any card"; "any day now"; "cars can be rented at almost any airport"; "at twilight or any other time"; "beyond any doubt"; "need any help we can get"; "give me whatever peaches you don't want"; "no milk whatsoever is left"	r|to any degree or extent; "it isn't any better"
+anyhoo	s|dialect: anyhow
 anyhow	r|used to indicate that a statement explains or supports a previous statement; "Anyhow, he is dead now"; "I think they're asleep; anyhow, they're quiet"; "I don't know what happened to it; anyway, it's gone"; "anyway, there is another factor to consider"; "I don't know how it started; in any case, there was a brief scuffle"; "in any event, the government faced a serious protest"; "but at any rate he got a knighthood for it"	r|in any way whatsoever; "they came anyhow they could"; "get it done anyway you can"
 anymore	r|at the present or from now on; usually used with a negative; "Alice doesn't live here anymore"; "the children promised not to quarrel any more"
 anyplace	r|at or in or to any place; "you can find this food anywhere"; (`anyplace' is used informally for `anywhere')
+anyroad	s|northern English dialect: synonym of anyway
+anythang	s|slang: anything
+anythink	s|British: pronunciation spelling of anything
 anyway	r|used to indicate that a statement explains or supports a previous statement; "Anyhow, he is dead now"; "I think they're asleep; anyhow, they're quiet"; "I don't know what happened to it; anyway, it's gone"; "anyway, there is another factor to consider"; "I don't know how it started; in any case, there was a brief scuffle"; "in any event, the government faced a serious protest"; "but at any rate he got a knighthood for it"	r|in any way whatsoever; "they came anyhow they could"; "get it done anyway you can"
 anyways	r|used to indicate that a statement explains or supports a previous statement; "Anyhow, he is dead now"; "I think they're asleep; anyhow, they're quiet"; "I don't know what happened to it; anyway, it's gone"; "anyway, there is another factor to consider"; "I don't know how it started; in any case, there was a brief scuffle"; "in any event, the government faced a serious protest"; "but at any rate he got a knighthood for it"
 anywhere	r|at or in or to any place; "you can find this food anywhere"; (`anyplace' is used informally for `anywhere')
+anywhoozle	s|American slang: Anyhow; in any case
 anzac	n|a soldier in the Australian and New Zealand army corps during World War I
 aorist	n|a verb tense in some languages (classical Greek and Sanskrit) expressing action (especially past action) without indicating its completion or continuation
 aoristic	a|of or relating to the aorist tense
@@ -667,7 +896,10 @@ aoudad	n|wild sheep of northern Africa
 apace	r|(poetic, literary) quickly	r|with speed; "he works quickly"; "John got ready in short order"
 apache	n|a Parisian gangster
 apadana	n|the great hall in ancient Persian palaces
+apahack	s|slang: a fan who is a writer and creator of apazines for one or more amateur press associations; especially a prolific one; also to write and create apazines for one or more amateur press associations
 apalachicola	n|a river in northwestern Florida formed by the confluence of the Chattahoochee River and the Flint River at the Florida border
+apan	s|slang: a member of an amateur press association
+apanage	n|any customary and rightful perquisite appropriate to your station in life; "for thousands of years the chair was an appanage of state and dignity rather than an article of ordinary use"	n|a grant (by a sovereign or a legislative body) of resources to maintain a dependent member of a ruling family; "bishoprics were received as appanages for the younger sons of great families"
 apart	a|remote and separate physically or socially; "existed over the centuries as a world apart"; "preserved because they inhabited a place apart"- W.H.Hudson; "tiny isolated villages remote from centers of civilization"; "an obscure village"	a|having characteristics not shared by others; "scientists felt they were a group apart"- Vannever Bush	r|separated or at a distance in place or position or time; "These towns are many miles apart"; "stood with his legs apart"; "born two years apart"	r|not taken into account or excluded from consideration; "these problems apart, the country is doing well"; "all joking aside, I think you're crazy"	r|away from another or others; "they grew apart over the years"; "kept apart from the group out of shyness"; "decided to live apart"
 apartheid	n|a social policy or racial segregation involving political and economic and legal discrimination against people who are not Whites; the former official policy in South Africa
 apartment	n|a suite of rooms usually on one floor of an apartment house
@@ -677,7 +909,9 @@ apathy	n|an absence of emotion or enthusiasm	n|the trait of lacking enthusiasm f
 apatite	n|a common complex mineral consisting of calcium fluoride phosphate or calcium chloride phosphate; a source of phosphorus
 apatosaur	n|huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic
 apatosaurus	n|huge quadrupedal herbivorous dinosaur common in North America in the late Jurassic
+apazine	s|slang: a periodical created by a member of an amateur press association for distribution to all of its members
 ape	n|any of various primates with short tails or no tail at all	n|someone who copies the words or behavior of another	n|person who resembles a nonhuman primate	v|imitate uncritically and in every aspect; "Her little brother apes her behavior"	v|represent in or produce a caricature of; "The drawing caricatured the President"
+apehanger	s|slang: a handlebar on a motorcycle positioned higher than the rider's shoulders
 apelike	a|resembling apes	a|being or given to servile imitation
 apennines	n|a mountain range extending the length of the Italian peninsula
 aper	n|someone who copies the words or behavior of another
@@ -688,7 +922,10 @@ aperitif	n|alcoholic beverage taken before a meal as an appetizer
 aperture	n|a device that controls amount of light admitted	n|a natural opening in something	n|an man-made opening; usually small
 apery	n|the act of mimicking; imitative behavior
 apetalous	a|(of flowers) having no petals
+apeth	s|northern English: a silly or foolish person
 apex	n|the highest point (of something); "at the peak of the pyramid"	n|the point on the celestial sphere toward which the sun and solar system appear to be moving relative to the fixed stars
+aphaeresis	n|(linguistics) omission at the beginning of a word as in `coon' for `raccoon' or `till' for `until'
+aphaeretic	a|relating to or formed by or consisting of aphaeresis
 aphagia	n|loss of the ability to swallow
 aphakia	n|absence of the natural lens of the eye (usually resulting from the removal of cataracts)
 aphanite	n|fine-grained homogeneous rock (such as basalt) containing minerals undetectable by the naked eye
@@ -703,6 +940,7 @@ aphetic	a|produced by aphesis
 aphid	n|any of various small plant-sucking insects
 aphonia	n|a disorder of the vocal organs that results in the loss of voice
 aphonic	a|being without sound through injury or illness and thus incapable of all but whispered speech
+aphorise	v|speak or write in aphorisms
 aphorism	n|a short pithy instructive saying
 aphorist	n|someone who formulates aphorisms or who repeats aphorisms
 aphoristic	a|containing aphorisms or maxims; "axiomatic wisdom"	a|terse and witty and like a maxim; "much given to apothegmatic instruction"
@@ -733,6 +971,8 @@ aplitic	a|of or related to aplite
 aplomb	n|great coolness and composure under strain; "keep your cool"
 apnea	n|transient cessation of respiration
 apneic	a|of or relating to apnea
+apnoea	s|British: alternative form of apnea
+apnoeic	a|of or relating to apnea
 apoapsis	n|(astronomy) the point in an orbit farthest from the body being orbited
 apocalypse	n|a cosmic cataclysm in which God destroys the ruling powers of evil
 apocalyptic	a|prophetic of devastation or ultimate doom	a|of or relating to an apocalypse
@@ -759,10 +999,13 @@ apologetic	a|offering or expressing apology; "an apologetic note"; "an apologeti
 apologetically	r|in an apologetic manner; "he spoke apologetically about his past"
 apologetics	n|the branch of theology that is concerned with the defense of Christian doctrines
 apologia	n|a formal written defense of something you believe in strongly
+apologise	v|defend, explain, clear away, or make excuses for by reasoning; "rationalize the child's seemingly crazy behavior"; "he rationalized his lack of success"	v|acknowledge faults or shortcomings or failing; "I apologized for being late"; "He apologized for the many typoes"
+apologiser	s|British: Non-Oxford British English standard spelling of apologizer
 apologist	n|a person who argues to defend or justify some policy or institution; "an apologist for capital punishment"
 apologize	v|acknowledge faults or shortcomings or failing; "I apologized for being late"; "He apologized for the many typoes"	v|defend, explain, clear away, or make excuses for by reasoning; "rationalize the child's seemingly crazy behavior"; "he rationalized his lack of success"
 apologue	n|a short moral story (often with animal characters)
 apology	n|an expression of regret at having caused trouble for someone; "he wrote a letter of apology to the hostess"	n|a formal written defense of something you believe in strongly	n|a poor example; "it was an apology for a meal"; "a poor excuse for an automobile"
+apols	s|British: Apologies
 apolune	n|apoapsis in orbit around the moon
 apomict	n|a plant that reproduces or is reproduced by apomixis
 apomictic	a|of or relating to a plant that reproduces by apomixis	a|(of reproduction) not involving the fusion of male and female gametes in reproduction
@@ -784,6 +1027,7 @@ aposiopesis	n|breaking off in the middle of a sentence (as by writers of realist
 aposiopetic	a|relating to or characteristic of aposiopesis
 apostasy	n|the state of having rejected your religious beliefs or your political party or a cause (often in favor of opposing beliefs or causes)	n|the act of abandoning a party for cause
 apostate	n|a disloyal person who betrays or deserts his cause or religion or political party or friend etc.	a|not faithful to religion or party or cause
+apostatise	v|abandon one's beliefs or allegiances
 apostatize	v|abandon one's beliefs or allegiances
 apostle	n|an ardent early supporter of a cause or reform; "an apostle of revolution"
 apostleship	n|the position of apostle
@@ -791,6 +1035,7 @@ apostolic	a|of or relating to or deriving from the Apostles or their teachings	a
 apostolical	a|proceeding from or ordered by or subject to a pope or the papacy regarded as the successor of the Apostles; "papal dispensation"	a|of or relating to or deriving from the Apostles or their teachings
 apostrophe	n|address to an absent or imaginary person	n|the mark (') used to indicate the omission of one or more letters from a printed word
 apostrophic	a|of or characteristic of apostrophe; "a passage of apostrophic grandeur"
+apostrophise	v|use an apostrophe
 apostrophize	v|use an apostrophe
 apothecary	n|a health professional trained in the art of preparing and dispensing drugs
 apothecial	a|of or relating to the apothecium of some lichens and fungi
@@ -800,6 +1045,7 @@ apothegmatic	a|given to or characterized by terse apothegms	a|terse and witty an
 apothegmatical	a|given to or characterized by terse apothegms
 apotheose	v|deify or glorify
 apotheosis	n|model of excellence or perfection of a kind; one having no equal	n|the elevation of a person (as to the status of a god)
+apotheosise	v|deify or glorify
 apotheosize	v|deify or glorify
 apotropaic	a|having the power to prevent evil or bad luck
 appal	v|strike with disgust or revulsion; "The scandalous behavior of this married woman shocked her friends"	v|fill with apprehension or alarm; cause to be unpleasantly surprised; "I was horrified at the thought of being late for my interview"; "The news of the executions horrified us"
@@ -854,6 +1100,8 @@ appertain	v|be a part or attribute of
 appetence	n|a feeling of craving something; "an appetite for life"; "the object of life is to satisfy as many appetencies as possible"- Granville Hicks
 appetency	n|a feeling of craving something; "an appetite for life"; "the object of life is to satisfy as many appetencies as possible"- Granville Hicks
 appetent	a|marked by eager desire; "a big rich appetent Western city"
+appetiser	n|food or drink to stimulate the appetite (usually served before a meal or as the first course)
+appetising	a|appealing to or stimulating the appetite especially in appearance or aroma
 appetite	n|a feeling of craving something; "an appetite for life"; "the object of life is to satisfy as many appetencies as possible"- Granville Hicks
 appetitive	a|of or relating to appetite; "appetitive needs"
 appetizer	n|food or drink to stimulate the appetite (usually served before a meal or as the first course)
@@ -864,6 +1112,7 @@ applauder	n|someone who applauds
 applause	n|a demonstration of approval by clapping the hands together
 apple	n|fruit with red or yellow or green skin and sweet to tart crisp whitish flesh	n|native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits
 applecart	n|the planning that is disrupted when someone `upsets the applecart'	n|a handcart from which apples and other fruit are sold in the street
+applehead	s|slang: a stupid or dumb person
 applejack	n|distilled from hard cider
 applesauce	n|puree of stewed apples usually sweetened and spiced	n|nonsensical talk or writing
 applet	n|a Java application; an application program that uses the client's web browser to provide a user interface
@@ -934,6 +1183,7 @@ approbate	v|approve or sanction officially	v|accept (documents) as valid
 approbation	n|official approval	n|official recognition or approval
 approbative	a|expressing or manifesting praise or approval; "approbative criticism"; "an affirmative nod"
 approbatory	a|expressing or manifesting praise or approval; "approbative criticism"; "an affirmative nod"
+appropes	s|slang: Appropriate
 appropriable	a|that can be appropriated; "appropriable funds"
 appropriate	v|give or assign a resource to a particular person or cause; "I will earmark this money for your research"; "She sets aside time for meditation every day"	v|take possession of by force, as after an invasion; "the invaders seized the land and property of the inhabitants"; "The army seized the town"; "The militia captured the castle"	a|suitable for a particular person or place or condition etc; "a book not appropriate for children"; "a funeral conducted the appropriate solemnity"; "it seems that an apology is appropriate"
 appropriately	r|in accordance with what is appropriate or suitable for the circumstances; "he was appropriately dressed"; "If you don't behave properly, you'll have to leave!"; "I met the junior senator from Illinois and I was duly impressed"
@@ -953,6 +1203,7 @@ approximation	n|an approximate calculation of quantity or degree or worth; "an e
 approximative	a|not quite exact or correct; "the approximate time was 10 o'clock"; "a rough guess"; "a ballpark estimate"
 appurtenance	n|equipment consisting of miscellaneous articles needed for a particular operation or sport etc.	n|a supplementary component that improves capability
 appurtenant	a|furnishing added support; "an ancillary pump"; "an adjuvant discipline to forms of mysticism"; "The mind and emotions are auxiliary to each other"
+appy	s|slang: Appendix; also Appendicitis
 apr	n|the month following March and preceding May
 apractic	a|having uncoordinated muscular movements, symptomatic of a CNS disorder
 apraxia	n|inability to make purposeful movements
@@ -972,9 +1223,11 @@ aptitude	n|inherent ability
 aptitudinal	a|of or relating to aptitudes
 aptly	r|with competence; in a competent capable manner; "they worked competently"
 aptness	n|a disposition to behave in a certain way; "the aptness of iron to rust"; "the propensity of disease to spread"	n|appropriateness for the occasion; "the phrase had considerable aptness"
+apurpose	s|dialect: on purpose; deliberately
 aqua	n|a shade of blue tinged with green
 aquacultural	a|of or relating to aquiculture; "aquacultural methods"; "hydroponic lettuce"
 aquaculture	n|rearing aquatic animals or cultivating aquatic plants for food
+aquaehaustus	s|Scots: the right of servitude to enter a property in order to take water from the river, loch
 aqualung	n|a device (trade name Aqua-Lung) that lets divers breathe under water; scuba is an acronym for self-contained underwater breathing apparatus
 aquamarine	n|a transparent variety of beryl that is blue green in color	n|a shade of blue tinged with green
 aquanaut	n|an underwater swimmer equipped with a face mask and foot fins and either a snorkel or an air cylinder	n|a skilled worker who can live in underwater installations and participate in scientific research
@@ -990,6 +1243,7 @@ aquavit	n|Scandinavian liquor usually flavored with caraway seeds
 aqueduct	n|a conduit that resembles a bridge but carries water over a valley
 aqueous	a|similar to or containing or dissolved in water; "aqueous solutions"	a|produced by the action of water
 aquicultural	a|of or relating to aquiculture; "aquacultural methods"; "hydroponic lettuce"
+aquiculture	n|a technique of growing plants (without soil) in water containing dissolved nutrients
 aquifer	n|underground bed or layer yielding ground water for wells and springs etc
 aquiferous	a|of or relating to an aquifer
 aquila	n|a constellation in the Milky Way near Cygnus; contains the star Altair	n|the provincial capital of the Abruzzi region in central Italy	n|a genus of Accipitridae
@@ -1005,6 +1259,7 @@ arabia	n|a peninsula between the Red Sea and the Persian Gulf; strategically imp
 arabian	n|a member of a Semitic people originally from the Arabian peninsula and surrounding territories who speaks Arabic and who inhabits much of the Middle East and northern Africa	n|a spirited graceful and intelligent riding horse native to Arabia	a|relating to or associated with Arabia or its people; "Arabian Nights"; "Arabian Sea"	a|of or relating to Arabian horses
 arabic	a|relating to or characteristic of Arabs; "Arabic languages"
 arability	n|the quality of land that is appropriate for cultivation
+arabis	n|annual to perennial woody herbs of temperate North America, Europe and Asia: rockcress
 arabist	n|a scholar who specializes in Arab languages and culture
 arable	a|(of farmland) capable of being farmed productively
 araceous	a|relating to a plant of the family Araceae
@@ -1053,10 +1308,13 @@ arborescent	a|resembling a tree in form and branching structure; "arborescent co
 arboretum	n|a facility where trees and shrubs are cultivated for exhibition
 arboriculture	n|the tending of and caring for trees
 arboriculturist	n|someone trained in forestry
+arborisation	s|British: Non-Oxford British English standard spelling of arborization (“branching, tree-like formation”)
+arborise	v|branch out like trees; "nerve fibers arborize"
 arborist	n|a specialist in treating damaged trees
 arborize	v|branch out like trees; "nerve fibers arborize"
 arborous	a|of or relating to or formed by trees; "an arborous roof"
 arborvitae	n|any of several Asian and North American conifers of the genera Thuja and Thujopsis
+arbour	n|a framework that supports climbing plants; "the arbor provided a shady resting place in the park"
 arbovirus	n|a large heterogeneous group of RNA viruses divisible into groups on the basis of the virions; they have been recovered from arthropods, bats, and rodents; most are borne by arthropods; they are linked by the epidemiologic concept of transmission between vertebrate hosts by arthropod vectors (mosquitoes, ticks, sandflies, midges, etc.) that feed on blood; they can cause mild fevers, hepatitis, hemorrhagic fever, and encephalitis
 arbutus	n|any of several evergreen shrubs of the genus Arbutus of temperate Europe and America
 arc	n|electrical conduction through a gas in an applied electric field	n|a continuous portion of a circle	n|something curved in shape	v|form an arch or curve; "her back arches"; "her hips curve nicely"
@@ -1067,6 +1325,7 @@ arcanum	n|information known only to a special group; "the secret of Cajun cookin
 arccosine	n|the inverse function of the cosine; the angle that has a cosine equal to a given number
 arced	a|forming or resembling an arch; "an arched ceiling"
 arch	n|a curved shape in the vertical plane that spans an opening	n|a curved bony structure supporting or enclosing organs (especially the inner sides of the feet)	n|a passageway under a curved masonry construction; "they built a triumphal arch to memorialize their victory"	v|form an arch or curve; "her back arches"; "her hips curve nicely"	a|(used of behavior or attitude) characteristic of those who treat others with condescension	a|naughtily or annoyingly playful; "teasing and worrying with impish laughter"; "a wicked prank"
+archaean	a|of or relating to the earliest known rocks formed during the Precambrian Eon
 archaebacteria	n|considered ancient life forms that evolved separately from bacteria and blue-green algae
 archaebacterium	n|considered ancient life forms that evolved separately from bacteria and blue-green algae
 archaeologic	a|related to or dealing with or devoted to archaeology; "an archaeological dig"; "a dramatic archaeological discovery"
@@ -1076,7 +1335,10 @@ archaeology	n|the branch of anthropology that studies prehistoric people and the
 archaeopteryx	n|extinct primitive toothed bird of the Jurassic period having a long feathered tail and hollow bones; usually considered the most primitive of all birds
 archaeornis	n|extinct primitive toothed bird with a long feathered tail and three free clawed digits on each wing
 archaic	a|so extremely old as seeming to belong to an earlier period; "a ramshackle antediluvian tenement"; "antediluvian ideas"; "archaic laws"	a|little evolved from or characteristic of an earlier ancestral type; "archaic forms of life"; "primitive mammals"; "the okapi is a short-necked primitive cousin of the giraffe"
+archaicise	s|British: Non-Oxford British English standard spelling of archaicize
 archaicism	n|the use of an archaic expression
+archaicize	s|British: to archaize
+archaise	v|give an archaic appearance of character to; "archaized craftwork"
 archaism	n|the use of an archaic expression
 archaist	n|a person who archaizes	n|an expert or collector of antiquities
 archaistic	a|imitative of an archaic style or manner; "archaistic writing"
@@ -1099,6 +1361,10 @@ archegonial	a|of or relating to an archegonium
 archegoniate	a|of or relating to an archegonium
 archegonium	n|a female sex organ occurring in mosses, ferns, and most gymnosperms
 archenteron	n|central cavity of the gastrula; becomes the intestinal or digestive cavity
+archeologic	a|related to or dealing with or devoted to archaeology; "an archaeological dig"; "a dramatic archaeological discovery"
+archeological	a|related to or dealing with or devoted to archaeology; "an archaeological dig"; "a dramatic archaeological discovery"
+archeologist	n|an anthropologist who studies prehistoric people and their culture
+archeology	n|the branch of anthropology that studies prehistoric people and their cultures
 archer	n|a person who is expert in the use of a bow and arrow
 archerfish	n|any of several small freshwater fishes that catch insects by squirting water at them and knocking them into the water; found in Indonesia and Australia
 archery	n|the sport of shooting arrows with a bow
@@ -1107,6 +1373,7 @@ archesporial	a|of or relating to the cells in a sporangium that give rise to spo
 archesporium	n|primitive cell or group of cells from which a mother cell develops
 archetypal	a|representing or constituting an original type after which other similar things are patterned; "archetypal patterns"; "she was the prototypal student activist"
 archetype	n|something that serves as a model or a basis for making copies; "this painting is a copy of the original"
+archetypical	a|representing or constituting an original type after which other similar things are patterned; "archetypal patterns"; "she was the prototypal student activist"
 archidiaconal	a|of or relating to an archdeacon or his office
 archidiaconate	n|office or position of an archdeacon
 archiepiscopal	a|of or associated with an archbishop; "an archiepiscopal see"
@@ -1128,6 +1395,7 @@ archival	a|of or relating to or contained in or serving as an archive
 archive	n|a depository containing historical records and documents	v|put into an archive
 archives	n|collection of records especially about an institution
 archivist	n|a person in charge of collecting and cataloguing archives
+archlector	s|Irish: eminent scholastic, used as a title
 archly	r|in an arch manner; with playful slyness or roguishness
 archness	n|inappropriate playfulness
 archosaur	n|extinct reptiles including: dinosaurs; plesiosaurs; pterosaurs; ichthyosaurs; thecodonts
@@ -1144,10 +1412,12 @@ arctiid	n|stout-bodied broad-winged moth with conspicuously striped or spotted w
 arcturus	n|the 4th brightest star and the brightest star in the constellation Bootes; 36 light-years from Earth
 arcuate	a|forming or resembling an arch; "an arched ceiling"
 arcus	n|a whitish deposit in the shape of an arc that is sometimes seen in the cornea
+ard	s|slang: Okay; average; nothing special
 ardeb	n|a unit of dry measure used in Egypt
 ardent	a|characterized by intense emotion; "ardent love"; "an ardent lover"; "a fervent desire to change society"; "a fervent admirer"; "fiery oratory"; "an impassioned appeal"; "a torrid love affair"	a|characterized by strong enthusiasm; "ardent revolutionaries"; "warm support"	a|glowing or shining like fire; "from rank to rank she darts her ardent eyes"- Alexander Pope; "frightened by his ardent burning eyes"
 ardently	r|in an ardent manner; "the spirit of God knew very well that there was a deeper question to be settled before there could be the intervention in power that was so ardently desired"
 ardor	n|a feeling of strong eagerness (usually in favor of a person or cause); "they were imbued with a revolutionary ardor"; "he felt a kind of religious zeal"	n|intense feeling of love	n|feelings of great warmth and intensity; "he spoke with great ardor"
+ardour	n|a feeling of strong eagerness (usually in favor of a person or cause); "they were imbued with a revolutionary ardor"; "he felt a kind of religious zeal"	n|intense feeling of love	n|feelings of great warmth and intensity; "he spoke with great ardor"
 arduous	a|characterized by effort to the point of exhaustion; especially physical effort; "worked their arduous way up the mining valley"; "a grueling campaign"; "hard labor"; "heavy work"; "heavy going"; "spent many laborious hours on the project"; "set a punishing pace"	a|taxing to the utmost; testing powers of endurance; "his final, straining burst of speed"; "a strenuous task"; "your willingness after these six arduous days to remain here"- F.D.Roosevelt	a|difficult to accomplish; demanding considerable mental effort and skill; "the arduous work of preparing a dictionary"
 arduously	r|in an arduous manner; "they worked arduously"
 arduousness	n|extreme effortfulness
@@ -1156,6 +1426,7 @@ area	n|a particular geographical region of indefinite boundary (usually serving 
 areal	a|of or relating to or involving an area
 areaway	n|a passageway between buildings or giving access to a basement
 areca	n|any of several tall tropical palms native to southeastern Asia having egg-shaped nuts
+areet	s|northern English: pronunciation spelling of all right
 arena	n|a particular environment or walk of life; "his social sphere is limited"; "it was a closed area of employment"; "he's out of my orbit"	n|the central area of an ancient Roman amphitheater where contests and spectacles were held; especially an area that was strewn with sand	n|a large structure for open-air sports or entertainments
 arenaceous	a|resembling or containing or abounding in sand; or growing in sandy areas; "arenaceous limestone"; "arenaceous grasses"
 arenicolous	a|growing or living or burrowing in sand; "arenicolous worms"
@@ -1177,6 +1448,7 @@ argentine	n|any of various small silver-scaled salmon-like marine fishes	a|of or
 argentinian	n|a native or inhabitant of Argentina	a|of or relating to or characteristic of Argentina or its people; "Argentinian tango"
 argentite	n|a valuable silver ore consisting of silver sulfide (Ag2S)
 argentous	a|relating to compounds in which silver is univalent
+argh	s|northern English dialect: Timid; cowardly
 argil	n|a white clay (especially a white clay used by potters)
 argillaceous	a|resembling or containing clay; "argillaceous rocks"
 argillite	n|a sedimentary rock differing from shale in being bound by silica and from slate in having no slate cleavages
@@ -1199,7 +1471,9 @@ argumentation	n|a discussion in which reasons are advanced for and against some 
 argumentative	a|given to or characterized by argument; "an argumentative discourse"; "argumentative to the point of being cantankerous"; "an intelligent but argumentative child"
 argumentatively	r|in a disputatious manner
 argus	n|large brilliantly patterned East Indian pheasant
+argy	s|British slang: the first half of "argy-bargy", a noisy quarrel
 argyle	n|a covered gravy holder of silver or other metal containing a detachable central vessel for hot water to keep the gravy warm	n|a design consisting of a pattern of varicolored diamonds on a solid background (originally for knitted articles); patterned after the tartan of a clan in western Scotland	n|a sock knitted or woven with an argyle design (usually used in the plural)
+argyll	n|a covered gravy holder of silver or other metal containing a detachable central vessel for hot water to keep the gravy warm	n|a design consisting of a pattern of varicolored diamonds on a solid background (originally for knitted articles); patterned after the tartan of a clan in western Scotland	n|a sock knitted or woven with an argyle design (usually used in the plural)
 argyrodite	n|a rare steel-grey mineral consisting of silver and germanium and sulfur
 aria	n|an elaborate song for solo voice
 ariadne	n|beautiful daughter of Minos and Pasiphae; she fell in love with Theseus and gave him the thread with which he found his way out of the Minotaur's labyrinth
@@ -1215,6 +1489,7 @@ ariled	a|(of some seeds) having a fleshy and usually brightly colored cover
 arillate	a|(of some seeds) having a fleshy and usually brightly colored cover
 ariose	a|having a melody (as distinguished from recitative)
 arioso	n|(music) a short recitative that is melodic but is not an aria
+aris	s|Cockney slang: arse
 arise	v|come into existence; take on form or shape; "A new religious movement originated in that country"; "a love that sprang up from friendship"; "the idea for the book grew out of a short story"; "An interesting phenomenon uprose"	v|originate or come into being; "a question arose"	v|rise to one's feet; "The audience got up and applauded"
 arista	n|bristlelike process near the tip of the antenna of certain flies
 aristarchus	n|an ancient Greek grammarian remembered for his commentary on the Iliad and Odyssey (circa 217-145 BC)	n|a bright crater on the Moon
@@ -1272,6 +1547,9 @@ armorer	n|a worker skilled in making armor or arms; "a sword made by a famous En
 armorial	a|of or relating to heraldry or heraldic arms; "armorial bearing"
 armory	n|a collection of resources; "he dipped into his intellectual armory to find an answer"	n|all the weapons and equipment that a country has	n|a military structure where arms and ammunition and other military equipment are stored and training is given in the use of arms
 armour	n|a military unit consisting of armored fighting vehicles	n|protective covering made of metal and used in combat	n|tough more-or-less rigid protective covering of an animal or plant	v|equip with armor
+armoured	a|used of animals; provided with protective covering	a|protected by armor (used of persons or things military)
+armourer	n|a worker skilled in making armor or arms; "a sword made by a famous English armorer"	n|an enlisted man responsible for the upkeep of small arms and machine guns etc.	n|a manufacturer of firearms
+armoury	n|a collection of resources; "he dipped into his intellectual armory to find an answer"	n|all the weapons and equipment that a country has	n|a military structure where arms and ammunition and other military equipment are stored and training is given in the use of arms
 armpit	n|the hollow under the arm where it is joined to the shoulder; "they were up to their armpits in water"
 armrest	n|a support for the arm
 arms	n|weapons considered collectively	n|the official symbols of a family, state, etc.
@@ -1282,10 +1560,12 @@ arnhem	n|a city in the central Netherlands on the lower Rhine River; site of a b
 arnica	n|used especially in treating bruises	n|any of various rhizomatous usually perennial plants of the genus Arnica	n|an ointment used in treating bruises
 arno	n|a river in central Italy rising in the Apennines and flowing through Florence and Pisa to the Ligurian Sea
 arnold	n|English poet and literary critic (1822-1888)	n|United States general and traitor in the American Revolution; in 1780 his plan to surrender West Point to the British was foiled (1741-1801)
+arnut	s|Scots: the earthnut
 aroid	n|any plant of the family Araceae; have small flowers massed on a spadix surrounded by a large spathe	a|relating to a plant of the family Araceae
 aroma	n|any property detected by the olfactory system	n|a distinctive odor that is pleasant
 aromatherapy	n|the therapeutic use of aromatic plant extracts and essential oils in baths or massage
 aromatic	a|(chemistry) of or relating to or containing one or more benzene rings; "an aromatic organic compound"	a|having a strong pleasant odor; "the pine woods were more redolent"- Jean Stafford
+aromatise	v|fill or impregnate with an odor; "orange blossoms perfumed the air in the garden"
 aromatize	v|fill or impregnate with an odor; "orange blossoms perfumed the air in the garden"
 around	r|in the area or vicinity; "a few spectators standing about"; "hanging around"; "waited around for the next flight"	r|by a circular or circuitous route; "He came all the way around the base"; "the road goes around the pond"	r|used of movement to or among many different places or in no particular direction; "wandering about with no place to go"; "people were rushing about"; "news gets around (or about)"; "traveled around in Asia"; "he needs advice from someone who's been around"; "she sleeps around"
 arousal	n|the act of arousing; "the purpose of art is the arousal of emotions"	n|a state of heightened physiological activity	n|awakening from sleep
@@ -1295,7 +1575,9 @@ arouser	n|someone who rouses others from sleep
 arpeggio	n|a chord whose notes are played in rapid succession rather than simultaneously
 arpent	n|a former French unit of area; equal approximately to an acre
 arquebus	n|an obsolete firearm with a long barrel
+arr	s|Yorkshire: Yes
 arrack	n|any of various strong liquors distilled from the fermented sap of toddy palms or from fermented molasses
+arrah	s|slang: an expletive, expressing anger or deep emotion
 arraign	v|call before a court to answer an indictment	v|accuse of a wrong or an inadequacy
 arraignment	n|a legal document calling someone to court to answer an indictment
 arrange	v|put into a proper or systematic order; "arrange the books on the shelves in chronological order"	v|make arrangements for; "Can you arrange a meeting with the President?"	v|plan, organize, and carry out (an event); "the neighboring tribe staged an invasion"
@@ -1307,9 +1589,11 @@ arras	n|a wall hanging of heavy handwoven fabric often with pictorial designs
 array	n|an orderly arrangement; "an array of troops in battle order"	n|an impressive display; "it was a bewildering array of books"; "his tools were in an orderly array on the basement wall"	n|especially fine or decorative clothing	v|lay out orderly or logically in a line or as if in a line; "lay out the clothes"; "lay out the arguments"	v|align oneself with a group or a way of thinking
 arrayed	a|in ceremonial attire and paraphernalia; "professors arrayed in robes"
 arrears	n|the state of being behind in payments; "an account in arrears"	n|an unpaid overdue debt
+arrentation	s|British: a letting or renting, especially a licence to enclose land in a forest with a low hedge and ditch, under a yearly rent
 arrest	n|the act of apprehending (especially apprehending a criminal); "the policeman on the beat got credit for the collar"	n|the state of inactivity following an interruption; "the negotiations were in arrest"; "held them in check"; "during the halt he got some lunch"; "the momentary stay enabled him to escape the blow"; "he spent the entire stop in his seat"	v|take into custody; "the police nabbed the suspected criminals"	v|hold back, as of a danger or an enemy; check the expansion or influence of; "Arrest the downward trend"; "Check the growth of communism in South East Asia"; "Contain the rebel movement"; "Turn back the tide of communism"	v|attract and fix; "His look caught her"; "She caught his eye"; "Catch the attention of the waiter"
 arrester	n|a restraint that slows airplanes as they land on the flight deck of an aircraft carrier
 arresting	a|commanding attention; "an arresting drawing of people turning into animals"; "a sensational concert--one never to be forgotten"; "a stunning performance"
+arrestment	s|Scots: the process that prohibits a debtor from making payment to the creditor until another debt due to the person making use of the…
 arrhenius	n|Swedish chemist and physicist noted for his theory of chemical dissociation (1859-1927)
 arrhythmia	n|an abnormal rate of muscle contractions in the heart
 arrhythmic	a|lacking a steady rhythm; "an arrhythmic heartbeat"	a|without regard for rhythm
@@ -1332,7 +1616,26 @@ arrowroot	n|a nutritive starch obtained from the root of the arrowroot plant	n|w
 arrowworm	n|any worm of the Chaetognatha; transparent marine worm with horizontal lateral and caudal fins and a row of movable curved spines at each side of the mouth
 arroyo	n|a stream or brook
 arse	n|the fleshy part of the human body that you sit on; "he deserves a good kick in the butt"; "are you going to sit on your fanny and do nothing?"	n|vulgar slang for anus
+arseache	s|British: synonym of assache (“pain in the ass”)
+arsebiscuit	s|Irish slang: alternative form of arse biscuit
+arsebreath	s|Irish slang: an annoying or contemptible person with bad breath; also any annoying or contemptible person
+arsecheek	s|slang: a buttock
+arseclown	s|British slang: alternative form of assclown
+arseface	s|Irish slang: a contemptible person; also an ugly person
+arsefucker	s|Irish: alternative form of assfucker
+arseful	s|slang: Enough to fill a person's arse
+arsehat	s|Irish slang: UK standard spelling of asshat
+arsehattery	s|British slang: alternative form of asshattery
+arsehead	s|Irish slang: an idiotic or undesirable person
 arsehole	n|vulgar slang for anus
+arseholery	s|British slang: Obnoxious behavior
+arsehood	s|Irish: the state or quality of being an arse
+arselick	s|Irish slang: to act in a sycophantic or obsequious manner
+arselicker	s|British: alternative form of ass-licker
+arseling	s|Scots: Backwards
+arselong	s|British dialect: Backwards; on one's arse
+arsemunch	s|Irish slang: alternative form of assmunch
+arsemuncher	s|Irish slang: alternative form of assmuncher
 arsenal	n|all the weapons and equipment that a country has	n|a military structure where arms and ammunition and other military equipment are stored and training is given in the use of arms	n|a place where arms are manufactured
 arsenate	n|a salt or ester of arsenic acid
 arsenic	n|a white powdered poisonous trioxide of arsenic; used in manufacturing glass and as a pesticide (rat poison) and weed killer	n|a very poisonous metallic element that has three allotropic forms; arsenic and arsenic compounds are used as herbicides and insecticides and various alloys; found in arsenopyrite and orpiment and realgar
@@ -1340,15 +1643,22 @@ arsenical	n|a pesticide or drug containing arsenic	a|relating to or containing a
 arsenide	n|a compound of arsenic with a more positive element
 arsenious	a|relating to compounds in which arsenic is trivalent
 arsenopyrite	n|a silver-white or grey ore of arsenic
+arsewash	s|Irish slang: Nonsense
+arseways	s|Irish slang: Badly or wrongly; in the wrong position; also Anally
+arsewipe	s|Irish slang: Toilet paper; also a useless or annoying person
+arsey	s|Irish slang: Unpleasant, especially in a sarcastic, grumpy or haughty manner; also Lucky
 arsine	n|a poisonous colorless flammable gas used in organic synthesis and to dope transistors and as a poison gas in warfare
+arslikhan	s|British slang: Overt flattery, especially in print
 arson	n|malicious burning to destroy property; "the British term for arson is fire-raising"
 arsonist	n|a criminal who illegally sets fire to property
 art	n|the products of human creativity; works of art collectively; "an art exhibition"; "a collection of fine art"	n|the creation of beautiful or significant things; "art does not need to be innovative to be good"; "I was never any good at art"; "he said that architecture is the art of wasting space beautifully"	n|a superior skill that you can learn by study and practice and observation; "the art of conversation"; "it's quite an art"
 artaxerxes	n|king of Persia who subdued numerous revolutions and made peace with Sparta (?-359 BC)	n|king of Persia who sanctioned the practice of Judaism in Jerusalem (?-424 BC)
+artefact	n|a man-made object taken as a whole
 artefactual	a|of or relating to artifacts
 artemis	n|(Greek mythology) the virgin goddess of the hunt and the Moon; daughter of Leto and twin sister of Apollo; identified with Roman Diana
 artemisia	n|any of various composite shrubs or herbs of the genus Artemisia having aromatic green or greyish foliage
 arterial	a|of or involving or contained in the arteries; "arterial disease"; "the arterial system"; "arterial blood"
+arterialise	v|change venous blood into arterial blood
 arterialize	v|change venous blood into arterial blood
 arteriogram	n|an X ray of an artery filled with a contrast medium
 arteriography	n|roentgenographic examination of arteries
@@ -1415,16 +1725,22 @@ artless	a|characterized by an inability to mask your feelings; not devious; "an 
 artlessly	r|in a crude and unskilled manner; "an inexpertly constructed lean-to"	r|in an ingenuous manner; "she answered the judge's questions artlessly"
 artlessness	n|the quality of innocent naivete	n|ingenuousness by virtue of being free from artful deceit
 arts	n|studies intended to provide general knowledge and intellectual skills (rather than occupational or professional skills); "the college of arts and sciences"
+artsploitation	s|slang: a genre of art that relies on self-reference
 artwork	n|photographs or other visual representations in a printed publication; "the publisher was responsible for all the artwork in the book"
 arty	a|showily imitative of art or artists
 aruba	n|a popular island resort in the Netherlands Antilles
 arugula	n|erect European annual often grown as a salad crop to be harvested when young and tender
 arum	n|starch resembling sago that is obtained from cuckoopint root	n|any plant of the family Araceae; have small flowers massed on a spadix surrounded by a large spathe
 arundinaceous	a|of or relating to or resembling reedlike plants of the genus Arundinaria
+arval	s|northern English: a funeral feast or wake at which bread and ale was served, traditional in Scotland, the North of England, and among the Norse
+arvy	s|British: Afternoon
+ary	s|British dialect: any
 aryan	n|(according to Nazi doctrine) a Caucasian person of Nordic descent (and not a Jew)	n|a member of the prehistoric people who spoke Proto-Indo European	a|of or relating to the former Indo-European people; "Indo-European migrations"
+arytaenoid	n|either of two small cartilages at the back of the larynx to which the vocal folds are attached
 arytenoid	n|either of two small cartilages at the back of the larynx to which the vocal folds are attached
 as	n|a very poisonous metallic element that has three allotropic forms; arsenic and arsenic compounds are used as herbicides and insecticides and various alloys; found in arsenopyrite and orpiment and realgar	n|a United States territory on the eastern part of the island of Samoa	r|to the same degree (often followed by `as'); "they were equally beautiful"; "birds were singing and the child sang as sweetly"; "sang as sweetly as a nightingale"; "he is every bit as mean as she is"
 asafetida	n|the brownish gum resin of various plants; has strong taste and odor; formerly used as an antispasmodic
+asafoetida	n|the brownish gum resin of various plants; has strong taste and odor; formerly used as an antispasmodic
 asama	n|a volcano in central Honshu near Nagano; one of the largest volcanoes in Japan (8,340 feet)
 asana	n|(Hinduism) a posture or manner of sitting (as in the practice of yoga)
 asarabacca	n|thick creeping evergreen herb of western Europe
@@ -1436,6 +1752,9 @@ ascendable	a|capable of being ascended
 ascendance	n|the state that exists when one person or group has power over another; "her apparent dominance of her husband was really her attempt to make him pay attention to her"
 ascendancy	n|the state that exists when one person or group has power over another; "her apparent dominance of her husband was really her attempt to make him pay attention to her"
 ascendant	n|position or state of being dominant or in control; "that idea was in the ascendant"	n|someone from whom you are descended (but usually more remote than a grandparent)	a|tending or directed upward; "rooted and ascendant strength like that of foliage"- John Ruskin	a|most powerful or important or influential; "the economically ascendant class"; "D-day is considered the dominating event of the war in Europe"
+ascendence	n|the state that exists when one person or group has power over another; "her apparent dominance of her husband was really her attempt to make him pay attention to her"
+ascendency	n|the state that exists when one person or group has power over another; "her apparent dominance of her husband was really her attempt to make him pay attention to her"
+ascendent	n|position or state of being dominant or in control; "that idea was in the ascendant"	n|someone from whom you are descended (but usually more remote than a grandparent)	a|tending or directed upward; "rooted and ascendant strength like that of foliage"- John Ruskin	a|most powerful or important or influential; "the economically ascendant class"; "D-day is considered the dominating event of the war in Europe"
 ascender	n|someone who ascends	n|a lowercase letter that has a part extending above other lowercase letters	n|(printing) the part of tall lowercase letters that extends above the other lowercase letters
 ascendible	a|capable of being ascended
 ascending	n|the act of changing location in an upward direction	a|moving or going or growing upward; "the ascending plane"; "the ascending staircase"; "the ascending stems of chickweed"
@@ -1490,6 +1809,7 @@ ashkenazi	n|a Jew of eastern European or German descent
 ashkhabad	n|the capital and largest city of Turkmenistan
 ashlar	n|a rectangular block of hewn stone used for building purposes
 ashore	r|towards the shore from the water; "we invited them ashore"
+ashplant	s|Irish: a walking stick
 ashram	n|a place of religious retreat modeled after the Indian ashram	n|(India) a place of religious retreat for Hindus
 ashtray	n|a receptacle for the ash from smokers' cigars or cigarettes
 ashurbanipal	n|king of Assyria who built a magnificent palace and library at Nineveh (668-627 BC)
@@ -1504,13 +1824,16 @@ asininity	n|the quality of being asinine; stupidity combined with stubbornness
 ask	v|make a request or demand for something to somebody; "She asked him for a loan"	v|direct or put; seek an answer to; "ask a question"	v|consider obligatory; request and expect; "We require our secretary to be on time"; "Aren't we asking too much of these children?"; "I expect my students to arrive in time for their lessons"
 askance	a|(used especially of glances) directed to one side with or as if with doubt or suspicion or envy; "her eyes with their misted askance look"- Elizabeth Bowen; "sidelong glances"	r|with suspicion or disapproval; "he looked askance at the offer"	r|with a side or oblique glance; "did not quite turn all the way back but looked askance at me with her dark eyes"
 askant	a|(used especially of glances) directed to one side with or as if with doubt or suspicion or envy; "her eyes with their misted askance look"- Elizabeth Bowen; "sidelong glances"
+askar	s|London slang: Police
 asker	n|someone who asks a question
 askew	a|turned or twisted toward one side; "a...youth with a gorgeous red necktie all awry"- G.K.Chesterton; "his wig was, as the British say, skew-whiff"	r|turned or twisted to one side; "rugs lying askew"; "with his necktie twisted awry"
+askhole	s|American slang: a person who asks for advice but refuses to follow it; also a person who asks excessive or offensive questions or favors
 asking	n|the verbal act of requesting
 aslant	a|having an oblique or slanted direction	r|over or across in a slanting direction	r|at an oblique angle; "the sun shone aslant into his face"
 asleep	a|in a state of sleep; "were all asleep when the phone rang"; "fell asleep at the wheel"	a|lacking sensation; "my foot is asleep"; "numb with cold"	a|dead; "he is deceased"; "our dear departed friend"	r|into a sleeping state; "he fell asleep"	r|in the sleep of death
 aslope	a|having an oblique or slanted direction
 asmara	n|the capital of Eritrea
+asnooze	s|slang: asleep
 asocial	a|given to avoiding association with others; "bears are asocial secretive animals"; "are you asocial or do you just enjoy living in the Antarctic?"	a|hostile to or disruptive of normal standards of social behavior; "criminal behavior or conduct that violates the rights of other individuals is antisocial"; "crimes...and other asocial behavior"; "an antisocial deed"
 asp	n|of southern Europe; similar to but smaller than the adder	n|cobra used by the Pharaohs as a symbol of their power over life and death
 asparaginase	n|antineoplastic drug (trade name Elspar) sometimes used to treat lymphoblastic leukemia
@@ -1529,6 +1852,7 @@ aspersion	n|a disparaging remark; "in the 19th century any reference to female s
 aspersorium	n|the basin or other vessel that holds holy water in Roman Catholic Churches	n|a short-handled device with a globe containing a sponge; used for sprinkling holy water
 asphalt	n|mixed asphalt and crushed gravel or sand; used especially for paving but also for roofing	n|a dark bituminous substance found in natural beds and as residue from petroleum distillation; consists mainly of hydrocarbons	v|cover with tar or asphalt; "asphalt the driveway"
 asphaltic	a|containing asphalt; "asphaltic residues"
+asphaltisation	s|British: alternative spelling of asphaltization
 aspheric	a|varying slightly from a perfectly spherical shape
 aspherical	a|varying slightly from a perfectly spherical shape
 asphodel	n|any of various chiefly Mediterranean plants of the genera Asphodeline and Asphodelus having linear leaves and racemes of white or pink or yellow flowers
@@ -1551,6 +1875,7 @@ aspiring	a|desiring or striving for recognition or advancement
 asquint	a|(used especially of glances) directed to one side with or as if with doubt or suspicion or envy; "her eyes with their misted askance look"- Elizabeth Bowen; "sidelong glances"
 ass	n|the fleshy part of the human body that you sit on; "he deserves a good kick in the butt"; "are you going to sit on your fanny and do nothing?"	n|a pompous fool	n|hardy and sure-footed animal smaller and with longer ears than the horse
 assagai	n|the slender spear of the Bantu-speaking people of Africa
+assage	s|slang: Ass, in the sense of buttocks, and in related idioms
 assail	v|attack someone physically or emotionally; "The mugger assaulted the woman"; "Nightmares assailed him regularly"	v|launch an attack or assault on; begin hostilities or start warfare with; "Hitler attacked Poland on September 1, 1939 and started World War II"; "Serbian forces assailed Bosnian towns all week"	v|attack in speech or writing; "The editors of the left-leaning paper attacked the new House Speaker"
 assailable	a|not defended or capable of being defended; "an open city"; "open to attack"
 assailant	n|someone who attacks
@@ -1566,6 +1891,13 @@ assaulter	n|someone who attacks
 assaultive	a|disposed to attack
 assay	n|an appraisal of the state of affairs; "they made an assay of the contents"; "a check on its dependability under stress"	n|a substance that is undergoing an analysis of its components	n|a written report of the results of an analysis of the composition of some substance	v|analyze (chemical substances)	v|make an effort or attempt; "He tried to shake off his fears"; "The infant had essayed a few wobbly steps"; "The police attempted to stop the thief"; "He sought to improve himself"; "She always seeks to do good in the world"
 assayer	n|an analyst who assays (performs chemical tests on) metals
+assbag	s|American slang: a colostomy bag
+assbreath	s|American slang: alternative form of arsebreath
+assbucket	s|slang: a worthless or objectionable person or thing
+assbutt	s|slang: a term of abuse
+asscheek	s|American slang: a buttock
+assclown	s|American slang: a jerk; a buffoon; a person who is inept or ill-behaved to the point of being found laughable by others; also a jerk; a buffoon; a person who uses their nature to bring humor to others, but ends up being the butt of a joke
+assclownery	s|slang: a form of behavior that is rude, obnoxious, ignorant, or foolish
 assegai	n|the slender spear of the Bantu-speaking people of Africa
 assemblage	n|a group of persons together in one place	n|a system of components assembled together for a particular purpose	n|the social act of assembling; "they demanded the right of assembly"
 assemble	v|create by putting components or members together; "She pieced a quilt"; "He tacked together some verses"; "They set up a committee"	v|collect in one place; "We assembled in the church basement"; "Let's gather in the dining room"	v|get people together; "assemble your colleagues"; "get together all those who are interested in the project"; "gather the close family members"
@@ -1595,7 +1927,15 @@ asset	n|a useful or valuable quality
 assets	n|anything of material value or usefulness that is owned by a person or company
 asseverate	v|state categorically
 asseveration	n|a declaration that is made emphatically (as if no supporting evidence were necessary)
+assface	s|American slang: a contemptible person; also an ugly person
+asshair	s|American slang: the hair on an animal's or individual's buttocks; also a tiny amount; a whit; a jot
+asshat	s|American slang: an obnoxiously ignorant person; a fool
+asshatty	s|slang: Like an asshat; obnoxiously foolish, rude, etc
+asshead	s|slang: an idiotic or undesirable person
 asshole	n|vulgar slang for anus
+assholedom	s|slang: the state or condition of an asshole, or objectionably antisocial person
+assholishly	s|slang: in an assholish manner; rudely
+assholism	s|slang: Consistently antisocial behavior
 assibilate	v|insert a sibilant sound before or after (another sound)	v|change into a sibilant; "In the syllable /si/, the /s/ sibilates in Japanese"
 assibilation	n|the development of a consonant phoneme into a sibilant	n|pronunciation with a sibilant (hissing or whistling) sound
 assiduity	n|great and constant diligence and attention
@@ -1610,6 +1950,7 @@ assignee	n|(law) the party to whom something is assigned (e.g., someone to whom 
 assigning	n|the act of distributing something to designated places or persons; "the first task is the assignment of an address to each datum"
 assignment	n|a duty that you are assigned to perform (especially in the armed forces); "hazardous duty"	n|the instrument by which a claim or right or interest or property is transferred from one person to another	n|the act of distributing something to designated places or persons; "the first task is the assignment of an address to each datum"
 assignor	n|(law) the party who makes an assignment
+assilag	s|Scots: the storm petrel
 assimilable	a|able to be absorbed and incorporated into body tissues
 assimilate	v|take up mentally; "he absorbed the knowledge or beliefs of his tribe"	v|become similar to one's environment; "Immigrants often want to assimilate quickly"	v|make similar; "This country assimilates immigrants very quickly"
 assimilating	a|capable of taking (gas, light, or liquids) into a solution; "an assimilative substance"
@@ -1624,6 +1965,14 @@ assisted	a|having help; often used as a combining form
 assistive	a|giving assistance
 assize	n|the regulation of weights and measures of articles offered for sale	n|an ancient writ issued by a court of assize to the sheriff for the recovery of property
 assizes	n|the county courts of England (replaced in 1971 by Crown courts)
+assjob	s|slang: synonym of buttjob
+asslessness	s|American slang: the quality of being assless
+asslicky	s|American slang: of a person, tending to curry favor with those in power in order to secure some reward, benefit, or perk; also of, pertaining to, or performing anilingus
+assload	s|American slang: a large amount
+assman	s|slang: an individual male who prefers voluptuous buttocks in a female
+assmonkey	s|American slang: an obnoxious or contemptible person; a jerk
+assmunch	s|American slang: a despicable person
+assmuncher	s|slang: Term of abuse
 associability	n|the capability of being easily associated or joined or connected in thought
 associable	a|capable of being associated; "words associable with politics"
 associate	n|a person who joins with others in some activity or endeavor; "he had to consult his associate before continuing"	n|a friend who is frequently in the company of another; "drinking companions"; "comrades in arms"	n|a person with subordinate membership in a society, institution, or commercial enterprise; "associates in the law firm bill at a lower rate than do partners"	v|make a logical or causal connection; "I cannot connect these two pieces of evidence in my mind"; "colligate these facts"; "I cannot relate these events at all"	v|keep company with; hang out with; "He associates with strange people"; "She affiliates with her colleagues"	v|bring or come into association or action; "The churches consociated to fight their dissolution"	a|having partial rights and privileges or subordinate status; "an associate member"; "an associate professor"
@@ -1633,12 +1982,19 @@ associational	a|of or relating to associations or associationism
 associationism	n|(psychology) a theory that association is the basic principle of mental activity
 associative	a|characterized by or causing or resulting from the process of bringing ideas or events together in memory or imagination; "associative learning"
 assoil	v|pronounce not guilty of criminal charges; "The suspect was cleared of the murder charges"
+assoilzie	s|Scots: to absolve or release (someone) from blame or sin; to forgive, to pardon; also Followed by from or of: to acquit (someone) from a criminal charge; to find (someone) not guilty; to clear
 assonance	n|the repetition of similar vowels in the stressed syllables of successive words
 assonant	a|having the same sound (especially the same vowel sound) occurring in successive stressed syllables; "note the assonant words and syllables in `tilting at windmills'"	a|having the same vowel sound occurring with different consonants in successive words or stressed syllables
 assonate	v|correspond in vowel sounds; rhyme in assonance; "The accented vowels assonated in this poem"
 assort	v|keep company with; hang out with; "He associates with strange people"; "She affiliates with her colleagues"	v|arrange or order by classes or categories; "How would you classify these pottery shards--are they prehistoric?"
 assorted	a|consisting of a haphazard assortment of different kinds; "an arrangement of assorted spring flowers"; "assorted sizes"; "miscellaneous accessories"; "a mixed program of baroque and contemporary music"; "a motley crew"; "sundry sciences commonly known as social"- I.A.Richards	a|of many different kinds purposefully arranged but lacking any uniformity; "assorted sizes"; "his disguises are many and various"; "various experiments have failed to disprove the theory"; "cited various reasons for his behavior"
 assortment	n|a collection containing a variety of sorts of things; "a great assortment of cars was on display"; "he had a variety of disorders"; "a veritable smorgasbord of religions"	n|the act of distributing things into classes or categories of the same type
+assplant	s|American slang: an unintentional landing on one's buttocks; also to land on one's buttocks (unintentionally)
+assprint	s|American slang: the mark or impression left by buttocks having been pressed against a surface
+asspussy	s|American slang: the anus, as the receiving orifice in anal sex
+assrun	s|American slang: to follow (a player in a first-person shooter game) in order to shoot them from behind
+asston	s|American slang: a large amount; an assload
+asstunnel	s|slang: Rectum
 assuage	v|cause to be more favorably inclined; gain the good will of; "She managed to mollify the angry customer"	v|satisfy (thirst); "The cold water quenched his thirst"	v|provide physical relief, as from pain; "This pill will relieve your headaches"
 assuagement	n|the feeling that comes when something burdensome is removed or reduced; "as he heard the news he was suddenly flooded with relief"
 assuasive	a|freeing from fear and anxiety
@@ -1654,14 +2010,19 @@ assuredly	r|without a doubt; "the grammar schools were assuredly not intended fo
 assuredness	n|great coolness and composure under strain; "keep your cool"
 assurgent	a|rising from the sea; "a seahorse assurgent"	a|growing or extending upward; "an assurgent stem or leaf"
 assuring	a|giving confidence
+asswad	s|American slang: an obnoxious person; a jerk
+asswagon	s|slang: a term of abuse
+asswards	s|American slang: Ass first; backwards
 assyria	n|an ancient kingdom in northern Mesopotamia which is in present-day Iraq
 assyrian	n|an inhabitant of ancient Assyria	n|the language of modern Iraq	n|an extinct language of the Assyrians in ancient Mesopotamia
+astaghfirullah	s|London slang: an expression of disbelief, disapproval, surprise, shock, etc
 astaire	n|United States dancer and cinema actor noted for his original and graceful tap dancing (1899-1987)
 astana	n|remote city of Kazakhstan that (ostensibly for security reasons) was made the capital in 1998
 astarte	n|an ancient Phoenician goddess of love and fertility; the Phoenician counterpart to Ishtar
 astasia	n|inability to stand due to muscular incoordination
 astatic	a|not static or stable
 astatine	n|a highly unstable radioactive element (the heaviest of the halogen series); a decay product of uranium and thorium
+asteer	s|Scots: alternative form of astir
 aster	n|any of various chiefly fall-blooming herbs of the genus Aster with showy daisylike flowers	n|star-shaped structure formed in the cytoplasm of a cell having fibers like rays that surround the centrosome during mitosis
 astereognosis	n|a loss of the ability to recognize objects by handling them
 asteriated	a|(of some crystals especially gemstones) exhibiting asterism
@@ -1686,6 +2047,7 @@ astigmia	n|(ophthalmology) impaired eyesight resulting usually from irregular co
 astilbe	n|any plant of the genus Astilbe having compound leaves and showy panicles of tiny colorful flowers
 astir	a|out of bed; "are they astir yet?"; "up by seven each morning"	a|on the move; "up and about"; "the whole town was astir over the incident"
 astomatous	a|having no mouth or mouthlike opening
+aston	s|British: a lower third
 astonied	a|filled with the emotional impact of overwhelming surprise or shock; "an amazed audience gave the magician a standing ovation"; "I stood enthralled, astonished by the vastness and majesty of the cathedral"; "astounded viewers wept at the pictures from the Oklahoma City bombing"; "stood in stunned silence"; "stunned scientists found not one but at least three viruses"
 astonish	v|affect with wonder; "Your ability to speak six languages amazes me!"
 astonished	a|filled with the emotional impact of overwhelming surprise or shock; "an amazed audience gave the magician a standing ovation"; "I stood enthralled, astonished by the vastness and majesty of the cathedral"; "astounded viewers wept at the pictures from the Oklahoma City bombing"; "stood in stunned silence"; "stunned scientists found not one but at least three viruses"
@@ -1704,6 +2066,7 @@ astrakhan	n|the fur of young lambs
 astral	a|being or relating to or resembling or emanating from stars; "an astral body"; "stellar light"
 astraphobia	n|a morbid fear of thunder and lightning
 astray	r|away from the right path or direction; "he was led astray"	r|far from the intended target; "the arrow went wide of the mark"; "a bullet went astray and killed a bystander"
+astriction	s|Scots: an obligation to have the grain growing on certain lands ground at a certain mill, the owner paying a toll.
 astride	r|with one leg on each side; "she sat astride the chair"	r|with the legs stretched far apart
 astringe	v|constrict or bind or draw together; "Lemon juice astringes the tissue in the mouth"	v|become constricted or compressed; "The cold substance astringes"
 astringency	n|a sharp astringent taste; the taste experience when a substance causes the mouth to pucker	n|the ability to contract or draw together soft body tissues to check blood flow or restrict secretion of fluids
@@ -1731,6 +2094,7 @@ astronomic	a|relating or belonging to the science of astronomy; "astronomic tele
 astronomical	a|relating or belonging to the science of astronomy; "astronomic telescope"	a|inconceivably large
 astronomically	r|enormously; "the bill was astronomically high"
 astronomy	n|the branch of physics that studies celestial bodies and the universe as a whole
+astronut	s|slang: a person with an obsessive interest in astronomy
 astrophysical	a|of or concerned with astrophysics; "astrophysical sciences"
 astrophysicist	n|an astronomer who studies the physical properties of celestial bodies
 astrophysics	n|the branch of astronomy concerned with the physical and chemical properties of celestial bodies
@@ -1738,6 +2102,7 @@ astute	a|marked by practical hardheaded intelligence; "a smart businessman"; "an
 astutely	r|in a shrewd manner; "he invested his fortune astutely"; "he was acutely insightful"
 astuteness	n|intelligence manifested by being astute (as in business dealings)	n|the intellectual ability to penetrate deeply into ideas
 astylar	a|lacking columns or pillars
+asudden	s|dialect: of a sudden; suddenly
 asuncion	n|the capital and chief port of Paraguay
 asunder	a|widely separated especially in space; "as wide asunder as pole from pole"	r|into parts or pieces; "he took his father's watch apart"; "split apart"; "torn asunder"
 aswan	n|an ancient city on the Nile in Egypt; two dams across the Nile have been built nearby
@@ -1775,6 +2140,7 @@ atelectasis	n|collapse of an expanded lung (especially in infants); also failure
 ateleiosis	n|a form of infantilism characterized by physical underdevelopment but normal intelligence
 atelier	n|a studio especially for an artist or designer
 atenolol	n|an oral beta blocker (trade name Tenormin) used in treating hypertension and angina; has adverse side effects (depression and exacerbation of congestive heart failure etc.)
+atgo	s|British dialect: to expend; go; pass away; vanish
 athabaskan	n|a member of any of the North American Indian groups speaking an Athapaskan language and living in the subarctic regions of western Canada and central Alaska	n|a group of Amerindian languages (the name coined by an American anthropologist, Edward Sapir)
 athanasius	n|(Roman Catholic Church) Greek patriarch of Alexandria who championed Christian orthodoxy against Arianism; a church father, saint, and Doctor of the Church (293-373)
 athanor	n|a furnace that feeds itself so as to maintain a uniform temperature; used by alchemists
@@ -1785,6 +2151,7 @@ atheistical	a|related to or characterized by or given to atheism; "atheist leani
 athena	n|(Greek mythology) goddess of wisdom and useful arts and prudent warfare; guardian of Athens; identified with Roman Minerva
 athenaeum	n|a literary or scientific association for the promotion of learning	n|a place where reading materials are available
 athene	n|(Greek mythology) goddess of wisdom and useful arts and prudent warfare; guardian of Athens; identified with Roman Minerva	n|a genus of Strigidae
+atheneum	n|a literary or scientific association for the promotion of learning	n|a place where reading materials are available
 athenian	n|a resident of Athens	a|of or relating to or characteristic of Athens or its inhabitants
 athens	n|the capital and largest city of Greece; named after Athena (its patron goddess); "in the 5th century BC ancient Athens was the world's most powerful and civilized city"	n|a town in southeast Ohio	n|a university town in northeast Georgia
 atherogenesis	n|the formation of atheromas on the walls of the arteries as in atherosclerosis
@@ -1792,6 +2159,8 @@ atheroma	n|a fatty deposit in the intima (inner lining) of an artery; can obstru
 atheromatous	a|of or relating to or resembling atheroma; "atheromatous degeneration of the arteries"
 atherosclerosis	n|a stage of arteriosclerosis involving fatty deposits (atheromas) inside the arterial walls, thus narrowing the arteries
 atherosclerotic	a|of or relating to atherosclerosis
+athetise	s|British: Non-Oxford British English standard spelling of athetize
+athetize	s|British: to reject a passage of text as spurious
 athetosis	n|a continuous succession of slow, writhing, involuntary movements of the hands and feet and other body parts
 athirst	a|(usually followed by `for') extremely desirous; "athirst for knowledge"; "hungry for recognition"; "thirsty for information"
 athlete	n|a person trained to compete in sports
@@ -1801,6 +2170,7 @@ athletics	n|an active diversion requiring physical exertion and competition	n|a 
 athodyd	n|a simple type of jet engine; must be launched at high speed
 athwart	r|at right angles to the center line of a ship	r|at an oblique angle; "the sun shone aslant into his face"
 atilt	a|departing or being caused to depart from the true vertical or horizontal; "the leaning tower of Pisa"; "the headstones were tilted"
+atishoo	s|British: synonym of achoo
 atlanta	n|state capital and largest city of Georgia; chief commercial center of the southeastern United States; was plundered and burned by Sherman's army during the American Civil War	n|a siege in which Federal troops under Sherman cut off the railroads supplying the city and then burned it; 1864
 atlantic	n|the 2nd largest ocean; separates North and South America on the west from Europe and Africa on the east	a|relating to or bordering the Atlantic Ocean; "Atlantic currents"
 atlantis	n|according to legend, an island in the Atlantic Ocean that Plato said was swallowed by an earthquake
@@ -1813,11 +2183,15 @@ atmospherics	n|a crackling or hissing noise caused by electrical interference
 atoll	n|an island consisting of a circular coral reef surrounding a lagoon
 atom	n|(physics and chemistry) the smallest component of an element having the chemical properties of the element	n|(nontechnical usage) a tiny piece of anything
 atomic	a|of or relating to or comprising atoms; "atomic structure"; "atomic hydrogen"	a|(weapons) deriving destructive energy from the release of atomic energy; "nuclear war"; "nuclear weapons"; "atomic bombs"	a|immeasurably small
+atomisation	n|separating something into fine particles	n|annihilation by reducing something to atoms
+atomise	v|spray very finely; "atomize perfume"	v|strike at with firepower or bombs; "zap the enemy"	v|break up into small particles; "the fine powder had been atomized by air"
+atomiser	n|a dispenser that turns a liquid (such as perfume) into a fine mist
 atomism	n|(psychology) a theory that reduces all mental phenomena to simple elements (sensations and feelings) that form complex ideas by association	n|(chemistry) any theory in which all matter is composed of tiny discrete finite indivisible indestructible particles; "the ancient Greek philosophers Democritus and Epicurus held atomic theories of the universe"
 atomistic	a|divided into separate and often disparate elements
 atomization	n|separating something into fine particles	n|annihilation by reducing something to atoms
 atomize	v|spray very finely; "atomize perfume"	v|strike at with firepower or bombs; "zap the enemy"	v|break up into small particles; "the fine powder had been atomized by air"
 atomizer	n|a dispenser that turns a liquid (such as perfume) into a fine mist
+atomy	s|British dialect: a person who is very emaciated or thin; a skeleton; also a very small being; a mite
 atonal	a|characterized by avoidance of traditional western tonality
 atonalism	n|the absence of a key; alternative to the diatonic system
 atonalistic	a|of or relating to atonalism
@@ -1833,6 +2207,7 @@ atop	r|on, to, or at the top
 atopy	n|an allergic reaction that becomes apparent in a sensitized person only minutes after contact
 atoxic	a|not producing or resulting from poison
 atrabilious	a|irritable as if suffering from indigestion
+atray	s|dialect: to vex; trouble; frighten; torment; harass
 atrazine	n|a synthetic compound derived from triazine that is widely used as an agricultural herbicide; "atrazine is thought to cause cancer and is banned in some European countries"
 atresia	n|an abnormal condition in which a normal opening or tube in the body (as the urethra) is closed or absent
 atreus	n|(Greek mythology) the king of Mycenae and father of Agamemnon and of Menelaus
@@ -1849,6 +2224,7 @@ atrophied	a|(of an organ or body part) diminished in size or strength as a resul
 atrophy	n|a decrease in size of an organ caused by disease or disuse	n|any weakening or degeneration (especially through lack of use)	v|undergo atrophy; "Muscles that are not used will atrophy"
 atropine	n|a poisonous crystalline alkaloid extracted from the nightshade family; used as an antispasmodic and to dilate the eye pupil; also administered in large amounts as an antidote for organophosphate nerve agents or organophosphate insecticides
 atropos	n|the Greek goddess of fate who cuts the thread of life
+atself	s|Irish: Actually; really; also Merely; even; only so much as
 attach	v|cause to be attached	v|be attached; be in contact with	v|become attached; "The spider's thread attached to the window sill"
 attachable	a|capable of being fastened or added to something else; "a handle attachable by two bolts"
 attache	n|a specialist assigned to the staff of a diplomatic mission	n|a shallow and rectangular briefcase
@@ -1886,6 +2262,11 @@ attenuate	v|weaken the consistency of (a chemical substance)	v|become weaker, in
 attenuated	a|of an electrical signal; reduced in amplitude with little or no distortion	a|reduced in strength; "the faded tones of an old recording"
 attenuation	n|weakening in force or intensity; "attenuation in the volume of the sound"	n|the property of something that has been weakened or reduced in thickness or density
 attenuator	n|an electrical device for attenuating the strength of an electrical signal
+atter	s|British dialect: Poisonous bodily fluid, especially venom of a venomous animal, such as a snake, dragon or other reptile; also Epithelium produced on the tongue
+attercop	s|northern English dialect: a spider; also a peevish or ill-natured person
+atterly	s|dialect: Poisonous; attery
+attern	s|British dialect: Venomous; poisonous; also Cruel; fierce; ill-natured
+attery	s|dialect: Poisonous; venomous; also Pernicious
 attest	v|provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes; "His high fever attested to his illness"; "The buildings in Rome manifest a high level of architectural sophistication"; "This decision demonstrates his sense of fairness"	v|authenticate, affirm to be true, genuine, or correct, as in an official capacity; "I attest this signature"	v|give testimony in a court of law
 attestant	n|(law) a person who attests to the genuineness of a document or signature by adding their own signature	n|someone who affirms or vouches for the correctness or truth or genuineness of something
 attestation	n|the action of bearing witness	n|the evidence by which something is attested
@@ -1899,8 +2280,10 @@ attire	n|clothing of a distinctive style or for a particular occasion; "formal a
 attired	a|dressed or clothed especially in fine attire; often used in combination; "the elegantly attired gentleman"; "neatly dressed workers"; "monks garbed in hooded robes"; "went about oddly garmented"; "professors robed in crimson"; "tuxedo-attired gentlemen"; "crimson-robed Harvard professors"
 attitude	n|a complex mental state involving beliefs and feelings and values and dispositions to act in certain ways; "he had the attitude that work was fun"	n|the arrangement of the body and its limbs; "he assumed an attitude of surrender"	n|a theatrical pose created for effect; "the actor struck just the right attitude"
 attitudinal	a|of or relating to attitudes
+attitudinise	v|assume certain affected attitudes
 attitudinize	v|assume certain affected attitudes
 attlee	n|British statesman and leader of the Labour Party who instituted the welfare state in Britain (1883-1967)
+attogramme	s|British: alternative spelling of attogram
 attorn	v|acknowledge a new land owner as one's landlord; "he was attorned by the tenants"
 attorney	n|a professional person authorized to practice law; conducts lawsuits or gives legal advice
 attorneyship	n|the position of attorney
@@ -1921,6 +2304,9 @@ attrited	a|worn by rubbing or friction
 attrition	n|erosion by friction	n|the wearing down of rock particles by friction due to water or wind or ice	n|sorrow for sin arising from fear of damnation
 attritional	a|relating to or caused by attrition
 attune	v|adjust or accustom to; bring into harmony with
+atween	s|dialect: Between
+atwix	s|Geordie: between; betwixt
+atwixt	s|dialect: synonym of betwixt (“between”)
 atypic	a|not representative of a group, class, or type; "a class of atypical mosses"; "atypical behavior is not the accepted type of response that we expect from children"
 atypical	a|not representative of a group, class, or type; "a class of atypical mosses"; "atypical behavior is not the accepted type of response that we expect from children"	a|deviating from normal expectations; somewhat odd, strange, or abnormal; "these days large families are atypical"; "atypical clinical findings"; "atypical pneumonia"; "highly irregular behavior"
 atypicality	n|any state that is not typical
@@ -1964,288 +2350,3 @@ aug	n|the month following July and preceding September
 augean	a|extremely filthy from long neglect
 augend	n|a number to which another number (the addend) is added
 auger	n|a long flexible steel coil for dislodging stoppages in curved pipes	n|hand tool for boring holes
-aught	n|a quantity of no importance; "it looked like nothing I had ever seen before"; "reduced to nil all the work we had done"; "we racked up a pathetic goose egg"; "it was all for naught"; "I didn't hear zilch about it"
-augite	n|dark-green to black glassy mineral of the pyroxene group containing large amounts of aluminum and iron and magnesium
-augitic	a|of or relating to or containing the mineral augite
-augment	v|enlarge or increase; "The recent speech of the president augmented tensions in the Near East"	v|grow or intensify; "The pressure augmented"
-augmentation	n|the amount by which something increases	n|the statement of a theme in notes of greater duration (usually twice the length of the original)	n|the act of augmenting
-augmentative	a|increasing or having the power to increase especially in size or amount or degree; "`up' is an augmentative word in `hurry up'"	a|intensifying by augmentation and enhancement
-augmented	a|added to or made greater in amount or number or strength; "his augmented renown"; "a greatly augmented collection of books"
-augur	n|(ancient Rome) a religious official who interpreted omens to guide public policy	v|indicate, as with a sign or an omen; "These signs bode bad news"	v|predict from an omen
-augury	n|an event that is experienced as indicating important things to come; "he hoped it was an augury"; "it was a sign from God"
-august	a|of or befitting a lord; "heir to a lordly fortune"; "of august lineage"	a|profoundly honored; "revered holy men"
-augusta	n|the capital of the state of Maine	n|a city in eastern Georgia north-northwest of Savannah; noted for golf tournaments
-augustan	a|relating to or characteristic of the times of the Roman Emperor Augustus; "the Augustan Age"
-augustine	n|(Roman Catholic Church) one of the great Fathers of the early Christian church; after a dramatic conversion to Christianity he became bishop of Hippo Regius in North Africa; St. Augustine emphasized man's need for grace (354-430)
-augustinian	n|a Roman Catholic friar or monk belonging to one of the Augustinian monastic orders
-augustus	n|Roman statesman who established the Roman Empire and became emperor in 27 BC; defeated Mark Antony and Cleopatra in 31 BC at Actium (63 BC - AD 14)
-auk	n|black-and-white short-necked web-footed diving bird of northern seas
-auklet	n|any of several small auks of the northern Pacific coasts
-aunt	n|the sister of your father or mother; the wife of your uncle
-auntie	n|the sister of your father or mother; the wife of your uncle
-aunty	n|the sister of your father or mother; the wife of your uncle
-aura	n|a sensation (as of a cold breeze or bright light) that precedes the onset of certain disorders such as a migraine attack or epileptic seizure	n|an indication of radiant light drawn around the head of a saint	n|a distinctive but intangible quality surrounding a person or thing; "an air of mystery"; "the house had a neglected air"; "an atmosphere of defeat pervaded the candidate's headquarters"; "the place had an aura of romance"
-aural	a|of or pertaining to hearing or the ear; "an animal with a very sensitive aural apparatus"	a|relating to or characterized by an aura; "various aural effects that precede a migraine headache"
-aurally	r|with regard to sound or the ear; "the new musical was visually and aurally appealing"
-aureate	a|elaborately or excessively ornamented; "flamboyant handwriting"; "the senator's florid speech"	a|having the deep slightly brownish color of gold; "long aureate (or golden) hair"; "a gold carpet"
-aurelius	n|Emperor of Rome; nephew and son-in-law and adoptive son of Antonius Pius; Stoic philosopher; the decline of the Roman Empire began under Marcus Aurelius (121-180)
-aureole	n|the outermost region of the sun's atmosphere; visible as a white halo during a solar eclipse	n|an indication of radiant light drawn around the head of a saint
-auric	a|of or relating to or containing or derived from gold
-auricle	n|a small conical pouch projecting from the upper anterior part of each atrium of the heart	n|the externally visible cartilaginous structure of the external ear
-auricula	n|yellow-flowered primrose native to Alps; commonly cultivated	n|a pouch projecting from the top front of each atrium of the heart
-auricular	a|of or relating to near the ear	a|relating to or perceived by or shaped like the organ of hearing; "my apprehension of words is auricular; I must hear what I read"- George Santayana; "an auricular confession"; "an auricular appendage"	a|pertaining to an auricle of the heart; "auricular fibrillation"
-auriculate	a|having auricles
-auriculated	a|having auricles
-auriferous	a|containing gold; "auriferous quartz veins"
-auriform	a|having a shape resembling an ear
-aurify	v|transform into gold	v|turn golden
-auriga	n|a conspicuous constellation in the northern hemisphere; between Great Bear and Orion at edge of Milky Way
-auriscope	n|medical instrument consisting of a magnifying lens and light; used for examining the external ear (the auditory meatus and especially the tympanic membrane)
-aurochs	n|European bison having a smaller and higher head than the North American bison	n|large recently extinct long-horned European wild ox; considered one of the ancestors of domestic cattle
-aurora	n|the first light of day; "we got up before dawn"; "they talked until morning"	n|an atmospheric phenomenon consisting of bands of light caused by charged solar particles following the earth's magnetic lines of force
-auroral	a|of or relating to the atmospheric phenomenon auroras; "a prominent green line in the spectrum of the auroras is called the `auroral line'"	a|characteristic of the dawn; "a dim auroral glow"
-aurorean	a|characteristic of the dawn; "a dim auroral glow"
-aurous	a|of or relating to or containing or derived from gold
-auschwitz	n|a Nazi concentration camp for Jews in southwestern Poland during World War II
-auscultate	v|examine by auscultation
-auscultation	n|listening to sounds within the body (usually with a stethoscope)
-auscultatory	a|of or relating to auscultation
-auspex	n|(ancient Rome) a religious official who interpreted omens to guide public policy
-auspicate	v|indicate, as with a sign or an omen; "These signs bode bad news"	v|commence in a manner calculated to bring good luck; "They auspicated the trip with a bottle of champagne"
-auspice	n|a favorable omen
-auspices	n|kindly endorsement and guidance; "the tournament was held under the auspices of the city council"
-auspicious	a|auguring favorable circumstances and good luck; "an auspicious beginning for the campaign"
-auspiciously	r|in an auspicious manner; "he started his new job auspiciously on his birthday"
-auspiciousness	n|the favorable quality of strongly indicating a successful result
-aussie	n|a native or inhabitant of Australia
-austen	n|English novelist noted for her insightful portrayals of middle-class families (1775-1817)
-austenite	n|a solid solution of ferric carbide or carbon in iron; cools to form pearlite or martensite
-austenitic	a|composed of austenite; "austenitic alloy steel"
-austere	a|severely simple; "a stark interior"	a|of a stern or strict bearing or demeanor; forbidding in aspect; "an austere expression"; "a stern face"	a|practicing great self-denial; "Be systematically ascetic...do...something for no other reason than that you would rather not do it"- William James; "a desert nomad's austere life"; "a spartan diet"; "a spartan existence"
-austerely	r|in an austere fashion; "the church was austerely simple"
-austereness	n|extreme plainness
-austerity	n|the trait of great self-denial (especially refraining from worldly pleasures)
-austerlitz	n|a town in Czech Republic; site of the battle of Austerlitz in 1805	n|a decisive battle during the Napoleonic campaigns (1805); the French under Napoleon defeated the Russian armies of Czar Alexander I and the Austrian armies of Emperor Francis II
-austin	n|state capital of Texas on the Colorado River; site of the University of Texas
-austral	n|the basic unit of money in Argentina; equal to 100 centavos	a|of the south or coming from the south; "sailed the austral seas"
-australasia	n|Australia, New Zealand, and neighboring islands in the South Pacific
-australasian	a|relating to or found in Australasia
-australia	n|a nation occupying the whole of the Australian continent; Aboriginal tribes are thought to have migrated from southeastern Asia 20,000 years ago; first Europeans were British convicts sent there as a penal colony	n|the smallest continent; between the South Pacific and the Indian Ocean
-australian	n|a native or inhabitant of Australia	n|the Austronesian languages spoken by Australian aborigines	a|of or relating to or characteristic of Australia or its inhabitants or its languages; "Australian deserts"; "Australian aborigines"
-australopithecine	n|any of several extinct humanlike bipedal primates with relatively small brains of the genus Australopithecus; from 1 to 4 million years ago	a|of or belonging to the hominid genus Australopithecus
-australopithecus	n|extinct genus of African hominid
-austria	n|a mountainous republic in central Europe; under the Habsburgs (1278-1918) Austria maintained control of the Holy Roman Empire and was a leader in European politics until the 19th century
-austrian	n|a native or inhabitant of Austria	a|of or relating to Austria or its people or culture; "Austrian music"
-austronesian	n|a native or inhabitant of Austronesia	n|the family of languages spoken in Australia and Formosa and Malaysia and Polynesia	a|of or relating to or characteristic of Austronesia or its people or culture
-autacoid	n|any physiologically active internal secretion especially one of uncertain classification
-autacoidal	a|of or relating to an autacoid
-autarchic	a|of or relating to or characterized by autarchy
-autarchical	a|of or relating to or characterized by autarchy
-autarchy	n|economic independence as a national policy	n|a political system governed by a single individual
-autarkic	a|of countries; not relying on imports
-autarkical	a|of or relating to or characterized by autarchy	a|of countries; not relying on imports
-autarky	n|economic independence as a national policy
-auteur	n|a filmmaker who has a personal style and keeps creative control over his or her works
-authentic	a|conforming to fact and therefore worthy of belief; "an authentic account by an eyewitness"; "reliable information"	a|not counterfeit or copied; "an authentic signature"; "a bona fide manuscript"; "an unquestionable antique"; "photographs taken in a veritable bull ring"
-authentically	r|genuinely; with authority; "it is authentically British"
-authenticate	v|establish the authenticity of something
-authenticated	a|established as genuine
-authentication	n|a mark on an article of trade to indicate its origin and authenticity	n|validating the authenticity of something or someone
-authenticator	n|one who determines authenticity (as of works of art) or who guarantees validity
-authenticity	n|undisputed credibility
-author	n|writes (books or stories or articles or the like) professionally (for pay)	n|someone who originates or causes or initiates something; "he was the generator of several complaints"	v|be the author of; "She authored this play"
-authoress	n|a woman author
-authorial	a|of or by or typical of an author; "authorial comments"; "auctorial flights of imagination"
-authoritarian	n|a person who behaves in a tyrannical manner; "my boss is a dictator who makes everyone work overtime"	a|characteristic of an absolute ruler or absolute rule; having absolute sovereignty; "an authoritarian regime"; "autocratic government"; "despotic rulers"; "a dictatorial rule that lasted for the duration of the war"; "a tyrannical government"	a|expecting unquestioning obedience; "the timid child of authoritarian parents"; "insufferably overbearing behavior toward the waiter"
-authoritarianism	n|a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or opposition etc.)
-authoritative	a|having authority or ascendancy or influence; "an important official"; "the captain's authoritative manner"	a|of recognized authority or excellence; "the definitive work on Greece"	a|sanctioned by established authority; "an authoritative communique"; "the authorized biography"
-authoritatively	r|in an authoritative and magisterial manner; "she spoke authoritatively"
-authorities	n|the organization that is the governing authority of a political unit; "the government reduced taxes"; "the matter was referred to higher authorities"
-authority	n|the power or right to give orders or make decisions; "he has the authority to issue warrants"; "deputies are given authorization to make arrests"; "a place of potency in the state"	n|(usually plural) persons who exercise (administrative) control over others; "the authorities have issued a curfew"	n|an expert whose views are taken as definitive; "he is an authority on corporate law"
-authorization	n|a document giving an official instruction or command	n|the power or right to give orders or make decisions; "he has the authority to issue warrants"; "deputies are given authorization to make arrests"; "a place of potency in the state"	n|official permission or approval; "authority for the program was renewed several times"
-authorize	v|grant authorization or clearance for; "Clear the manuscript for publication"; "The rock star never authorized this slanderous biography"	v|give or delegate power or authority to; "She authorized her assistant to sign the papers"
-authorized	a|endowed with authority	a|sanctioned by established authority; "an authoritative communique"; "the authorized biography"
-authorizer	n|an authority who authorizes (people or actions); "the agents report back to their authorizers"
-authorship	n|the act of creating written works; "writing was a form of therapy for him"; "it was a matter of disputed authorship"	n|the act of initiating a new idea or theory or writing; "the authorship of the theory is disputed"
-autism	n|(psychiatry) an abnormal absorption with the self; marked by communication disorders and short attention span and inability to treat others as people
-autistic	a|characteristic of or affected with autism; "autistic behavior"; "autistic children"
-auto	n|a motor vehicle with four wheels; usually propelled by an internal combustion engine; "he needs a car to get to work"
-autoantibody	n|an antibody acting against tissues of the organism that produces it
-autobahn	n|an expressway in a German-speaking country
-autobiographer	n|someone who writes their own biography
-autobiographic	a|of or relating to or characteristic of an autobiographer; "he seldom suppressed his autobiographical tendencies"	a|relating to or in the style of an autobiography; "they compiled an autobiographical history of the movement"
-autobiographical	a|of or relating to or characteristic of an autobiographer; "he seldom suppressed his autobiographical tendencies"	a|relating to or in the style of an autobiography; "they compiled an autobiographical history of the movement"
-autobiography	n|a biography of yourself
-autobus	n|a vehicle carrying many passengers; used for public transport; "he always rode the bus to work"
-autocatalysis	n|catalysis in which the catalyst is one of the products of the reaction
-autocatalytic	a|relating to or proceeding by autocatalysis
-autochthon	n|the earliest known inhabitants of a region
-autochthonal	a|originating where it is found; "the autochthonal fauna of Australia includes the kangaroo"; "autochthonous rocks and people and folktales"; "endemic folkways"; "the Ainu are indigenous to the northernmost islands of Japan"
-autochthonous	a|of rocks, deposits, etc.; found where they and their constituents were formed	a|originating where it is found; "the autochthonal fauna of Australia includes the kangaroo"; "autochthonous rocks and people and folktales"; "endemic folkways"; "the Ainu are indigenous to the northernmost islands of Japan"
-autochthony	n|nativeness by virtue of originating or occurring naturally (as in a particular place)
-autoclave	n|a device for heating substances above their boiling point; used to manufacture chemicals or to sterilize surgical instruments	v|subject to the action of an autoclave
-autocoid	n|any physiologically active internal secretion especially one of uncertain classification
-autocracy	n|a political system governed by a single individual	n|a political theory favoring unlimited authority by a single individual
-autocrat	n|a cruel and oppressive dictator
-autocratic	a|offensively self-assured or given to exercising usually unwarranted power; "an autocratic person"; "autocratic behavior"; "a bossy way of ordering others around"; "a rather aggressive and dominating character"; "managed the employees in an aloof magisterial way"; "a swaggering peremptory manner"	a|characteristic of an absolute ruler or absolute rule; having absolute sovereignty; "an authoritarian regime"; "autocratic government"; "despotic rulers"; "a dictatorial rule that lasted for the duration of the war"; "a tyrannical government"
-autocratically	r|in an overbearingly domineering manner; as a dictator; "this manager acts dictatorially toward his colleagues"	r|in an autocratic manner; "the Czars ruled Russia autocratically"
-autocue	n|a device that displays words for people to read
-autodidact	n|a person who has taught himself
-autodidactic	a|relating to or having the characteristics of an autodidact
-autoerotic	a|sexually satisfying yourself (as by masturbation)
-autoeroticism	n|using you own body as a sexual object
-autoerotism	n|using you own body as a sexual object
-autofocus	n|an optical device for focussing a camera or other instrument automatically
-autogamic	a|characterized by or fit for autogamy
-autogamous	a|characterized by or fit for autogamy
-autogamy	n|self-fertilization in plants
-autogenesis	n|a hypothetical organic phenomenon by which living organisms are created from nonliving matter
-autogenetic	a|of or relating to autogenesis
-autogenic	a|originating within the body
-autogenics	n|training patients in self-induced relaxation
-autogenous	a|originating within the body
-autogeny	n|a hypothetical organic phenomenon by which living organisms are created from nonliving matter
-autogiro	n|an aircraft that is supported in flight by unpowered rotating horizontal wings (or blades); forward propulsion is provided by a conventional propeller
-autograft	n|tissue that is taken from one site and grafted to another site on the same person; "skin from his thigh replaced the burned skin on his arms"
-autograph	n|something written by one's own hand	n|a person's own signature	v|mark with one's signature; "The author autographed his book"
-autographed	a|bearing an autograph; "an autographed copy of his latest book"
-autographic	a|written in the author's own handwriting
-autogyro	n|an aircraft that is supported in flight by unpowered rotating horizontal wings (or blades); forward propulsion is provided by a conventional propeller
-autoicous	a|having male and female reproductive organs in separate clusters on the same plant
-autoimmune	a|of or relating to the immune response of the body against substance normally present in the body
-autoimmunity	n|production of antibodies against the tissues of your own body; produces autoimmune disease or hypersensitivity reactions
-autolatry	n|the worship of yourself
-autoloader	n|a firearm that reloads itself
-autoloading	a|(of firearms) capable of automatic loading and firing continuously; "an autoloading rifle"
-autologous	a|derived from organisms of the selfsame individual; "autologous blood donation"
-autolysis	n|lysis of plant or animal tissue by an internal process
-autolytic	a|of or relating to self-digestion
-automaker	n|a business engaged in the manufacture of automobiles
-automat	n|a vending machine from which you can get food	n|a cafeteria where food is served from machines
-automate	v|make automatic or control or operate automatically; "automatize the production"; "automate the movement of the robot"
-automated	a|operated by automation; "an automated stoker"
-automatic	n|light machine gun	n|a pistol that will keep firing until the ammunition is gone or the trigger is released	a|operating with minimal human intervention; independent of external control; "automatic transmission"; "a budget deficit that caused automatic spending cuts"	a|resembling the unthinking functioning of a machine; "an automatic `thank you'"; "machinelike efficiency"	a|without volition or conscious control; "the automatic shrinking of the pupils of the eye in strong light"; "a reflex knee jerk"; "sneezing is reflexive"
-automatically	r|in a reflex manner; "he answered automatically"	r|in a mechanical manner; by a mechanism; "this door opens mechanically"
-automation	n|the act of implementing the control of equipment with advanced technology; usually involving electronic hardware; "automation replaces human workers by machines"	n|the condition of being automatically operated or controlled; "automation increases productivity"	n|equipment used to achieve automatic control or operation; "this factory floor is a showcase for automation and robotic equipment"
-automatism	n|any reaction that occurs automatically without conscious thought or reflection (especially the undirected behavior seen in psychomotor epilepsy)
-automatize	v|turn into an automaton	v|make automatic or control or operate automatically; "automatize the production"; "automate the movement of the robot"
-automaton	n|someone who acts or responds in a mechanical or apathetic way; "only an automaton wouldn't have noticed"	n|a mechanism that can move automatically
-automobile	n|a motor vehicle with four wheels; usually propelled by an internal combustion engine; "he needs a car to get to work"	v|travel in an automobile
-automobilist	n|someone who drives (or travels in) an automobile
-automotive	a|of or relating to motor vehicles; "automotive supplies"	a|containing within itself the means of propulsion or movement; "a self-propelled vehicle"
-autonomic	a|relating to or controlled by the autonomic nervous system; "autonomic reflexes"
-autonomous	a|(of political bodies) not controlled by outside forces; "an autonomous judiciary"; "a sovereign state"	a|existing as an independent entity; "the partitioning of India created two separate and autonomous jute economies"	a|(of persons) free from external control and constraint in e.g. action and judgment
-autonomy	n|immunity from arbitrary exercise of authority: political independence	n|personal independence
-autophyte	n|plant capable of synthesizing its own food from simple organic substances
-autophytic	a|of or relating to organisms (as green plants) that can make complex organic nutritive compounds from simple inorganic sources by photosynthesis
-autopilot	n|a cognitive state in which you act without self-awareness; "she went about her chores on automatic pilot"; "too much of the writing seems to have been done on automatic pilot"; "she talked and he dozed and my mind went on autopilot"	n|a navigational device that automatically keeps ships or planes or spacecraft on a steady course
-autoplastic	a|of or relating to or involved in autoplasty
-autoplasty	n|tissue that is taken from one site and grafted to another site on the same person; "skin from his thigh replaced the burned skin on his arms"	n|surgical repair by using tissue from another part of the patient's own body
-autopsy	n|an examination and dissection of a dead body to determine cause of death or the changes produced by disease	v|perform an autopsy on a dead body; do a post-mortem
-autoradiograph	n|a radiogram produced by radiation emitted by the specimen being photographed
-autoradiographic	a|of or relating to or produced by autoradiography
-autoradiography	n|producing a radiograph by means of the radiation emitted from the specimen being photographed
-autosexing	n|(especially of domestic fowl) breeding to reveal differential sex characteristics at hatching
-autosomal	a|of or relating to an autosome; "autosomal gene"
-autosome	n|any chromosome that is not a sex chromosome; appear in pairs in body cells but as single chromosomes in spermatozoa
-autostrada	n|an expressway in an Italian-speaking country
-autosuggestion	n|a system for self-improvement developed by Emile Coue which was popular in the 1920s and 1930s
-autotelic	a|of or relating to or believing in autotelism
-autotelism	n|belief that a work of art is an end in itself or its own justification
-autotomic	a|of or relating to autotomy
-autotomize	v|cause a body part to undergo autotomy
-autotomy	n|spontaneous removal or casting off of a body part (as the tail of a lizard or claw of a lobster) especially when the organism is injured or under attack
-autotroph	n|plant capable of synthesizing its own food from simple organic substances
-autotrophic	a|of or relating to organisms (as green plants) that can make complex organic nutritive compounds from simple inorganic sources by photosynthesis
-autotype	n|process for producing permanent prints in a carbon pigment	n|an exact copy or reproduction
-autotypy	n|process for producing permanent prints in a carbon pigment
-autumn	n|the season when the leaves fall from the trees; "in the fall of 1973"
-autumnal	a|of or characteristic of or occurring in autumn; "the autumnal equinox"; "autumnal fruits"	a|characteristic of late maturity verging on decline; "a serene autumnal mood"
-auxesis	n|growth from increase in cell size without cell division
-auxetic	a|of or relating to growth by auxesis
-auxiliary	n|someone who acts as assistant	a|functioning in a supporting capacity; "the main library and its auxiliary branches"	a|furnishing added support; "an ancillary pump"; "an adjuvant discipline to forms of mysticism"; "The mind and emotions are auxiliary to each other"
-auxin	n|a plant hormone that promotes root formation and bud growth
-auxinic	a|relating to or containing auxins
-avadavat	n|red Asian weaverbirds often kept as cage birds
-avail	n|a means of serving; "of no avail"; "there's no help for it"	v|use to one's advantage; "He availed himself of the available resources"	v|be of use to, be useful to; "It will avail them to dispose of their booty"	v|take or use; "She helped herself to some of the office supplies"
-availability	n|the quality of being at hand when needed
-available	a|obtainable or accessible and ready for use or service; "kept a fire extinguisher available"; "much information is available through computers"; "available in many colors"; "the list of available candidates is unusually long"	a|not busy; not otherwise committed; "he was not available for comment"; "he was available and willing to accompany her"	a|convenient for use or disposal; "the house is available after July 1"; "2000 square feet of usable office space"
-availableness	n|the quality of being at hand when needed
-avalanche	n|a slide of large masses of snow and ice and mud down a mountain	n|a sudden appearance of an overwhelming number of things; "the program brought an avalanche of mail"	v|gather into a huge mass and roll down a mountain, of snow
-avarice	n|reprehensible acquisitiveness; insatiable desire for wealth (personified as one of the deadly sins)	n|extreme greed for material wealth
-avaricious	a|immoderately desirous of acquiring e.g. wealth; "they are avaricious and will do anything for money"; "casting covetous eyes on his neighbor's fields"; "a grasping old miser"; "grasping commercialism"; "greedy for money and power"; "grew richer and greedier"; "prehensile employers stingy with raises for their employees"
-avariciously	r|in a greedy manner
-avariciousness	n|extreme greed for material wealth
-avascular	a|without blood vessels
-avatar	n|a new personification of a familiar idea; "the embodiment of hope"; "the incarnation of evil"; "the very avatar of cunning"	n|the manifestation of a Hindu deity (especially Vishnu) in human or superhuman or animal form; "some Hindus consider Krishna to be an avatar of the god Vishnu"
-avellan	a|pertaining to filberts or hazelnuts
-avellane	a|pertaining to filberts or hazelnuts
-avenge	v|take revenge for a perceived wrong; "He wants to avenge the murder of his brother"
-avenged	a|for which vengeance has been taken; "an avenged injury"
-avenger	n|someone who takes vengeance
-avens	n|any of various perennials of the genus Geum having usually pinnate basal leaves and variously colored flowers
-aventail	n|a medieval hood of mail suspended from a basinet to protect the head and neck
-aventurine	n|a translucent quartz spangled with bits of mica or other minerals
-avenue	n|a line of approach; "they explored every avenue they could think of"; "it promises to open new avenues to understanding"	n|a wide street or thoroughfare
-aver	v|report or maintain; "He alleged that he was the victim of a crime"; "He said it was too late to intervene in the war"; "The registrar says that I owe the school money"	v|to declare or affirm solemnly and formally as true; "Before God I swear I am innocent"
-average	n|a statistic describing the location of a distribution; "it set the norm for American homes"	n|(sports) the ratio of successful performances to opportunities	n|an intermediate scale value regarded as normal or usual; "he is about average in height"; "the snowfall this month is below average"	v|amount to or come to an average, without loss or gain; "The number of hours I work per work averages out to 40"	v|achieve or reach on average; "He averaged a C"	v|compute the average of	a|approximating the statistical norm or average or expected value; "the average income in New England is below that of the nation"; "of average height for his age"; "the mean annual rainfall"	a|lacking special distinction, rank, or status; commonly encountered; "average people"; "the ordinary (or common) man in the street"	a|lacking exceptional quality or ability; "a novel of average merit"; "only a fair performance of the sonata"; "in fair health"; "the caliber of the students has gone from mediocre to above average"; "the performance was middling at best"
-averageness	n|the state of being that is average; indicates normality but with connotations of mediocrity	n|ordinariness as a consequence of being average and not outstanding
-averment	n|a declaration that is made emphatically (as if no supporting evidence were necessary)
-averroes	n|Arabian philosopher born in Spain; wrote detailed commentaries on Aristotle that were admired by the Schoolmen (1126-1198)
-averse	a|(usually followed by `to') strongly opposed; "antipathetic to new ideas"; "averse to taking risks"; "loath to go on such short notice"; "clearly indisposed to grant their request"
-aversion	n|a feeling of intense dislike	n|the act of turning yourself (or your gaze) away; "averting her gaze meant that she was angry"
-aversive	a|tending to repel or dissuade; "aversive conditioning"
-avert	v|prevent the occurrence of; prevent from happening; "Let's avoid a confrontation"; "head off a confrontation"; "avert a strike"	v|turn away or aside; "They averted their eyes when the King entered"
-avertable	a|capable of being avoided or warded off
-avertible	a|capable of being avoided or warded off
-averting	n|the act of preventing something from occurring; "averting danger was his responsibility"	n|the act of turning yourself (or your gaze) away; "averting her gaze meant that she was angry"
-avesta	n|a collection of Zoroastrian texts gathered during the 4th or 6th centuries
-avian	a|pertaining to or characteristic of birds
-avianize	v|to modify microorganisms by repeated culture in the developing chick embryo
-aviary	n|a building where birds are kept
-aviate	v|operate an airplane; "The pilot flew to Cuba"
-aviation	n|the aggregation of a country's military aircraft	n|the operation of aircraft to provide transportation	n|the art of operating aircraft
-aviator	n|someone who operates an aircraft
-aviatress	n|a woman aviator
-aviatrix	n|a woman aviator
-avicenna	n|Persian physician and influential philosopher; his interpretation of Aristotle influenced St. Thomas Aquinas; writings on medicine were important for almost 500 years (980-1037)
-avid	a|(often followed by `for') ardently or excessively desirous; "avid for adventure"; "an avid ambition to succeed"; "fierce devouring affection"; "the esurient eyes of an avid curiosity"; "greedy for fame"	a|marked by active interest and enthusiasm; "an avid sports fan"
-avidity	n|a positive feeling of wanting to push ahead with something
-avidly	r|in an avid manner; "whatever the flavor or color of your local paper, do remember that these are read avidly for local information"
-avidness	n|a positive feeling of wanting to push ahead with something
-avifauna	n|the birds of a particular region or period
-avifaunal	a|of or relating to birds of a particular region or period
-avignon	n|a town in southeastern France on the Rhone River; the seat of the papacy from 1309 to 1378 and the residence of antipopes during the Great Schism
-avionic	a|of or relating to avionics
-avionics	n|science and technology of electronic systems and devices for aeronautics and astronautics; "avionics has become even more important with the development of the space program"
-avirulent	a|not virulent; unable to produce disease
-avitaminosis	n|any of several diseases caused by deficiency of one or more vitamins
-avitaminotic	a|of or relating to or characteristic of avitaminosis
-avo	n|100 avos equal 1 pataca in Macao
-avocado	n|a pear-shaped tropical fruit with green or blackish skin and rich yellowish pulp enclosing a single large seed	n|tropical American tree bearing large pulpy green fruits	a|of the dull yellowish green of the meat of an avocado
-avocation	n|an auxiliary activity
-avocational	a|of or involved in an avocation
-avocet	n|long-legged web-footed black-and-white shorebird with slender upward-curving bill
-avogadro	n|Italian physicist noted for his work on gases; proposed what has come to be called Avogadro's law (1776-1856)
-avoid	v|stay clear from; keep away from; keep out of the way of someone or something; "Her former friends now avoid her"	v|prevent the occurrence of; prevent from happening; "Let's avoid a confrontation"; "head off a confrontation"; "avert a strike"	v|refrain from doing something; "She refrains from calling her therapist too often"; "He should avoid publishing his wife's memories"
-avoidable	a|capable of being avoided or warded off
-avoidance	n|deliberately avoiding; keeping away from or preventing from happening
-avoirdupois	n|a system of weights based on the 16-ounce pound (or 7,000 grains)	n|excess bodily weight; "she disliked fatness in herself as well as in others"
-avon	n|a river in southwestern England rising in Gloucestershire and flowing through Bristol to empty into the estuary of the Severn	n|a river in central England that flows through Stratford-on-Avon and empties into the Severn	n|a county in southwestern England
-avouch	v|admit openly and bluntly; make no bones about
-avouchment	n|a statement asserting the existence or the truth of something
-avow	v|to declare or affirm solemnly and formally as true; "Before God I swear I am innocent"	v|admit openly and bluntly; make no bones about
-avowal	n|a statement asserting the existence or the truth of something
-avowed	a|openly declared as such; "an avowed enemy"; "her professed love of everything about that country"; "McKinley was assassinated by a professed anarchist"
-avowedly	r|by open declaration; "their policy has been avowedly Marxist"; "Susan Smith was professedly guilty of the murders"	r|as acknowledged; "true, she is the smartest in her class"
-avower	n|someone who admits or acknowledges openly and boldly	n|someone who claims to speak the truth; "a bold asserter"; "a declarer of his intentions"; "affirmers of traditional doctrine"; "an asseverator of strong convictions"; "an avower of his own great intelligence"
-avulse	v|separate by avulsion
-avulsion	n|an abrupt change in the course of a stream that forms the boundary between two parcels of land resulting in the loss of part of the land of one landowner and a consequent increase in the land of another	n|a forcible tearing or surgical separation of one body part from another
-avuncular	a|resembling a uncle in kindness or indulgence	a|being or relating to an uncle
-await	v|look forward to the probable occurrence of; "We were expecting a visit from our relatives"; "She is looking to a promotion"; "he is waiting to be drafted"
-awaited	a|expected hopefully
-awake	v|stop sleeping; "She woke up to the sound of the alarm clock"	a|not in a state of sleep; completely conscious; "lay awake thinking about his new job"; "still not fully awake"	a|mentally perceptive and responsive; "an alert mind"; "alert to the problems"; "alive to what is going on"; "awake to the dangers of her situation"; "was now awake to the reality of his predicament"
-awaken	v|cause to become awake or conscious; "He was roused by the drunken men in the street"; "Please wake me at 6 AM."	v|stop sleeping; "She woke up to the sound of the alarm clock"	v|make aware; "They were awakened to the sad facts"
-awakened	a|aroused or activated; "an awakened interest in ballet"	a|(somewhat formal) having been waked up; "the awakened baby began to cry"
-awakening	n|the act of waking; "it was an early awakening"; "it was the waking up he hated most"
-award	n|a grant made by a law court; "he criticized the awarding of compensation by the court"	n|a tangible symbol signifying approval or distinction; "an award for bravery"	n|something given for victory or superiority in a contest or competition or for winning a lottery; "the prize was a free trip to Europe"	v|give, especially as an honor or reward; "bestow honors and prizes at graduation"	v|give as judged due or on the basis of merit; "the referee awarded a free kick to the team"; "the jury awarded a million dollars to the plaintiff"; "Funds are granted to qualified researchers"

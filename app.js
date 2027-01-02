@@ -9,7 +9,7 @@ const stillness = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ---- What is kept on the phone -----------------------------------------------------------------------------------------
 
-const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', listing: false, scores: [], game: null, over: 0 };
+const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', sortAll: 'long', colour: '#b0125b', twisted: false, coached: 0, listing: false, scores: [], game: null, over: 0 };
 let settings = { ...defaults };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SAVE)) ?? {}); } catch { }
 if (!Array.isArray(settings.scores)) settings.scores = [];
@@ -52,7 +52,7 @@ function keepSpare() {
   try { location.replace('#' + next); } catch { }       // replace, so the Back button is not filled with old boards
 }
 
-let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found', browsing = false, fresh = '';
+let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found', browsing = false, fresh = '', spelled = '', hintSlot = 0;
 
 /** Saves everything, with the game in progress. False when the browser refuses, as in some private windows. */
 function keep() {
@@ -84,6 +84,41 @@ stillness.addEventListener('change', () => { board.still = stillness.matches; })
   document.documentElement.style.setProperty('--rainbow', `linear-gradient(90deg, ${Array.from({ length: 9 }, (_, i) => css(rainbow(i / 8))).join(',')})`);
 }
 
+// ---- The color of the buttons
+const COLOURS = [['#b0125b', 'Raspberry'], ['#e0218a', 'Hot pink'], ['#d3222a', 'Red'], ['#ff8a1f', 'Orange'], ['#ffd02e', 'Yellow'], ['#1f9d4d', 'Green'], ['#0c8f9c', 'Teal'], ['#1f6fe0', 'Blue'], ['#7a35e0', 'Purple'], ['#1c2636', 'Midnight']];
+const bright = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(v => v <= 0.04 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4).reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
+const contrast = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+/** Any color will do: writing on it turns black or white, and where it is used for writing on silver it is darkened until it can be read. */
+function setColour(hex) {
+  if (!/^#[0-9a-f]{6}$/i.test(hex)) hex = COLOURS[0][0];
+  settings.colour = LOOK.accent = hex;
+  const style = document.documentElement.style, silver = bright('#c8ced7');
+  let ink = hex;
+  for (let k = 0.95; k > 0 && contrast(bright(ink), silver) < 4.5; k -= 0.05) ink = '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
+  style.setProperty('--accent', hex);
+  style.setProperty('--accent-ink', ink);
+  style.setProperty('--on', contrast(bright(hex), 1) >= 3.8 ? '#fff' : '#16202e');
+  board.go();
+}
+function fillColours() {
+  const own = el('label', undefined, 'own'), pick = el('input');
+  pick.type = 'color';
+  pick.value = settings.colour;
+  pick.oninput = () => { setColour(pick.value); mark(); keep(); };
+  own.append(pick, 'Any');
+  const mark = () => { for (const b of $('swatches').querySelectorAll('button')) b.setAttribute('aria-pressed', b.value === settings.colour); own.classList.toggle('on', !COLOURS.some(c => c[0] === settings.colour)); };
+  $('swatches').replaceChildren(...COLOURS.map(([hex, name]) => {
+    const b = el('button');
+    b.value = hex;
+    b.style.background = hex;
+    b.setAttribute('aria-label', name);
+    b.onclick = () => { setColour(hex); pick.value = hex; mark(); keep(); };
+    return b;
+  }), own);
+  mark();
+}
+setColour(settings.colour);
+
 /** Upright, the big board covers the word and definition strips. On its side the phone has room for everything. */
 const sideways = matchMedia('(min-aspect-ratio: 1/1)');
 const covered = () => listing() || settings.big && !sideways.matches;
@@ -103,6 +138,7 @@ $('growButton').onclick = () => { settings.big = !settings.big; showSize(); keep
 function open(id) {
   document.querySelectorAll('.sheet').forEach(s => { if (s.id !== 'words') s.hidden = s.id !== id; });
   card = id ?? null;
+  if (id) endCoach();
   $('veil').hidden = !id;
   $('bubble').hidden = true;
   $('app').inert = !!id;
@@ -113,11 +149,15 @@ function open(id) {
 }
 /** Back to the board, or to New game when there is no board yet. */
 const close = () => { document.activeElement?.blur(); if (!round) openSetup(); else open(phase === 'timeup' ? 'time' : null); };
-$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'pick', 'dictionary', 'help', 'scores', 'result'].includes(card) || card === 'setup' && round) close(); });
+$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'ending', 'pick', 'dictionary', 'help', 'scores', 'result'].includes(card) || card === 'setup' && round) close(); });
 
 function chips(box, items, now, pick) {
-  box.replaceChildren(...items.map(([value, name]) => {
-    const b = el('button', name);
+  box.replaceChildren(...items.map(([value, name, art, more]) => {
+    const b = el('button');
+    b.setAttribute('aria-label', name);
+    if (art) b.append(art);
+    b.append(more ? el('b', name) : name);
+    if (more) b.append(el('small', more));
     b.type = 'button';
     b.setAttribute('aria-pressed', value === now);
     b.onclick = () => { for (const o of box.children) o.setAttribute('aria-pressed', o === b); pick(value); };
@@ -126,24 +166,37 @@ function chips(box, items, now, pick) {
 }
 const SIZES = [4, 5, 6, 7, 8, 9, 10].map(n => [n, `${n} × ${n}`]);
 
+const svg = body => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 40 40'); s.setAttribute('aria-hidden', 'true'); s.innerHTML = body; return s; };
+const CROWN = '<path d="M5 31 3 12l9 7 8-13 8 13 9-7-2 19Z" fill="#ffd84a"/><path d="M5 31h30v4H5Z" fill="#ff9f43"/><circle cx="20" cy="25" r="2.600" fill="#b0125b" stroke="none"/>';
+const BOLT = '<path d="M23 3 7 23h10l-3 14 19-22H22Z" fill="#ff4f9a"/><path d="M33 4l3-2M36 10h3M5 9 2 7" />';
+const WATCH = '<circle cx="20" cy="23" r="13" fill="#fff6df"/><path d="M20 23v-7M16 4h8M20 4v6M31 11l2-2"/>', ENDLESS = '<path d="M20 20c-4-6-7-8-10-8a8 8 0 0 0 0 16c3 0 6-2 10-8s7-8 10-8a8 8 0 0 1 0 16c-3 0-6-2-10-8Z" stroke="#0b6fa8" stroke-width="4"/>';
+
 function describe() {
-  $('modeNote').textContent = settings.mode === 0 ? 'Ordinary dictionary words only.' : 'Everything in Classic, plus slang, proper nouns and curse words. Contains strong language.';
-  $('levelNote').textContent = ['Counts everyday words, and three letters are enough on every grid. The first step of a hint is free.', 'Counts everyday and fairly common words. Hints cost a few points.', 'Counts less common words too. Hints cost more.', 'Counts words most people rarely use. Hints are expensive.'][settings.level] + ' Rarer words always score as a bonus.';
+  $('levelNote').textContent = ['Everyday words count. Three letters are enough on every grid, and the first hint is free.', 'Everyday and fairly common words count. Hints cost a few points.', 'Less common words count too. Hints cost more.', 'Words most people rarely use count as well. Hints are expensive.'][settings.level] + ' Rarer words are always a bonus.';
+  $('sizeNote').textContent = `${settings.size} × ${settings.size}`;
   const normal = new Rules(settings.size, settings.mode, settings.level).minLength;
   if (settings.extra <= normal) settings.extra = 0;
   chips($('minChips'), [3, 4, 5, 6].filter(n => n >= normal).map(n => [n === normal ? 0 : n, String(n)]), settings.extra, v => { settings.extra = v; });
 }
 
+const loneDice = {};
+/** Dice for the New game screen, drawn once. A canvas can only be in one place, so each has a name. */
+const dieFor = (name, text, phase, dots) => loneDice[name] ??= loneDie(board.art, text, phase, dots);
 function openSetup(changed = false) {
   board.clear();
   $('changeNote').hidden = !changed;
-  chips($('modeChips'), MODES.map((m, i) => [i, m + ' Mode']), settings.mode, v => { settings.mode = v; describe(); });
-  chips($('levelChips'), LEVELS.map((l, i) => [i, l]), settings.level, v => { settings.level = v; describe(); });
-  chips($('sizeChips'), SIZES, settings.size, v => { settings.size = v; describe(); });
-  chips($('timerChips'), [[true, '3 minutes'], [false, 'Off']], settings.timed, v => { settings.timed = v; });
+  if (!$('setupDice').children.length) {
+    const row = $('setupDice');
+    [...'NEW GAME'].forEach((c, i) => { const d = c === ' ' ? el('span') : dieFor('title' + i, c, i / 8); d.style.setProperty('--i', i); row.append(d); });
+    row.onclick = () => { row.classList.remove('jump'); void row.offsetWidth; row.classList.add('jump'); sounds.play('rattle'); };
+  }
+  chips($('modeChips'), [[0, 'Classic Mode', svg(CROWN), 'Ordinary dictionary words'], [1, 'Rebel Mode', svg(BOLT), 'Adds slang, names and curses. Strong language!']], settings.mode, v => { settings.mode = v; describe(); });
+  chips($('levelChips'), LEVELS.map((l, i) => [i, l, dieFor('level' + i, '', i / 4 + 0.1, i + 1)]), settings.level, v => { settings.level = v; describe(); });
+  chips($('sizeChips'), SIZES.map(([n, name]) => [n, name, dieFor('size' + n, String(n), n / 7)]), settings.size, v => { settings.size = v; describe(); });
+  chips($('timerChips'), [[true, '3 min', svg(WATCH)], [false, 'Off', svg(ENDLESS)]], settings.timed, v => { settings.timed = v; });
   describe();
   $('cancelSetup').hidden = !round;
-  $('playButton').textContent = phase === 'playing' ? 'End this game and shake' : 'Shake the dice';
+  $('playButton').textContent = phase === 'playing' ? 'End game and shake!' : 'Shake the dice!';
   open('setup');
 }
 
@@ -170,12 +223,20 @@ const actions = {
   credits: async () => { open('credits'); try { $('creditText').textContent = await Lexicon.read('licenses.txt'); } catch { $('creditText').textContent = 'The credits could not be opened. Check your connection.'; } },
 };
 document.addEventListener('click', e => { const what = e.target.closest('[data-do]')?.dataset.do; if (what) actions[what](); });
-$('menuButton').onclick = () => { board.clear(); $('endButton').hidden = phase !== 'playing'; $('upright').checked = settings.upright; $('sound').checked = settings.sound; keep(); open('menu'); };
+$('menuButton').onclick = () => { board.clear(); $('endButton').hidden = phase !== 'playing'; $('upright').checked = settings.upright; $('sound').checked = settings.sound; fillColours(); keep(); open('menu'); };
 $('pauseButton').onclick = () => { board.clear(); keep(); openPause('Paused', 'The letters are hidden until you come back. You can also leave and carry on another day.'); };
 $('sizeButton').onclick = () => offer('Grid size', SIZES, round?.rules.size, v => { settings.size = v; });
 $('modeButton').onclick = () => offer('Mode', MODES.map((m, i) => [i, m + ' Mode']), round?.rules.mode, v => { settings.mode = v; });
 $('levelButton').onclick = () => offer('Level', LEVELS.map((l, i) => [i, l]), round?.rules.level, v => { settings.level = v; });
 $('cancelSetup').onclick = close;
+/** Ends the game early after asking. Once it is over, the same button starts a new one. */
+$('endNow').onclick = () => {
+  if (phase === 'ended') { openSetup(); return; }
+  board.clear();
+  $('endingNote').textContent = timed && !entry ? 'The clock has not run out, so this score will not go in the score list.' : '';
+  open('ending');
+};
+$('endYes').onclick = () => { if (card !== 'ending') return; endGame(); $('browseButton').onclick(); say($('resultTitle').textContent, 6); };
 
 // Claude's own Share button is in the menu when the game is a page there. Elsewhere this one does the job.
 $('shareButton').hidden = framed;
@@ -218,6 +279,7 @@ function start() {
 }
 
 function begin(next, useTimer) {
+  endCoach();
   round = next;
   timed = useTimer;
   left = ROUND;
@@ -233,7 +295,26 @@ function begin(next, useTimer) {
   inform(null);
   update();
   say(`Find words of ${round.rules.minLength === 3 ? 'three' : round.rules.minLength} letters or more. Twist with two fingers to spin.`, 5);
+  if (!settings.twisted && settings.coached < 3) coaching = setTimeout(() => { if (!card && phase === 'playing' && !board.typed && !listing()) { settings.coached++; coach(); } }, 1700);
 }
+
+// ---- Showing how to spin. It comes up by itself until the player has done it once, three games at most. The bar under the board is always there when it fits.
+let coaching = 0;
+function coach() {
+  endCoach();
+  $('coach').hidden = false;
+  if (!board.still) { board.target = 24; board.go(); coaching = setTimeout(() => { board.target = -14; board.go(); coaching = setTimeout(() => { board.target = 0; board.go(); coaching = setTimeout(endCoach, 2600); }, 800); }, 900); }
+  else coaching = setTimeout(endCoach, 4500);
+}
+function endCoach() {
+  clearTimeout(coaching);
+  if ($('coach').hidden) return;
+  $('coach').hidden = true;
+  board.target = Math.round(board.target / 90) * 90;
+  board.go();
+}
+board.onTwist = () => { if (!settings.twisted) { settings.twisted = true; keep(); } };
+$('spinTip').onclick = () => { if (!card) { endCoach(); board.turn(1); setTimeout(() => { if (!card && !board.typed && board.angle === board.target) coach(); }, 900); } };
 
 let last = performance.now();
 setInterval(() => {
@@ -328,7 +409,7 @@ function endGame() {
   inform(null);
   open('result');
 }
-$('browseButton').onclick = () => { list = 'missed'; openList(); };
+$('browseButton').onclick = () => { list = 'all'; openList(); };
 
 // ---- Words -------------------------------------------------------------------------------------------------------------------
 
@@ -349,11 +430,13 @@ board.onWord = (word, possible) => {
   if (word) { $('message').textContent = ''; quietAt = 0; }
   // Buttons are only wanted when tapping letters one by one.
   $('clearButton').hidden = $('enterButton').hidden = !word;
+  // The list follows the letters.
+  if (word !== spelled) { spelled = word; if (!$('words').hidden && phase === 'playing') fillList(); }
 };
 board.onAdd = letters => sounds.play('pick', clamp(letters - 1, 0, 9));
 $('clearButton').onclick = () => board.clear();
 $('enterButton').onclick = () => board.enter();
-board.onTouch = () => { $('bubble').hidden = true; };
+board.onTouch = () => { $('bubble').hidden = true; endCoach(); };
 
 const PRAISE = ['Nice', 'Good one', 'Lovely', 'Yes', 'Sharp'], BIG = ['Brilliant', 'Superb', 'Dazzling', 'Wow'];
 board.onEnter = (text, path) => {
@@ -395,6 +478,8 @@ function update() {
   $('modeButton').textContent = MODES[rules.mode] + ' ▾';
   $('levelButton').textContent = LEVELS[rules.level] + ' ▾';
   $('pauseButton').disabled = !playing;
+  $('endNow').disabled = !playing && phase !== 'ended';
+  $('endNow').textContent = phase === 'ended' ? 'New' : 'End';
   $('hintButton').disabled = !playing;
   const step = r?.nextHint ?? HINT.start, cost = r ? r.nextHintCost : new Rules(settings.size, settings.mode, settings.level).hintCost(step);
   $('hintNote').textContent = step === HINT.none ? 'none left' : `${['', 'first', 'meaning', 'half', 'word'][step]}: ${cost ? `${cost} pt${cost > 1 ? 's' : ''}` : 'free'}`;
@@ -436,14 +521,17 @@ function showList() {
 function fillWords() {
   const r = round, ended = phase === 'ended', tabs = $('listTabs');
   tabs.hidden = !ended;
-  if (ended) chips(tabs, [['found', 'Found'], ['missed', 'Missed'], ['rare', 'Rare']], list, v => { list = v; fillList(); $('words').scrollTop = 0; });
-  const slot = n => Math.min(n, 8), all = {}, got = {};
+  if (ended) chips(tabs, [['all', 'All'], ['found', 'Found'], ['missed', 'Missed'], ['rare', 'Rare']], list, v => { list = v; fillList(); $('words').scrollTop = 0; });
+  const slot = Rules.slot, all = {}, got = {};
   for (const id of r.targets) { const n = slot(r.lexicon.text(id).length); all[n] = (all[n] ?? 0) + 1; }
   for (const w of r.found) if (!w.bonus) { const n = slot(w.text.length); got[n] = (got[n] ?? 0) + 1; }
   $('lengths').replaceChildren(...[3, 4, 5, 6, 7, 8].filter(n => n >= r.rules.minLength).map(n => {
-    const d = el('div'), bar = el('i');
+    const d = el('button'), bar = el('i'), to = (all[n] ?? 0) - (got[n] ?? 0);
+    d.disabled = ended || phase !== 'playing' || !to;
+    d.setAttribute('aria-label', `${n === 8 ? '8 or more' : n} letters, ${to} left. Get a hint`);
+    d.onclick = () => openHint(n);
     bar.style.setProperty('--p', (all[n] ? (got[n] ?? 0) / all[n] * 100 : 0) + '%');
-    d.append(bar, el('b', n === 8 ? '8+' : n), el('br'), `${(all[n] ?? 0) - (got[n] ?? 0)} left`);
+    d.append(bar, el('b', n === 8 ? '8+' : n), el('br'), `${to} left`);
     return d;
   }));
   fillList();
@@ -452,20 +540,25 @@ function fillWords() {
 const noteFor = (kind, bonus, revealed) => revealed ? 'shown' : [['', 'name', 'slang', 'curse'][kind], bonus ? 'bonus' : ''].filter(Boolean).join(', ');
 function fillList() {
   const r = round, ended = phase === 'ended', sheet = $('words'), at = sheet.scrollTop;
-  const mine = list === 'found' || !ended, rows = mine ? r.found.map(w => ({ ...w, note: noteFor(w.kind, w.bonus, w.revealed) })).reverse()
-    : [...r.playable].filter(([id]) => !r.have.has(id) && r.targets.has(id) === (list === 'missed')).map(([id, path]) => { const text = r.lexicon.text(id); return { text, path, points: Rules.points(text.length), note: noteFor(r.lexicon.kind(id), false, false) }; })
-      .sort((a, b) => b.text.length - a.text.length || (a.text < b.text ? -1 : 1));
-  if (mine && settings.sort === 'az') rows.sort((a, b) => a.text < b.text ? -1 : 1);
-  $('sortChips').hidden = !mine || rows.length < 2;
-  chips($('sortChips'), [['new', 'Newest'], ['az', 'A to Z']], settings.sort === 'az' ? 'az' : 'new', v => { settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
-  $('listTitle').textContent = mine ? `${rows.length} found` : list === 'rare' ? `${count(rows.length, 'rare word')} missed` : `${count(rows.length, 'word')} missed`;
-  $('listEmpty').textContent = rows.length ? 'Tap a word to see where it was and what it means.' : ended ? 'Nothing here.' : 'Keep playing. Words you find are listed here.';
+  const mine = list === 'found' || !ended, typed = ended ? '' : spelled, az = (ended ? settings.sortAll : settings.sort) === 'az';
+  const found = () => r.found.map(w => ({ ...w, got: true, note: noteFor(w.kind, w.bonus, w.revealed) })).reverse();
+  const lost = rare => [...r.playable].filter(([id]) => !r.have.has(id) && r.targets.has(id) !== rare).map(([id, path]) => { const text = r.lexicon.text(id); return { text, path, points: Rules.points(text.length), note: noteFor(r.lexicon.kind(id), false, false) }; });
+  let rows = mine ? found() : list === 'all' ? [...found(), ...lost(false)] : lost(list === 'rare');
+  const gone = list === 'all' && ended ? rows.filter(w => !w.got).length : 0;
+  if (az) rows.sort((a, b) => a.text < b.text ? -1 : 1);
+  else if (ended) rows.sort((a, b) => b.text.length - a.text.length || (a.text < b.text ? -1 : 1));
+  else if (typed) rows = [...rows.filter(w => w.text.startsWith(typed)).sort((a, b) => a.text < b.text ? -1 : 1), ...rows.filter(w => !w.text.startsWith(typed))];
+  $('sortChips').hidden = rows.length < 2;
+  chips($('sortChips'), [ended ? ['long', 'Longest'] : ['new', 'Newest'], ['az', 'A to Z']], az ? 'az' : ended ? 'long' : 'new', v => { if (ended) settings.sortAll = v; else settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
+  $('listTitle').textContent = !ended || mine ? `${rows.length} found` : list === 'all' ? `${rows.length - gone} found, ${gone} missed` : list === 'rare' ? `${count(rows.length, 'rare word')}` : `${rows.length} missed`;
+  $('listEmpty').textContent = rows.length ? `Tap a word to see where it was and what it means.${ended ? '' : ' Tap a length above for a hint.'}` : ended ? 'Nothing here.' : 'Keep playing. Words you find are listed here. Tap a length above for a hint.';
   const box = $('wordList');
   box.replaceChildren();
   // A 10 × 10 board can hold thousands of words, so they are added as the list is scrolled.
   const more = () => {
     for (const w of rows.splice(0, 120)) {
-      const b = el('button', undefined, w.text === fresh ? 'fresh' : '');
+      const b = el('button', undefined, [w.text === fresh && 'fresh', ended && !w.got && 'missed', typed && w.text.startsWith(typed) && 'match'].filter(Boolean).join(' '));
+      if (ended && !w.got) b.setAttribute('aria-label', `${w.text}, missed`);
       b.append(el('b', w.text), el('small', w.note), el('span', w.points));
       b.onclick = () => { board.clear(); board.showTrace(w.path); explain(w.text, w.path); };
       box.append(b);
@@ -474,11 +567,21 @@ function fillList() {
   more();
   // A new word is brought into sight. Otherwise the list stays where it was.
   const isNew = fresh && mine;
+  if (typed) {
+    // From A to Z, go to where the letters belong. Newest first, matching words have been put on top.
+    const place = az ? rows.length + box.children.length : 0;
+    while (az && rows.length && [...box.children].every(b => b.firstChild.textContent < typed)) more();
+    const to = place && [...box.children].find(b => b.firstChild.textContent >= typed);
+    sheet.scrollTop = az ? to ? sheet.scrollTop + to.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.querySelector('.top').offsetHeight - 4 : sheet.scrollHeight : Math.max(0, sheet.scrollTop + box.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.querySelector('.top').offsetHeight - 4);
+    watch();
+    return;
+  }
   while (rows.length && (isNew ? !box.querySelector('.fresh') : sheet.scrollHeight < at + sheet.clientHeight)) more();
   const row = isNew && box.querySelector('.fresh');
   sheet.scrollTop = !row ? at : settings.sort === 'az' ? sheet.scrollTop + row.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.clientHeight * 0.6 : 0;
   fresh = '';
-  $('words').onscroll = () => { const s = $('words'); if (rows.length && s.scrollTop + s.clientHeight > s.scrollHeight - 600) more(); };
+  watch();
+  function watch() { sheet.onscroll = () => { if (rows.length && sheet.scrollTop + sheet.clientHeight > sheet.scrollHeight - 600) more(); }; }
 }
 
 // ---- Definitions ----------------------------------------------------------------------------------------------------------------
@@ -547,27 +650,38 @@ $('lookup').onsubmit = e => { e.preventDefault(); const w = $('lookupBox').value
 // ---- Hints -----------------------------------------------------------------------------------------------------------------------------
 
 /** Says what the next hint will tell and cost, before anything is spent. */
-$('hintButton').onclick = async () => {
+$('hintButton').onclick = () => openHint(0);
+function openHint(slot) {
   if (!round || phase !== 'playing') return;
   board.clear();
-  const step = round.nextHint, cost = round.nextHintCost, now = round.hint, none = step === HINT.none;
+  const lengths = [3, 4, 5, 6, 7, 8].filter(n => round.missing(n).length);
+  // Asking for the length of the word being hinted at just carries on with it.
+  if (round.hint && slot === Rules.slot(round.hint.text.length)) slot = 0;
+  $('hintAsk').textContent = round.hint ? 'Or a new word with this many letters:' : 'How many letters?';
+  chips($('hintLengths'), [[0, round.hint ? 'This word' : 'Any'], ...lengths.map(n => [n, n === 8 ? '8+' : String(n)])], slot, tellHint);
+  $('hintAsk').hidden = $('hintLengths').hidden = !lengths.length;
+  tellHint(slot);
+  open('hint');
+}
+async function tellHint(slot) {
+  hintSlot = slot;
+  const step = round.hintFor(slot), cost = round.rules.hintCost(step, slot), now = round.hint, none = step === HINT.none, same = now && step > HINT.start;
   $('hintTitle').textContent = none ? 'No hints left' : ['', 'Need a hint?', 'What does it mean?', 'Half the word?', 'Give up on this one?'][step];
-  $('hintAbout').textContent = none ? 'You have found every word that counts at this level.' : ['', 'Lights up the first letter of a word you have not found, and tells you how long the word is.', 'Tells you what the word means.', 'Lights up the first half of the word on the board.', 'Shows you the whole word. You get no points for it.'][step];
-  $('hintSoFar').textContent = now ? soFar(now) : '';
+  $('hintAbout').textContent = none ? 'You have found every word that counts at this level.' : ['', slot ? `Lights up the first letter of a word with ${slot === 8 ? '8 or more' : slot} letters.` : 'Lights up the first letter of a word you have not found, and tells you how long the word is.', 'Tells you what the word means.', 'Lights up the first half of the word on the board.', 'Shows you the whole word. You get no points for it.'][step];
+  $('hintSoFar').textContent = same ? soFar(now) : now && !none ? 'It takes the place of the hint you have now.' : '';
   $('hintCost').textContent = none ? '' : cost ? `Costs ${count(cost, 'point')}` : 'Free';
   $('hintYes').hidden = none;
   $('hintYes').textContent = step === HINT.reveal ? 'Show the word' : 'Get the hint';
   $('hintCancel').textContent = none ? 'Close' : 'Cancel';
-  open('hint');
-  if (now?.step >= HINT.meaning) { const clue = await clueFor(now); if (card === 'hint' && round.hint === now) $('hintSoFar').textContent = `${soFar(now)} ${clue}`; }
-};
+  if (same && now.step >= HINT.meaning) { const clue = await clueFor(now); if (card === 'hint' && round.hint === now && hintSlot === slot) $('hintSoFar').textContent = `${soFar(now)} ${clue}`; }
+}
 /** What is known about the hinted word already. */
 const soFar = hint => `So far: ${hint.text.length} letters, starting with ${round.board.spell(Round.lit(hint))}.`;
 
 $('hintYes').onclick = () => {
   if (card !== 'hint' || !round || phase !== 'playing') return;
   close();
-  const before = round.fraction, { hint, revealed } = round.takeHint();
+  const before = round.fraction, { hint, revealed } = round.takeHint(hintSlot);
   if (!hint) return;
   sounds.play('hint');
   if (revealed) {
@@ -660,7 +774,7 @@ async function load() {
   const note = $('loading');
   note.replaceChildren('Opening the dictionary…');
   try {
-    lexicon = await Lexicon.load('words/', got => { note.textContent = `Opening the dictionary… ${Math.min(99, Math.round(got / 14246))}%`; });
+    lexicon = await Lexicon.load('words/', got => { note.textContent = `Opening the dictionary… ${Math.min(99, Math.round(got / 15692))}%`; });
     note.textContent = '';
     $('playButton').disabled = false;
     if (settings.game && !round && !resume(settings.game)) openSetup();

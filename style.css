@@ -1,5 +1,5 @@
 /* Silver controls on confetti. --rainbow is set by app.js to match the dice. */
-:root { --card: #c8ced7; --edge: #7d8794; --text: #16202e; --muted: #3b4654; --accent: #b0125b; --on: #fff; --second: #0a5a8a;
+:root { --card: #c8ced7; --edge: #7d8794; --text: #16202e; --muted: #3b4654; --accent: #b0125b; --accent-ink: #b0125b; --on: #fff; --second: #0a5a8a;
   --silver: linear-gradient(#e3e7ec, #cbd1d9 46%, #b3bbc6 54%, #d0d5dd); --metal: inset 0 1px 0 #fffb, inset 0 -2px 3px #5f6b7a66, 0 2px 5px #0006; color-scheme: only light; -webkit-text-size-adjust: 100%; }
 * { box-sizing: border-box; min-width: 0; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
@@ -43,13 +43,16 @@ h1 .gap { width: .28em; }
 #live { position: absolute; inset: -3px -4px; display: none; place-items: center; text-align: center; background: #cbd1d9; border-radius: 10px; font-size: 27px; font-weight: 900; letter-spacing: .02em; line-height: 1.12; overflow: hidden; }
 #live.long { font-size: 17px; } #live.said { font-size: 15px; font-weight: 700; letter-spacing: 0; }
 #progress p { display: flex; justify-content: space-between; gap: 8px; line-height: 1.2; }
-#rank { color: var(--accent); font-size: 14px; }
+#rank { color: var(--accent-ink); font-size: 14px; }
 #tube { position: relative; height: 15px; margin: 4px 0 3px; border-radius: 8px; overflow: hidden; background: color-mix(in srgb, var(--text) 18%, transparent); box-shadow: inset 0 2px 3px #0006; }
 #tube i { position: absolute; inset: 0 auto 0 0; width: 0; border-radius: 8px; transition: width .6s cubic-bezier(.2, 1.3, .4, 1); background: linear-gradient(#fff8, #fff0 45%), var(--rainbow); background-size: 100% 100%, 300px 100%; }
 #tube u { position: absolute; top: 0; bottom: 0; width: 2px; background: color-mix(in srgb, var(--text) 45%, transparent); }
 #bonus { display: block; white-space: pre; font-size: 13px; line-height: 1.15; color: var(--muted); }
-#status nav { grid-column: 1 / -1; display: grid; grid-template-columns: auto auto 1fr auto; gap: 6px; }
-#status nav button { font-size: 14px; padding: 2px 9px; min-height: 38px; border-radius: 10px; background: linear-gradient(#eef0f4, #c3cad3); box-shadow: inset 0 1px 0 #fff, 0 1px 2px #0005; }
+#status nav { grid-column: 1 / -1; display: grid; grid-template-columns: auto auto 1fr 40px auto; gap: 5px; }
+#status nav svg { width: 20px; display: block; margin: auto; fill: none; stroke: var(--text); stroke-width: 4.5; stroke-linecap: round; }
+#pauseButton { padding: 0 !important; }
+#status nav #endNow { background: var(--accent); color: var(--on); box-shadow: inset 0 1px 0 #fff6, 0 1px 2px #0005; font-weight: 700; }
+#status nav button { white-space: nowrap; font-size: 14px; padding: 2px 8px; min-height: 38px; border-radius: 10px; background: linear-gradient(#eef0f4, #c3cad3); box-shadow: inset 0 1px 0 #fff, 0 1px 2px #0005; }
 
 #board { position: relative; touch-action: none; min-height: 0; -webkit-touch-callout: none; }
 #wordBox { display: flex; align-items: center; gap: 6px; padding: 3px; height: 50px; }
@@ -70,17 +73,18 @@ h1 .gap { width: .28em; }
 #foot b { font: min(16px, 4.1vw)/1.1 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; }
 #foot small { font-size: 12px; line-height: 1.15; color: var(--muted); }
 #bubble { grid-area: 3 / 1; align-self: end; z-index: 2; margin: 6px 14px; text-align: left; font-weight: 400; font-size: 15px; line-height: 1.3; padding: 10px 16px; border-radius: 24px; border: 2px solid var(--accent); }
-#bubble.top { align-self: start; } #bubble b { color: var(--accent); } #bubble i { color: var(--second); font-weight: 600; }
+#bubble.top { align-self: start; } #bubble b { color: var(--accent-ink); } #bubble i { color: var(--second); font-weight: 600; }
 /* A small dialog in the middle of the screen */
 .sheet.small { align-self: center; width: calc(100% - 40px); max-width: 360px; max-height: 90%; border-bottom: 1.5px solid var(--edge); border-radius: 24px; text-align: center; }
 .sheet.small h2 { font: 28px/1.1 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; margin-bottom: 8px; }
 #hintAbout { font-size: 17px; }
-#hintCost { font-size: 20px; font-weight: 800; color: var(--accent); margin-top: 10px; }
+#hintCost { font-size: 20px; font-weight: 800; color: var(--accent-ink); margin-top: 10px; }
 #hintCost:empty { display: none; }
 /* The big board covers the word and definition strips, and reaches both edges of the screen */
 @media (max-aspect-ratio: 9999/10000) {
-  header { grid-area: 1 / 1; } #status { grid-area: 2 / 1; } #board { grid-area: 3 / 1; } #wordRow { grid-area: 4 / 1; } #info { grid-area: 5 / 1; } #foot { grid-area: 6 / 1; } #app.big #foot { grid-area: 4 / 1; }
-  #app.big { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+  header { grid-area: 1 / 1; } #status { grid-area: 2 / 1; } #board { grid-area: 3 / 1; } #wordRow { grid-area: 4 / 1; } #info { grid-area: 5 / 1; } #foot { grid-area: 6 / 1; } #app.big #foot { grid-area: 5 / 1; } #spinTip { grid-area: 4 / 1; }
+  #app.big { grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
+  #coach { grid-area: 3 / 1; }
   #app.big #wordRow, #app.big #info { display: none; }
   #app.big #board { margin: 0 -8px; }
   #app.big #live:not(:empty) { display: grid; }
@@ -96,7 +100,7 @@ h1 .gap { width: .28em; }
 .sheet h3 { font-size: 15px; font-weight: 700; margin: 12px 0 6px; }
 .note { font-size: 14px; color: var(--muted); margin-top: 6px; }
 .note:empty { display: none; }
-.warn { color: var(--accent); font-weight: 700; margin-top: 6px; }
+.warn { color: var(--accent-ink); font-weight: 700; margin-top: 6px; }
 .chips { display: flex; flex-wrap: wrap; gap: 7px; }
 .chips button { padding: 6px 12px; font-size: 15px; }
 .chips button[aria-pressed=true] { background: var(--accent); color: var(--on); }
@@ -111,7 +115,7 @@ h1 .gap { width: .28em; }
 #dictionary .top + form + .top { position: static; }
 /* At the top, so the phone's keyboard cannot cover it */
 #dictionary { align-self: flex-start; border: 1.5px solid var(--edge); border-top: 0; border-radius: 0 0 22px 22px; }
-.huge { display: block; font-size: 50px; line-height: 1.05; color: var(--accent); }
+.huge { display: block; font-size: 50px; line-height: 1.05; color: var(--accent-ink); }
 .huge.second { color: var(--second); }
 .check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
 .check input { width: 22px; height: 22px; accent-color: var(--accent); margin: 0; }
@@ -119,20 +123,21 @@ h1 .gap { width: .28em; }
 #lookup input { flex: 1; font: inherit; font-size: 17px; color: var(--text); background: color-mix(in srgb, var(--text) 10%, transparent); border: 1.5px solid var(--muted); border-radius: 12px; padding: 8px 12px; -webkit-user-select: text; user-select: text; }
 #lookup input::placeholder { color: var(--muted); opacity: 1; }
 #defWord { font-size: 20px; margin: 0; }
-a { color: var(--accent); font-weight: 600; padding: 10px 0; }
+a { color: var(--accent-ink); font-weight: 600; padding: 10px 0; }
 #defText p { margin-bottom: 6px; }
 #defText em { color: var(--muted); }
 #wordList button { display: flex; width: 100%; align-items: center; gap: 10px; background: none; border-radius: 10px; padding: 4px 8px; text-align: left; border-bottom: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
 #wordList b { flex: 1; font-size: 17px; }
 #wordList small { color: var(--muted); font-size: 14px; }
-#wordList span { color: var(--accent); min-width: 24px; text-align: right; font-weight: 700; }
+#wordList span { color: var(--accent-ink); min-width: 24px; text-align: right; font-weight: 700; }
 #lengths { display: flex; gap: 6px; margin: 8px 0; }
-#lengths div { flex: 1; text-align: center; font-size: 13px; line-height: 1.2; }
+#lengths button { flex: 1; text-align: center; font-size: 13px; font-weight: 500; line-height: 1.2; padding: 5px 4px; background: linear-gradient(#eef0f4, #c3cad3); box-shadow: inset 0 1px 0 #fff, 0 1px 2px #0005; border-radius: 10px; }
+#lengths button:disabled { opacity: 1; background: none; box-shadow: none; cursor: default; }
 #lengths i { display: block; height: 7px; border-radius: 4px; margin-bottom: 3px; background: linear-gradient(90deg, var(--second) var(--p), color-mix(in srgb, var(--text) 18%, transparent) var(--p)); }
 #listTabs { margin-top: 8px; }
 #sortChips { flex: none; flex-wrap: nowrap; gap: 5px; margin-left: auto; }
 #sortChips button { padding: 6px 10px; }
-#words h2 { font-size: 20px; }
+#words h2 { font-size: 19px; } #closeList { flex: none; }
 #wordList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
 #wordList button { gap: 6px; padding: 4px 6px; }
 #wordList b { font-size: 16px; line-height: 1.15; overflow-wrap: anywhere; }
@@ -140,7 +145,7 @@ a { color: var(--accent); font-weight: 600; padding: 10px 0; }
 #wordList span { min-width: 16px; }
 #scoreList { display: grid; gap: 2px; }
 #scoreList div { display: grid; grid-template-columns: 26px 54px minmax(0, 1fr) auto; align-items: baseline; gap: 8px; padding: 7px 0; border-bottom: 1px solid color-mix(in srgb, var(--text) 14%, transparent); }
-#scoreList b { font-size: 22px; color: var(--accent); }
+#scoreList b { font-size: 22px; color: var(--accent-ink); }
 #scoreList small { color: var(--muted); font-size: 14px; }
 pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 
@@ -176,10 +181,10 @@ pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-
 @media (min-aspect-ratio: 1/1) and (max-height: 400px) { #info span { -webkit-line-clamp: 3; } }
 @media (prefers-reduced-motion: reduce) { .sheet { animation: none !important; } #tube i { transition: none; } }
 /* Playing with the Found list open: a slim score row, the dice, and the list */
-#app.listing :is(header, #wordRow, #info, #foot, #sizeButton, #modeButton, #levelButton, #rank, #bonus) { display: none; }
+#app.listing :is(header, #spinTip, #wordRow, #info, #foot, #sizeButton, #modeButton, #levelButton, #rank, #bonus) { display: none; }
 #app.listing #status { padding: 5px 9px; }
 #app.listing #status nav { display: contents; }
-#app.listing #status { grid-template-columns: auto auto minmax(0, 1fr) auto; }
+#app.listing #status { grid-template-columns: auto auto minmax(0, 1fr) 40px auto; }
 #app.listing #clock { width: 50px; height: 50px; font-size: 15px; }
 #app.listing #live:not(:empty) { display: grid; font-size: 22px; }
 #app.listing #live.long { font-size: 15px; } #app.listing #live.said { font-size: 14px; }
@@ -196,3 +201,59 @@ pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-
   #words { max-width: max(300px, 46%); height: calc(100% - 78px); max-height: none; }
   #app.listing #bubble { grid-area: 1 / 1 / -1 / 2; }
 }
+#wordList .match { background: #ffe08a; }
+#wordList .missed { background: #ffd27a; border-color: #b9771d; }
+#wordList .missed :is(b, span, small) { color: #6b2a00; }
+#hintLengths { justify-content: center; } #hintAsk { margin-top: 14px; }
+.sheet.small .actions { margin-top: 14px; }
+#ending p { font-size: 17px; } #ending .note { font-size: 14px; }
+
+/* Button colors */
+#swatches { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+#swatches button { width: 44px; min-height: 44px; padding: 0; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 1px 4px #0007; }
+#swatches button[aria-pressed=true], #swatches .on input { outline: 4px solid var(--text); outline-offset: 1px; }
+#swatches .own { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+#swatches input { width: 44px; height: 44px; border: 3px solid #fff; border-radius: 50%; padding: 0; background: conic-gradient(red, #ff0, lime, cyan, blue, #f0f, red); box-shadow: 0 1px 4px #0007; }
+#swatches input::-webkit-color-swatch-wrapper { padding: 9px; } #swatches input::-webkit-color-swatch { border: 2px solid #fff; border-radius: 50%; }
+
+/* How to spin: a bar under the board when there is room for it, and two fingertips showing the move */
+#spinTip { display: none; align-items: center; justify-content: center; gap: 9px; min-height: 30px; padding: 0 12px; justify-self: center; border-radius: 15px; background: #1d0f3dcc; color: #fff; font: 16px Chewy, "SF Pro Rounded", ui-rounded, sans-serif; letter-spacing: .02em; }
+#spinTip svg { width: 18px; fill: none; stroke: #ffd84a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; } .flip { transform: scaleX(-1); }
+@media (max-aspect-ratio: 9999/10000) and (min-height: 655px) { #app.big:not(.listing) #spinTip { display: flex; } }
+#coach { z-index: 2; pointer-events: none; align-self: center; justify-self: center; display: grid; justify-items: center; gap: 10px; animation: rise .3s ease-out; }
+@media (min-aspect-ratio: 1/1) { #coach { grid-area: 1 / 1 / -1 / 2; } }
+#coach div { position: relative; width: 200px; height: 200px; border-radius: 50%; background: #1d0f3d99; animation: twist 1.7s ease-in-out infinite; }
+#coach i { position: absolute; width: 54px; height: 54px; border-radius: 50%; background: radial-gradient(#fff, #ffe2c9 60%, #f0b68f); border: 3px solid #fff; box-shadow: 0 0 0 9px #ffffff4d, 0 3px 10px #0009; }
+#coach i:nth-child(1) { left: 24px; bottom: 24px; } #coach i:nth-child(2) { right: 24px; top: 24px; }
+#coach svg { position: absolute; inset: 0; fill: none; stroke: #ffd84a; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+#coach b { background: #1d0f3de6; color: #fff; padding: 7px 16px; border-radius: 18px; font: 19px/1.15 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; text-align: center; }
+@keyframes twist { 0%, 12% { transform: rotate(-38deg); } 62%, 78% { transform: rotate(40deg); } 100% { transform: rotate(-38deg); } }
+
+/* New game: dice on confetti */
+.fun { background: linear-gradient(#2a1160a6, #43207a59), url(pictures/confetti.jpg) center / cover; border-color: #ffffff80; padding: 12px 12px 22px; display: grid; gap: 8px; align-content: start; grid-template-columns: minmax(0, 1fr); }
+.diceRow { display: flex; justify-content: center; cursor: pointer; }
+.diceRow canvas { width: min(12.2vw, 56px); filter: drop-shadow(0 3px 3px #0009); animation: bob 2.6s ease-in-out calc(var(--i) * -.33s) infinite; } .diceRow span { width: 14px; }
+@keyframes bob { 50% { transform: translateY(-4px) rotate(7deg); } }
+.diceRow.jump canvas { animation: jump .7s cubic-bezier(.3, 1.6, .5, 1) calc(var(--i) * 45ms); }
+@keyframes jump { 35% { transform: translateY(-20px) rotate(200deg); } 100% { transform: rotate(360deg); } }
+.group { padding: 9px 10px; }
+.fun h3 { font: 19px/1 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; margin: 0 0 7px; letter-spacing: .02em; } #sizeNote { color: var(--accent-ink); margin-left: 4px; }
+.fun .note { margin-top: 6px; line-height: 1.25; }
+.fun .pair { justify-content: space-between; gap: 8px 10px; } .fun .pair .chips { gap: 5px; flex-wrap: nowrap; }
+.fun .chips button { background: linear-gradient(#f4f6f9, #c3cad3); box-shadow: inset 0 1px 0 #fff, 0 2px 3px #0005; }
+.fun .chips button[aria-pressed=true] { background: var(--accent); color: var(--on); box-shadow: inset 0 2px 4px #0006, 0 0 0 2px #fff; }
+.fun .chips svg { width: 24px; fill: none; stroke: var(--text); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.fun #timerChips button { display: flex; align-items: center; gap: 5px; padding: 4px 8px; white-space: nowrap; } #minChips button { min-width: 36px; padding: 4px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; }
+.cards button { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1px 8px; text-align: left; padding: 8px !important; border-radius: 14px; align-content: center; }
+.fun .cards svg { width: 38px; grid-row: 1 / 3; align-self: center; } .cards b { font: 18px/1.05 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; align-self: end; } .cards small { font-size: 12.5px; line-height: 1.15; font-weight: 500; align-self: start; }
+.fun .dice { display: flex; flex-wrap: nowrap; gap: 5px; }
+.fun .dice button { flex: 1; display: grid; justify-items: center; align-content: center; gap: 3px; padding: 5px 0; font-size: 13px; border-radius: 14px; }
+.fun .dice canvas { width: 38px; max-width: 92%; transition: transform .25s cubic-bezier(.3, 1.8, .5, 1); } .fun .dice [aria-pressed=true] canvas { transform: scale(1.1) rotate(-10deg); }
+#sizeChips button { font-size: 0 !important; }
+#loading, #changeNote { margin: 0; font-weight: 700; text-align: center; } #loading { color: #fff; } #loading:empty { display: none; } #changeNote { padding: 8px 12px; color: var(--accent-ink); }
+.fun .actions { background: none; margin: 0; padding: 0 0 2px; bottom: -12px; }
+.fun #playButton { font: 22px/1.1 Chewy, "SF Pro Rounded", ui-rounded, sans-serif; letter-spacing: .03em; min-height: 58px; border: 3px solid #fff; border-radius: 20px; box-shadow: inset 0 3px 0 #ffffff59, inset 0 -4px 6px #0004, 0 4px 12px #000a; }
+@media (prefers-reduced-motion: reduce) { #coach div, .diceRow canvas { animation: none !important; } }
+/* A phone on its side: the cost of a hint must show without scrolling */
+@media (max-height: 420px) { .sheet.small { max-width: 540px; max-height: 98%; padding: 10px 16px 12px; } .sheet.small h2 { font-size: 22px; } #hintAbout { font-size: 15px; line-height: 1.25; } #hint p { margin-top: 4px; } #hintAsk { margin-top: 8px; } #hintCost { font-size: 18px; margin-top: 6px !important; } .sheet.small .actions { margin-top: 8px; } }

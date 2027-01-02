@@ -159,6 +159,28 @@ class Tray {
 
 const FACE = '900 100px "SF Pro Rounded", ui-rounded, -apple-system, "Segoe UI Black", "Arial Black", system-ui, sans-serif';
 const SHAKE = 1.25, BLEED = 14;      // the canvas reaches a little past its box, for shadows and points flying off
+/** One die on its own, for buttons and headings: a letter, a number, or dots when given a count. */
+function loneDie(art, text, phase, dots = 0) {
+  const c = document.createElement('canvas'), g = c.getContext('2d'), s = c.width = c.height = 132, r = s / 2 - 5;
+  g.drawImage(art.frame(phase), s / 2 - r, s / 2 - r, r * 2, r * 2);
+  g.fillStyle = LOOK.ink;
+  if (dots) {
+    const d = 21, at = [[[0, 0]], [[-1, -1], [1, 1]], [[-1, -1], [0, 0], [1, 1]], [[-1, -1], [1, -1], [-1, 1], [1, 1]]][dots - 1];
+    for (const [x, y] of at) { g.beginPath(); g.arc(s / 2 + x * d, s / 2 + y * d, 10.5, 0, TAU); g.fill(); }
+  } else {
+    g.font = FACE.replace('100px', text.length > 1 ? '62px' : '78px');
+    g.textAlign = 'center';
+    g.strokeStyle = 'rgb(255 255 255 / .5)';
+    g.lineWidth = 6;
+    g.lineJoin = 'round';
+    const y = s / 2 + g.measureText('H').actualBoundingBoxAscent / 2;
+    g.strokeText(text, s / 2, y);
+    g.fillText(text, s / 2, y);
+  }
+  c.setAttribute('aria-hidden', 'true');
+  return c;
+}
+
 /** Tracing words by dragging, tapping or typing, spinning, and the animations. It knows nothing about scoring. */
 class BoardView {
   constructor(box) {
@@ -168,7 +190,7 @@ class BoardView {
     box.append(this.canvas);
     this.g = this.canvas.getContext('2d');
     Object.assign(this, { board: null, rim: 0.24, fingers: new Map(), twist: null, upright: true, hidden: false, canPlay: false, typed: '', path: [], byTouch: false,
-      dragging: false, angle: 0, target: 0, speed: 0, lit: [], shown: [], flash: null, pops: [], shakeStart: -10, tumble: [], onWord: () => {}, onEnter: () => {}, onAdd: () => {}, onTouch: () => {}, width: 0, height: 0 });
+      dragging: false, angle: 0, target: 0, speed: 0, lit: [], shown: [], flash: null, pops: [], shakeStart: -10, tumble: [], onWord: () => {}, onEnter: () => {}, onAdd: () => {}, onTouch: () => {}, onTwist: () => {}, width: 0, height: 0 });
     this.shadow = picture(48, (u, v) => [0, 0, 0, 0.62 * smooth(1, 0.35, Math.hypot(u - 0.5, v - 0.5) * 2)]);
     this.art = new DiceArt();
     setTimeout(() => this.art.fill(), 400);
@@ -339,6 +361,7 @@ class BoardView {
     if (!this.twist.live) return;
     this.twist.live = false;
     const { from, turned } = this.twist, far = Math.abs(turned);
+    if (far >= 18) this.onTwist();
     this.target = from + (far < 18 ? 0 : Math.sign(turned) * Math.max(1, Math.round(far / 90))) * 90;
     this.go();
   }

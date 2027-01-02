@@ -35,7 +35,7 @@
       <small id="bonus"></small>
       <output id="live" aria-hidden="true"></output>
     </div>
-    <nav aria-label="Change the game"><button id="sizeButton">4 × 4 ▾</button><button id="modeButton">Classic ▾</button><button id="levelButton">Basic ▾</button><button id="pauseButton">Pause</button></nav>
+    <nav aria-label="Change the game"><button id="sizeButton">4 × 4 ▾</button><button id="modeButton">Classic ▾</button><button id="levelButton">Basic ▾</button><button id="pauseButton" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button><button id="endNow">End</button></nav>
   </section>
 
   <section id="board" aria-label="Letter dice"></section>
@@ -46,6 +46,8 @@
 
   <button id="info" class="panel"></button>
   <button id="bubble" class="panel" aria-label="Close this" hidden></button>
+  <div id="coach" aria-hidden="true" hidden><div><i></i><i></i><svg viewBox="0 0 200 200"><path d="M150 50a71 71 0 0 1 14 78m0 0-17-9m17 9 10-17M50 150a71 71 0 0 1-14-78m0 0 17 9m-17-9-10 17"/></svg></div><b>Twist with two fingers to spin the board</b></div>
+  <button id="spinTip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v5h5M5.500 10A7.500 7.500 0 1 1 5 14"/></svg>Twist with two fingers to spin<svg viewBox="0 0 24 24" aria-hidden="true" class="flip"><path d="M5 5v5h5M5.500 10A7.500 7.500 0 1 1 5 14"/></svg></button>
 
   <section id="foot">
     <button id="hintButton" class="silver">
@@ -62,20 +64,21 @@
 
 <div id="veil" hidden></div>
 <div id="sheets">
-  <section class="sheet" id="setup" role="dialog" aria-label="New game" hidden>
-    <h2>New game</h2>
-    <p id="changeNote" class="warn" hidden>Your change needs a fresh board, so this game would end.</p>
-    <h3>Mode</h3><div class="chips" id="modeChips"></div><p id="modeNote" class="note"></p>
-    <h3>Level</h3><div class="chips" id="levelChips"></div><p id="levelNote" class="note"></p>
-    <h3>Grid</h3><div class="chips" id="sizeChips"></div>
-    <div class="pair"><div><h3>Shortest word</h3><div class="chips" id="minChips"></div></div><div><h3>Timer</h3><div class="chips" id="timerChips"></div></div></div>
-    <p id="loading" class="note" role="status">Opening the dictionary…</p>
-    <div class="actions"><button id="cancelSetup" hidden>Cancel</button><button id="playButton" class="main big" disabled>Shake the dice</button></div>
+  <section class="sheet fun" id="setup" role="dialog" aria-label="New game" hidden>
+    <h2 class="diceRow" id="setupDice" aria-label="New game"></h2>
+    <p id="changeNote" class="panel" hidden>Your change needs a fresh board, so this game would end.</p>
+    <div class="panel group"><div class="chips cards" id="modeChips"></div></div>
+    <div class="panel group"><h3>How hard?</h3><div class="chips dice" id="levelChips"></div><p id="levelNote" class="note"></p></div>
+    <div class="panel group"><h3>How big? <span id="sizeNote"></span></h3><div class="chips dice" id="sizeChips"></div></div>
+    <div class="panel group pair"><div><h3>Shortest word</h3><div class="chips" id="minChips"></div></div><div><h3>Timer</h3><div class="chips" id="timerChips"></div></div></div>
+    <p id="loading" role="status">Opening the dictionary…</p>
+    <div class="actions"><button id="cancelSetup" class="silver" hidden>Cancel</button><button id="playButton" class="main big" disabled>Shake the dice!</button></div>
   </section>
 
   <section class="sheet" id="menu" role="dialog" aria-label="Menu" hidden>
     <div class="stack"><button class="main big" data-do="resume">Keep playing</button><button class="big" data-do="new">New game</button><button class="big" data-do="scores">Scores</button><button class="big" data-do="help">How to play</button><button class="big" data-do="end" id="endButton">End this game</button><button class="big" id="shareButton" hidden>Share this game</button><claude-share hidden><button class="big">Share</button></claude-share></div>
     <div class="pair"><label class="check"><input type="checkbox" id="sound"> Sound</label><label class="check"><input type="checkbox" id="upright"> Keep letters upright</label></div>
+    <h3>Button color</h3><div id="swatches"></div>
   </section>
 
   <section class="sheet" id="pause" role="dialog" aria-label="Paused" hidden>
@@ -92,7 +95,7 @@
     <h2 id="resultTitle">Game over</h2>
     <div class="pair"><div><h3 id="resultLabel">Score</h3><b class="huge" id="resultScore"></b></div><div><h3>Words found</h3><b class="huge second" id="resultWords"></b></div></div>
     <p id="resultNote"></p>
-    <div class="actions"><button id="browseButton" class="big">See every word</button><button class="main big" data-do="new">New game</button></div>
+    <div class="actions"><button id="browseButton" class="big">Show all words</button><button class="main big" data-do="new">New game</button></div>
   </section>
 
   <section class="sheet" id="scores" role="dialog" aria-label="Best classic scores" hidden>
@@ -110,10 +113,12 @@
     <h3>Grid, mode and level</h3><p>Tap the small buttons under the score to change them, or choose New game in the menu. A change deals a fresh board. If you have already found words, you are asked first.</p>
     <h3>Modes</h3><p>Classic takes ordinary dictionary words. Rebel also takes slang, proper nouns and curse words.</p>
     <h3>Time</h3><p>You have three minutes. When they are up your classic score is saved for good. Then play another three minutes, as often as you like, or turn the timer off, or stop. The clock waits while a panel is open.</p>
-    <h3>Your words</h3><p>Tap Found to play with your list on the screen, newest first or from A to Z. The dice and the clock keep going above it. Close brings back the full board.</p>
+    <h3>Your words</h3><p>Tap Found to play with your list on the screen, newest first or from A to Z. The dice and the clock keep going above it. As you spell, the list moves to your words that start with those letters. Close brings back the full board.</p>
+    <h3>Ending a game</h3><p>Tap End to finish early and see every word that was there. The ones you missed are highlighted.</p>
     <h3>Progress</h3><p>The tube fills as you find the words your level counts. Words rarer than that are a bonus: they score, but are not part of the total.</p>
-    <h3>Hints</h3><p>Tap Hint to see what the next hint will tell you and what it costs, then take it or cancel. Each hint says more about the same word: where it starts and how long it is, then what it means, then half its path, then the word itself. A word that is shown to you scores nothing.</p>
+    <h3>Hints</h3><p>Tap Hint to see what the next hint will tell you and what it costs, then take it or cancel. Each hint says more about the same word: where it starts and how long it is, then what it means, then half its path, then the word itself. A word that is shown to you scores nothing. You can also ask for a word of a certain length: pick it in the Hint box, or tap a length above your Found list. Each letter past four costs one point more.</p>
     <h3>Spin the board</h3><p>Put two fingers on the board and twist, like turning a knob. It clicks round to the next side. One finger never moves the board.</p>
+    <h3>Button color</h3><p>Choose it in the menu.</p>
     <h3>Grow and shrink</h3><p>Grow makes the board as big as the screen allows. Your word then shows in the score area as you spell it. Shrink brings back the word and definition strips.</p>
     <h3>Definitions</h3><p>When the board is shrunk, each word you find shows its meaning underneath. Tap it to read more. At any size, tap Found and then a word to see its path and meaning, or look up any other word in the Dictionary.</p>
     <h3>Stopping for now</h3><p>Just leave. Your board, words, score, hints and time are kept on this phone, and are there when you come back in the same browser.<span id="spareNote"> The page address holds a spare copy of your game, so leave the page open if you can. If you copy that address to someone, they get your board too.</span></p>
@@ -127,8 +132,14 @@
 
   <section class="sheet small" id="hint" role="dialog" aria-label="Hint" hidden>
     <h2 id="hintTitle"></h2><p id="hintAbout"></p><p id="hintSoFar" class="note"></p>
+    <h3 id="hintAsk">How many letters?</h3><div class="chips" id="hintLengths"></div>
     <p id="hintCost"></p>
     <div class="actions"><button id="hintCancel" class="big" data-do="close">Cancel</button><button id="hintYes" class="main big">Get the hint</button></div>
+  </section>
+
+  <section class="sheet small" id="ending" role="dialog" aria-label="End this game" hidden>
+    <h2>End this game?</h2><p>You will see every word on this board, with the ones you missed highlighted.</p><p id="endingNote" class="note"></p>
+    <div class="actions"><button class="big" data-do="close">Cancel</button><button id="endYes" class="main big">End it, show words</button></div>
   </section>
 
   <section class="sheet low" id="pick" role="dialog" aria-label="Choose" hidden>
