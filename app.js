@@ -9,7 +9,7 @@ const stillness = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ---- What is kept on the phone -----------------------------------------------------------------------------------------
 
-const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, scores: [], game: null, over: 0 };
+const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', scores: [], game: null, over: 0 };
 let settings = { ...defaults };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SAVE)) ?? {}); } catch { }
 if (!Array.isArray(settings.scores)) settings.scores = [];
@@ -104,9 +104,13 @@ function open(id) {
   document.querySelectorAll('.sheet').forEach(s => { s.hidden = s.id !== id; });
   card = id ?? null;
   $('veil').hidden = !id;
+  // The Found list shares the screen with the dice instead of covering them. Their letters show only when no timer is on,
+  // because the clock waits and the board could be studied for free.
+  $('veil').classList.toggle('clear', id === 'words');
+  $('app').classList.toggle('listing', id === 'words');
   $('bubble').hidden = true;
   $('app').inert = !!id;
-  board.setHidden(!!id && (phase === 'playing' || phase === 'timeup'));
+  board.setHidden(!!id && (id !== 'words' || timed) && (phase === 'playing' || phase === 'timeup'));
   board.canPlay = !id && phase === 'playing';
   if (id) { $(id).scrollTop = 0; $(id).querySelector('button.main:not(:disabled)')?.focus({ preventScroll: true }); }
 }
@@ -430,9 +434,12 @@ $('wordsButton').onclick = openWords;
 const noteFor = (kind, bonus, revealed) => revealed ? 'shown' : [['', 'name', 'slang', 'curse'][kind], bonus ? 'bonus' : ''].filter(Boolean).join(', ');
 function fillList() {
   const r = round, ended = phase === 'ended';
-  const rows = list === 'found' || !ended ? r.found.map(w => ({ ...w, note: noteFor(w.kind, w.bonus, w.revealed) })).reverse()
+  const mine = list === 'found' || !ended, rows = mine ? r.found.map(w => ({ ...w, note: noteFor(w.kind, w.bonus, w.revealed) })).reverse()
     : [...r.playable].filter(([id]) => !r.have.has(id) && r.targets.has(id) === (list === 'missed')).map(([id, path]) => { const text = r.lexicon.text(id); return { text, path, points: Rules.points(text.length), note: noteFor(r.lexicon.kind(id), false, false) }; })
       .sort((a, b) => b.text.length - a.text.length || (a.text < b.text ? -1 : 1));
+  if (mine && settings.sort === 'az') rows.sort((a, b) => a.text < b.text ? -1 : 1);
+  $('sortChips').hidden = !mine || rows.length < 2;
+  chips($('sortChips'), [['new', 'Newest first'], ['az', 'A to Z']], settings.sort === 'az' ? 'az' : 'new', v => { settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
   $('listTitle').textContent = !ended ? 'Your words' : list === 'found' ? `${count(rows.length, 'word')} found` : list === 'rare' ? `${count(rows.length, 'rare word')} missed` : `${count(rows.length, 'word')} missed`;
   $('listEmpty').textContent = rows.length ? 'Tap a word to see where it was and what it means.' : ended ? 'Nothing here.' : 'Words you find are listed here.';
   const box = $('wordList');

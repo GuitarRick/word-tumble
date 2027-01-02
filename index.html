@@ -110,6 +110,7 @@
     <h3>Grid, mode and level</h3><p>Tap the small buttons under the score to change them, or choose New game in the menu. A change deals a fresh board. If you have already found words, you are asked first.</p>
     <h3>Modes</h3><p>Classic takes ordinary dictionary words. Rebel also takes slang, proper nouns and curse words.</p>
     <h3>Time</h3><p>You have three minutes. When they are up your classic score is saved for good. Then play another three minutes, as often as you like, or turn the timer off, or stop. The clock waits while a panel is open.</p>
+    <h3>Your words</h3><p>Tap Found to see them, newest first or from A to Z. With the timer off, the letters stay in view above the list. With it on, they are hidden until you come back.</p>
     <h3>Progress</h3><p>The tube fills as you find the words your level counts. Words rarer than that are a bonus: they score, but are not part of the total.</p>
     <h3>Hints</h3><p>Tap Hint to see what the next hint will tell you and what it costs, then take it or cancel. Each hint says more about the same word: where it starts and how long it is, then what it means, then half its path, then the word itself. A word that is shown to you scores nothing.</p>
     <h3>Spin the board</h3><p>Put two fingers on the board and twist, like turning a knob. It clicks round to the next side. One finger never moves the board.</p>
@@ -138,7 +139,7 @@
     <div class="top"><h2 id="listTitle">Your words</h2><button class="main" data-do="close">Close</button></div>
     <div class="chips" id="listTabs" hidden></div>
     <div id="lengths"></div>
-    <p id="listEmpty" class="note"></p><div id="wordList"></div>
+    <div id="listTools"><p id="listEmpty" class="note"></p><div class="chips" id="sortChips" role="group" aria-label="Sort the list"></div></div><div id="wordList"></div>
   </section>
 
   <section class="sheet low" id="dictionary" role="dialog" aria-label="Dictionary" hidden>
