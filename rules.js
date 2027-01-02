@@ -208,7 +208,7 @@ class Rules {
 /** One board being played: what is on it, what has been found, and the score. */
 class Round {
   constructor(lexicon, rules, board) {
-    Object.assign(this, { lexicon, rules, board, playable: new Map(), targets: new Set(), found: [], have: new Set(), hintPoints: 0, hintsUsed: 0, classicScore: null, classicWords: 0, hint: null });
+    Object.assign(this, { lexicon, rules, board, playable: new Map(), targets: new Set(), found: [], have: new Set(), hintPoints: 0, paidByBonus: 0, hintsUsed: 0, classicScore: null, classicWords: 0, hint: null });
     for (const [id, path] of board.solve(lexicon, rules.minLength)) {
       if (rules.mode === 0 && lexicon.kind(id) !== KIND.regular) continue;
       this.playable.set(id, path);
@@ -218,7 +218,11 @@ class Round {
   get total() { return this.targets.size; }
   get targetsFound() { return this.found.filter(w => !w.bonus).length; }
   get bonusFound() { return this.found.filter(w => w.bonus).length; }
-  get score() { return Math.max(0, this.found.reduce((s, w) => s + w.points, 0) - this.hintPoints); }
+  get score() { return this.found.reduce((s, w) => s + w.points, 0); }
+  /** What this game's points can still pay for. They are good for this game only, and the score is never lowered. */
+  get gameHintPoints() { return Math.max(0, this.score - (this.hintPoints - this.paidByBonus)); }
+  /** Bonus hint points earned here, ten for every five bonus words. These the player keeps. */
+  get bonusEarned() { return Math.floor(this.bonusFound / 5) * 10; }
   get fraction() { return this.total ? this.targetsFound / this.total : 0; }
 
   /** Shakes until the board has a decent number of words, or keeps the best of 40 shakes. */
@@ -273,7 +277,9 @@ class Round {
   takeHint(slot = 0) {
     const step = this.hintFor(slot);
     if (step === HINT.none) return {};
-    this.hintPoints += this.rules.hintCost(step, slot);
+    const cost = this.rules.hintCost(step, slot);
+    this.paidByBonus += Math.max(0, cost - this.gameHintPoints);
+    this.hintPoints += cost;
     this.hintsUsed++;
     if (step === HINT.start) {
       // Prefer words with a definition to offer, and common ones over rare ones.
@@ -292,7 +298,7 @@ class Round {
   save() {
     const r = this.rules;
     return { size: r.size, mode: r.mode, level: r.level, extra: r.extra, faces: this.board.faces, found: this.found.map(w => ({ text: w.text, revealed: w.revealed, path: w.path })),
-      hintPoints: this.hintPoints, hintsUsed: this.hintsUsed, hintWord: this.hint?.text ?? null, hintStep: this.hint?.step ?? 0, classicScore: this.classicScore, classicWords: this.classicWords };
+      hintPoints: this.hintPoints, paidByBonus: this.paidByBonus, hintsUsed: this.hintsUsed, hintWord: this.hint?.text ?? null, hintStep: this.hint?.step ?? 0, classicScore: this.classicScore, classicWords: this.classicWords };
   }
 
   /** Puts a saved board back as it was, or returns null if what was saved makes no sense. */
@@ -305,7 +311,7 @@ class Round {
       if (!path || round.have.has(id)) continue;
       round.add(id, Array.isArray(w.path) && round.board.spell(w.path) === w.text ? w.path : path, !!w.revealed);
     }
-    Object.assign(round, { hintPoints: s.hintPoints || 0, hintsUsed: s.hintsUsed || 0, classicScore: s.classicScore ?? null, classicWords: s.classicWords || 0 });
+    Object.assign(round, { hintPoints: s.hintPoints || 0, paidByBonus: s.paidByBonus || 0, hintsUsed: s.hintsUsed || 0, classicScore: s.classicScore ?? null, classicWords: s.classicWords || 0 });
     const hint = s.hintWord ? lexicon.find(s.hintWord) : 0;
     if (hint && s.hintStep > 0 && s.hintStep < HINT.reveal && round.playable.has(hint) && !round.have.has(hint)) round.hint = { id: hint, step: s.hintStep, path: round.playable.get(hint), text: lexicon.text(hint) };
     return round;

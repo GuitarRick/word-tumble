@@ -52,7 +52,7 @@
   <section id="foot">
     <button id="hintButton" class="silver">
       <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 27C5 27 2 22 4 17 3 11 8 7 13 8c3-6 13-6 16 0 6 0 9 5 7 10 2 5-2 10-8 9-3 4-12 4-16 0Z" fill="#ffd84a"/><circle cx="10" cy="33" r="3" fill="#ffd84a"/><circle cx="5" cy="37.500" r="1.500" fill="#ffd84a"/><path d="M15.500 14.500c.5-6 9.500-5.500 9 .5-.3 3-4.300 3-4.400 6" stroke="#b0125b" stroke-width="3.400"/><circle cx="20" cy="25.300" r="1.200" fill="#b0125b" stroke="#b0125b"/></svg>
-      <span><b>Hint</b><small id="hintNote">first</small></span></button>
+      <span><b>Hint</b><small id="hintNote">first</small></span><em id="purse">0</em></button>
     <button id="wordsButton" class="silver">
       <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25 25l11 11" stroke-width="7"/><path d="M25 25l11 11" stroke="#ff8a3c" stroke-width="3.500"/><circle cx="16.500" cy="16.500" r="13" fill="#9fe6ff"/><path d="M10 17l5 5 9-10" stroke="#128a45" stroke-width="4.200"/></svg>
       <span><b>Found</b><small id="foundNote">0 words</small></span></button>
@@ -67,6 +67,7 @@
   <section class="sheet fun" id="setup" role="dialog" aria-label="New game" hidden>
     <h2 class="diceRow" id="setupDice" aria-label="New game"></h2>
     <p id="changeNote" class="panel" hidden>Your change needs a fresh board, so this game would end.</p>
+    <div class="row"><button id="setupSave" class="silver" hidden>Save this game first</button><button id="setupSaved" class="silver" data-do="saved" hidden>Saved games</button><button id="setupFriends" class="silver" data-do="friends" hidden>Play with friends</button></div>
     <div class="panel group"><div class="chips cards" id="modeChips"></div></div>
     <div class="panel group"><h3>How hard?</h3><div class="chips dice" id="levelChips"></div><p id="levelNote" class="note"></p></div>
     <div class="panel group"><h3>How big? <span id="sizeNote"></span></h3><div class="chips dice" id="sizeChips"></div></div>
@@ -76,19 +77,19 @@
   </section>
 
   <section class="sheet" id="menu" role="dialog" aria-label="Menu" hidden>
-    <div class="stack"><button class="main big" data-do="resume">Keep playing</button><button class="big" data-do="new">New game</button><button class="big" data-do="scores">Scores</button><button class="big" data-do="help">How to play</button><button class="big" data-do="end" id="endButton">End this game</button><button class="big" id="shareButton" hidden>Share this game</button><claude-share hidden><button class="big">Share</button></claude-share></div>
+    <div class="stack"><button class="main big" data-do="resume">Keep playing</button><button class="big" data-do="new" id="menuNew">New game</button><button class="big" data-do="friends" id="menuFriends" hidden>Play with friends</button><button class="big" data-do="leave" id="menuLeave" hidden>Leave the room</button><button class="big" data-do="saved" id="menuSaved">Saved games</button><button class="big" data-do="scores">Scores</button><button class="big" data-do="help">How to play</button><button class="big" data-do="end" id="endButton">End this game</button><button class="big" id="shareButton" hidden>Share this game</button><claude-share hidden><button class="big">Share</button></claude-share></div>
     <div class="pair"><label class="check"><input type="checkbox" id="sound"> Sound</label><label class="check"><input type="checkbox" id="upright"> Keep letters upright</label></div>
     <h3>Button color</h3><div id="swatches"></div>
   </section>
 
   <section class="sheet" id="pause" role="dialog" aria-label="Paused" hidden>
     <h2 id="pauseTitle">Paused</h2><p id="pauseNote"></p>
-    <div class="stack"><button id="resumeButton" class="main big" data-do="resume">Keep playing</button><button id="pauseNew" class="big" data-do="new">New game</button></div>
+    <div class="stack"><button id="resumeButton" class="main big" data-do="resume">Keep playing</button><button id="pauseSave" class="big" data-do="save">Save it for later</button><button id="pauseNew" class="big" data-do="new">New game</button></div>
   </section>
 
   <section class="sheet" id="time" role="dialog" aria-label="Time is up" hidden>
     <h2 id="timeTitle">Time!</h2><b class="huge" id="timeScore"></b><p id="timeNote"></p>
-    <div class="stack"><button class="main big" id="extendButton">Play another 3 minutes</button><button class="big" id="untimedButton">Turn off the timer and keep going</button><button class="big" data-do="end">End the game</button></div>
+    <div class="stack"><button class="main big" id="extendButton">Play another 3 minutes</button><button class="big" id="untimedButton">Turn off the timer and keep going</button><button class="big" data-do="save">Save it for later</button><button class="big" data-do="end">End the game</button></div>
   </section>
 
   <section class="sheet" id="result" role="dialog" aria-label="Game over" hidden>
@@ -96,6 +97,12 @@
     <div class="pair"><div><h3 id="resultLabel">Score</h3><b class="huge" id="resultScore"></b></div><div><h3>Words found</h3><b class="huge second" id="resultWords"></b></div></div>
     <p id="resultNote"></p>
     <div class="actions"><button id="browseButton" class="big">Show all words</button><button class="main big" data-do="new">New game</button></div>
+  </section>
+
+  <section class="sheet" id="saved" role="dialog" aria-label="Saved games" hidden>
+    <div class="top"><h2>Saved games</h2><button class="main" data-do="close">Close</button></div>
+    <p id="savedNote" role="status"></p><div id="savedList"></div>
+    <div class="stack"><button id="saveNow" class="big" data-do="save">Save the game I am playing</button></div>
   </section>
 
   <section class="sheet" id="scores" role="dialog" aria-label="Best classic scores" hidden>
@@ -117,6 +124,9 @@
     <h3>Ending a game</h3><p>Tap End to finish early and see every word that was there. The ones you missed are highlighted.</p>
     <h3>Progress</h3><p>The tube fills as you find the words your level counts. Words rarer than that are a bonus: they score, but are not part of the total.</p>
     <h3>Hints</h3><p>Tap Hint to see what the next hint will tell you and what it costs, then take it or cancel. Each hint says more about the same word: where it starts and how long it is, then what it means, then half its path, then the word itself. A word that is shown to you scores nothing. You can also ask for a word of a certain length: pick it in the Hint box, or tap a length above your Found list. Each letter past four costs one point more.</p>
+    <h3>Hint points</h3><p>The points you score pay for hints in the same game, without lowering your score. They are gone when you start another. Every 5 bonus words earn 10 bonus hint points, and those stay with you from game to game. A hint uses this game's points first. The number on the Hint button is what you have.</p>
+    <h3>Saved games</h3><p>Put up to five games aside from the menu, the Pause screen or the New game screen, and finish them later. If you open one while playing, the two change places. Delete removes one for good. They are kept on this phone, in this browser.</p>
+    <h3>Play with friends</h3><p>Two to eight players get the same board at the same moment, each on their own phone. Start a room and share its link or its four letters. You see how many words the others have, but not which. Everyone's words are shown when the three minutes are up. Friendly scoring counts every word for everyone who found it. In Classic scoring, a word found by more than one player counts for nobody. There are no hints and no pausing. The game you were playing by yourself waits for you.</p>
     <h3>Spin the board</h3><p>Put two fingers on the board and twist, like turning a knob. It clicks round to the next side. One finger never moves the board.</p>
     <h3>Button color</h3><p>Choose it in the menu.</p>
     <h3>Grow and shrink</h3><p>Grow makes the board as big as the screen allows. Your word then shows in the score area as you spell it. Shrink brings back the word and definition strips.</p>
@@ -133,13 +143,46 @@
   <section class="sheet small" id="hint" role="dialog" aria-label="Hint" hidden>
     <h2 id="hintTitle"></h2><p id="hintAbout"></p><p id="hintSoFar" class="note"></p>
     <h3 id="hintAsk">How many letters?</h3><div class="chips" id="hintLengths"></div>
-    <p id="hintCost"></p>
+    <p id="hintCost"></p><p id="hintPurse" class="note"></p>
     <div class="actions"><button id="hintCancel" class="big" data-do="close">Cancel</button><button id="hintYes" class="main big">Get the hint</button></div>
   </section>
 
   <section class="sheet small" id="ending" role="dialog" aria-label="End this game" hidden>
     <h2>End this game?</h2><p>You will see every word on this board, with the ones you missed highlighted.</p><p id="endingNote" class="note"></p>
     <div class="actions"><button class="big" data-do="close">Cancel</button><button id="endYes" class="main big">End it, show words</button></div>
+  </section>
+
+  <section class="sheet" id="friends" role="dialog" aria-label="Play with friends" hidden>
+    <div class="top"><h2>Play with friends</h2><button data-do="close">Cancel</button></div>
+    <p id="friendsNote" role="status"></p>
+    <label class="field">Your name<input id="friendName" type="text" maxlength="14" autocomplete="given-name" autocorrect="off" spellcheck="false" enterkeyhint="done"></label>
+    <div class="panel group"><h3>Someone sent you a code?</h3><div class="join"><input id="friendCode" type="text" maxlength="4" placeholder="ABCD" aria-label="Room code" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go"><button id="joinButton" class="big">Join</button></div></div>
+    <div class="panel group" id="hostBox"><h3>Or invite them</h3><button id="hostButton" class="big main">Start a new room</button></div>
+  </section>
+
+  <section class="sheet" id="lobby" role="dialog" aria-label="Room" hidden>
+    <div class="top"><h2>Room <b id="lobbyCode"></b></h2><button data-do="leave">Leave</button></div>
+    <p id="lobbyNote" role="status"></p>
+    <button id="inviteButton" class="big main">Send the invitation</button>
+    <h3>Who is here</h3><div id="lobbyPlayers" class="chips"></div>
+    <div id="lobbyHost"><h3>Scoring</h3><div class="chips" id="roomScoring"></div><p id="scoringNote" class="note"></p><h3>Mode</h3><div class="chips" id="roomMode"></div><h3>Level</h3><div class="chips" id="roomLevel"></div><h3>Grid</h3><div class="chips" id="roomSize"></div></div>
+    <p id="lobbyGuest"></p>
+    <div class="actions"><button id="roomStart" class="main big">Shake the dice!</button></div>
+  </section>
+
+  <section class="sheet small" id="count" role="dialog" aria-label="Get ready" hidden><h2>Get ready!</h2><b class="huge" id="countText"></b><p id="countNote"></p></section>
+
+  <section class="sheet" id="standings" role="dialog" aria-label="Results" hidden>
+    <div class="top"><h2 id="standingsTitle"></h2><button data-do="leave">Leave</button></div>
+    <p id="standingsNote" role="status"></p><div id="standingsTable"></div>
+    <h3 id="everyTitle">Every word found</h3><div id="everyWord"></div>
+    <h3 id="nobodyTitle"></h3><p id="nobody"></p>
+    <div class="actions"><button id="againButton" class="main big">Play again</button></div>
+  </section>
+
+  <section class="sheet small" id="leaving" role="dialog" aria-label="Leave the room" hidden>
+    <h2>Leave the room?</h2><p>The others play on without you. Your words in this round will not count.</p>
+    <div class="actions"><button class="big" data-do="close">Stay</button><button id="leaveYes" class="main big">Leave</button></div>
   </section>
 
   <section class="sheet low" id="pick" role="dialog" aria-label="Choose" hidden>
@@ -164,6 +207,7 @@
 
 <script src="rules.js"></script>
 <script src="board.js"></script>
+<script src="online.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -9,10 +9,13 @@ const stillness = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ---- What is kept on the phone -----------------------------------------------------------------------------------------
 
-const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', sortAll: 'long', colour: '#b0125b', twisted: false, coached: 0, listing: false, scores: [], game: null, over: 0 };
+const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', sortAll: 'long', colour: '#b0125b', twisted: false, coached: 0, listing: false, scores: [], game: null, saved: [], bonus: null, name: '', me: '', scoring: 'friendly', room: null, over: 0 }, PLACES = 5;
 let settings = { ...defaults };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SAVE)) ?? {}); } catch { }
 if (!Array.isArray(settings.scores)) settings.scores = [];
+if (!Array.isArray(settings.saved)) settings.saved = [];
+/** What there is to spend on hints: the bonus points kept from game to game, and this game's own. */
+const purse = () => (settings.bonus ?? 0) + (inProgress() ? round.gameHintPoints : 0);
 if (!MODES[settings.mode]) settings.mode = 0;
 if (!LEVELS[settings.level]) settings.level = 0;
 if (!(settings.size >= 4 && settings.size <= 10)) settings.size = 4;
@@ -43,6 +46,13 @@ function useSpare() {
   return true;
 }
 useSpare();
+/** A friend's link ends in #room-ABCD. It is taken out of the address, so that reloading does not ask again. */
+let invited = '';
+function readInvitation() {
+  const code = /^#room-([a-z]{4})$/i.exec(location.hash)?.[1];
+  if (code) { invited = code.toUpperCase(); history.replaceState(null, '', location.pathname + location.search); }
+}
+readInvitation();
 let spare = '';
 function keepSpare() {
   if (!framed && location.hostname !== 'localhost') return;
@@ -52,12 +62,12 @@ function keepSpare() {
   try { location.replace('#' + next); } catch { }       // replace, so the Back button is not filled with old boards
 }
 
-let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found', browsing = false, fresh = '', spelled = '', hintSlot = 0;
+let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found', browsing = false, fresh = '', spelled = '', hintSlot = 0, online = null;
 
 /** Saves everything, with the game in progress. False when the browser refuses, as in some private windows. */
 function keep() {
   sinceKept = 0;
-  if (round) settings.game = phase === 'playing' || phase === 'timeup' ? { ...round.save(), timed, left, extensions, timeUp: phase === 'timeup', scoreSaved: entry?.when ?? null } : null;
+  if (round && !online) settings.game = phase === 'playing' || phase === 'timeup' ? { ...round.save(), timed, left, extensions, timeUp: phase === 'timeup', scoreSaved: entry?.when ?? null } : null;
   if (phase === 'ended' && round) settings.over = Date.now() / 60000;
   keepSpare();
   try { localStorage.setItem(SAVE, JSON.stringify(settings)); return true; } catch { return false; }
@@ -148,8 +158,8 @@ function open(id) {
   showList();
 }
 /** Back to the board, or to New game when there is no board yet. */
-const close = () => { document.activeElement?.blur(); if (!round) openSetup(); else open(phase === 'timeup' ? 'time' : null); };
-$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'ending', 'pick', 'dictionary', 'help', 'scores', 'result'].includes(card) || card === 'setup' && round) close(); });
+const close = () => { document.activeElement?.blur(); if (online) { showRoom(); return; } if (!round) openSetup(); else open(phase === 'timeup' ? 'time' : null); };
+$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'ending', 'pick', 'dictionary', 'help', 'scores', 'saved', 'friends', 'leaving', 'result'].includes(card) || card === 'setup' && round) close(); });
 
 function chips(box, items, now, pick) {
   box.replaceChildren(...items.map(([value, name, art, more]) => {
@@ -196,7 +206,11 @@ function openSetup(changed = false) {
   chips($('timerChips'), [[true, '3 min', svg(WATCH)], [false, 'Off', svg(ENDLESS)]], settings.timed, v => { settings.timed = v; });
   describe();
   $('cancelSetup').hidden = !round;
-  $('playButton').textContent = phase === 'playing' ? 'End game and shake!' : 'Shake the dice!';
+  $('playButton').textContent = inProgress() ? 'End game and shake!' : 'Shake the dice!';
+  $('setupSave').hidden = !started();
+  $('setupFriends').hidden = !roomsAt();
+  $('setupSaved').hidden = !settings.saved.length;
+  $('setupSaved').textContent = `Saved games (${settings.saved.length})`;
   open('setup');
 }
 
@@ -207,23 +221,98 @@ function offer(title, items, now, set) {
 }
 /** Deals a new board at once if nothing would be lost. Otherwise asks first, with the change already chosen. */
 function changed() {
-  if (phase === 'playing' && round && (round.found.length || round.hintPoints || round.hint || entry)) openSetup(true); else start();
+  if (started()) openSetup(true); else start();
 }
+
+// ---- Games put aside to finish later
+const inProgress = () => !!round && !online && (phase === 'playing' || phase === 'timeup');
+/** A game that would be missed if it were thrown away. */
+const started = () => inProgress() && !!(round.found.length || round.hintPoints || round.hint || entry);
+
+/** Puts the game being played aside and leaves the table empty. False when there is no room or the browser refuses. */
+function park() {
+  if (!inProgress() || settings.saved.length >= PLACES) return false;
+  board.clear();
+  recordFinal();
+  keep();
+  const game = settings.game;
+  settings.saved.unshift({ ...game, savedAt: Date.now(), score: round.score, words: round.targetsFound, total: round.total });
+  const was = round;
+  round = settings.game = null;
+  if (!keep()) { settings.saved.shift(); settings.game = game; round = was; return false; }
+  clearTable();
+  return true;
+}
+/** An empty table: no game, just dice. */
+function clearTable() {
+  round = null;
+  phase = 'setup';
+  entry = null;
+  browsing = false;
+  board.light([]);
+  board.deal(new Board(4, [...'WORDPLAYFUNSGAME']), false);
+  inform(null);
+  for (const [id, text] of [['score', '0'], ['count', '0 words'], ['rank', ''], ['bonus', ''], ['foundNote', '0 words']]) $(id).textContent = text;
+  $('tube').firstChild.style.width = 0;
+  say('');
+  update();
+}
+
+/** Takes a saved game up again. The game being played goes into its place, so nothing is lost. */
+function recall(game) {
+  const at = settings.saved.indexOf(game);
+  if (!lexicon || at < 0) return;
+  settings.saved.splice(at, 1);
+  if (started() && !park()) { settings.saved.splice(at, 0, game); openSaved('The game you are playing could not be saved, so nothing was changed.'); return; }
+  Object.assign(settings, { game, size: game.size, mode: game.mode, level: game.level, extra: game.extra || 0 });
+  browsing = false;
+  board.light([]);
+  if (!resume(game)) { keep(); openSaved('That game was damaged and could not be opened.'); }
+}
+
+function openSaved(note) {
+  const n = settings.saved.length, full = n >= PLACES;
+  $('savedNote').textContent = note ?? (!n ? 'No saved games yet. You can put up to five games aside and finish them another time.'
+    : full && inProgress() ? 'All five places are taken. Delete one to save the game you are playing. If you open one, your game takes its place.'
+    : `${n} of ${PLACES} places used.${started() ? ' If you open one, the game you are playing takes its place.' : ''}`);
+  $('saveNow').hidden = !inProgress();
+  $('saveNow').disabled = full;
+  $('savedList').replaceChildren(...settings.saved.map(g => {
+    const row = el('div'), about = el('p'), play = el('button', 'Play', 'main'), gone = el('button', 'Delete'), s = Math.ceil(g.left);
+    const name = `${g.size} × ${g.size} ${MODES[g.mode]}, ${LEVELS[g.level]}`;
+    about.append(el('b', name), el('small', `${g.words} of ${g.total} words, score ${g.score}`), el('small', `${g.timeUp ? 'Time was up' : g.timed ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')} left` : 'No timer'}. Saved ${new Date(g.savedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`));
+    play.setAttribute('aria-label', 'Play ' + name);
+    play.onclick = () => recall(g);
+    // Deleting is for good, so it takes a second tap.
+    gone.onclick = () => {
+      if (!gone.classList.contains('sure')) { gone.classList.add('sure'); gone.textContent = 'Sure?'; return; }
+      settings.saved.splice(settings.saved.indexOf(g), 1);
+      keep();
+      openSaved('Deleted.');
+    };
+    row.append(about, play, gone);
+    return row;
+  }));
+  open('saved');
+}
+const saveForLater = () => openSaved(park() ? 'Saved. Finish it whenever you like.' : settings.saved.length >= PLACES ? undefined : 'This browser would not save the game.');
+$('setupSave').onclick = () => { if (park()) openSetup(); else openSaved(); };
 
 function openPause(title, note, ready = true) {
   $('pauseTitle').textContent = title;
   $('pauseNote').textContent = note;
-  $('resumeButton').disabled = $('pauseNew').disabled = !ready;
+  $('resumeButton').disabled = $('pauseNew').disabled = $('pauseSave').disabled = !ready;
   open('pause');
 }
 
 const actions = {
   resume: close, close, new: () => openSetup(), end: endGame, help: () => open('help'),
   scores: () => { fillScores(); open('scores'); },
+  saved: () => openSaved(), save: saveForLater, friends: () => openFriends(), leave: () => { if (online?.room?.phase === 'playing' && phase === 'playing') open('leaving'); else leaveRoom(); },
   credits: async () => { open('credits'); try { $('creditText').textContent = await Lexicon.read('licenses.txt'); } catch { $('creditText').textContent = 'The credits could not be opened. Check your connection.'; } },
 };
 document.addEventListener('click', e => { const what = e.target.closest('[data-do]')?.dataset.do; if (what) actions[what](); });
-$('menuButton').onclick = () => { board.clear(); $('endButton').hidden = phase !== 'playing'; $('upright').checked = settings.upright; $('sound').checked = settings.sound; fillColours(); keep(); open('menu'); };
+$('menuButton').onclick = () => { board.clear(); $('endButton').hidden = phase !== 'playing' || !!online; $('menuNew').hidden = $('menuSaved').hidden = !!online; $('menuLeave').hidden = !online; $('menuFriends').hidden = !roomsAt() || !!online; $('menuSaved').textContent = `Saved games${settings.saved.length ? ` (${settings.saved.length})` : ''}`; $('upright').checked = settings.upright; $('sound').checked = settings.sound; fillColours(); keep(); open('menu'); };
 $('pauseButton').onclick = () => { board.clear(); keep(); openPause('Paused', 'The letters are hidden until you come back. You can also leave and carry on another day.'); };
 $('sizeButton').onclick = () => offer('Grid size', SIZES, round?.rules.size, v => { settings.size = v; });
 $('modeButton').onclick = () => offer('Mode', MODES.map((m, i) => [i, m + ' Mode']), round?.rules.mode, v => { settings.mode = v; });
@@ -233,6 +322,7 @@ $('cancelSetup').onclick = close;
 $('endNow').onclick = () => {
   if (phase === 'ended') { openSetup(); return; }
   board.clear();
+  if (online) { open('leaving'); return; }
   $('endingNote').textContent = timed && !entry ? 'The clock has not run out, so this score will not go in the score list.' : '';
   open('ending');
 };
@@ -280,6 +370,7 @@ function start() {
 
 function begin(next, useTimer) {
   endCoach();
+  settings.bonus ??= 0;
   round = next;
   timed = useTimer;
   left = ROUND;
@@ -321,6 +412,7 @@ setInterval(() => {
   const now = performance.now(), dt = Math.min(1, (now - last) / 1000);     // a phone waking from sleep should not eat the round
   last = now;
   if (quietAt && now > quietAt) say('');
+  if (online) { roomTick(); return; }
   if (phase !== 'playing' || card) return;
   if ((sinceKept += dt) > 10) keep();
   if (timed) advance(dt);
@@ -403,7 +495,7 @@ function endGame() {
   else if (r.score !== r.classicScore) notes.push(`With extra time you reached ${r.score}.`);
   if (best) notes.push(`Your best word was ${best.text}, for ${count(best.points, 'point')}.`);
   if (r.bonusFound) notes.push(`You also found ${count(r.bonusFound, 'bonus word')}.`);
-  if (r.hintPoints) notes.push(`Hints cost you ${count(r.hintPoints, 'point')}.`);
+  if (settings.bonus) notes.push(`You take ${count(settings.bonus, 'bonus hint point')} to your next game.`);
   $('resultNote').textContent = notes.join(' ');
   update();
   inform(null);
@@ -441,15 +533,17 @@ board.onTouch = () => { $('bubble').hidden = true; endCoach(); };
 const PRAISE = ['Nice', 'Good one', 'Lovely', 'Yes', 'Sharp'], BIG = ['Brilliant', 'Superb', 'Dazzling', 'Wow'];
 board.onEnter = (text, path) => {
   if (!round || phase !== 'playing') return;
-  const before = round.fraction, { verdict, word } = round.submit(text, path.length ? path : undefined);
+  const before = round.fraction, earned = round.bonusEarned, { verdict, word } = round.submit(text, path.length ? path : undefined);
+  settings.bonus = (settings.bonus ?? 0) + round.bonusEarned - earned;
   if (verdict === 'good' || verdict === 'bonus') {
     const big = word.points >= 3, cheers = big ? BIG : PRAISE;
-    say(verdict === 'bonus' ? `Bonus word! ${word.text} +${word.points}` : `${cheers[praised++ % cheers.length]}! ${word.text} +${word.points}`);
+    say(verdict === 'bonus' ? `Bonus word! ${word.text} +${word.points}${round.bonusFound % 5 ? '' : `. ${round.bonusFound} of them: +10 hint points!`}` : `${cheers[praised++ % cheers.length]}! ${word.text} +${word.points}`);
     board.flashPath(word.path, '#2fb35b');
     board.pop(word.path, `+${word.points}`, big);
     if (verdict === 'bonus') sounds.play('bonus'); else sounds.play('good', clamp(word.text.length - 3, 0, 5));
     explain(word.text);
     fresh = word.text;
+    online?.link.send({ t: 'word', n: online.n, w: word.text });
     update();
     keep();
     cheer(before);
@@ -484,15 +578,21 @@ function update() {
   const step = r?.nextHint ?? HINT.start, cost = r ? r.nextHintCost : new Rules(settings.size, settings.mode, settings.level).hintCost(step);
   $('hintNote').textContent = step === HINT.none ? 'none left' : `${['', 'first', 'meaning', 'half', 'word'][step]}: ${cost ? `${cost} pt${cost > 1 ? 's' : ''}` : 'free'}`;
   $('wordsButton').disabled = !r;
+  if (!r) { for (const id of ['sizeButton', 'modeButton', 'levelButton']) $(id).disabled = false; $('app').classList.remove('online'); }
+  $('purse').textContent = purse();
+  $('purse').setAttribute('aria-label', `${count(purse(), 'hint point')} to spend`);
   if (!r) return;
+  for (const id of ['sizeButton', 'modeButton', 'levelButton']) $(id).disabled = !!online;
+  $('app').classList.toggle('online', !!online);
   const bonusAll = r.playable.size - r.total;
   $('score').textContent = r.score;
   $('count').textContent = `${r.targetsFound} of ${r.total} words`;
   $('rank').textContent = rank(r);
   $('tube').firstChild.style.width = r.fraction * 100 + '%';
   $('tube').setAttribute('aria-valuenow', Math.round(r.fraction * 100));
-  $('bonus').textContent = [r.classicScore !== null ? `Classic: ${r.classicScore}` : r.hintPoints ? `Hints: −${r.hintPoints}` : '', bonusAll ? `Bonus: ${r.bonusFound} of ${bonusAll}` : ''].filter(Boolean).join('   ');
+  $('bonus').textContent = [r.classicScore !== null ? `Classic: ${r.classicScore}` : '', bonusAll ? `Bonus: ${r.bonusFound} of ${bonusAll}` : ''].filter(Boolean).join('   ');
   $('foundNote').textContent = phase === 'ended' ? 'all words' : count(r.found.length, 'word');
+  if (online) { $('pauseButton').disabled = $('hintButton').disabled = true; $('hintNote').textContent = 'off online'; $('endNow').textContent = 'Leave'; showRivals(); }
   if (!r.hint) board.light([]);
   showList();
 }
@@ -531,7 +631,7 @@ function fillWords() {
   for (const w of r.found) if (!w.bonus) { const n = slot(w.text.length); got[n] = (got[n] ?? 0) + 1; }
   $('lengths').replaceChildren(...[3, 4, 5, 6, 7, 8].filter(n => n >= r.rules.minLength).map(n => {
     const d = el('button'), bar = el('i'), to = (all[n] ?? 0) - (got[n] ?? 0);
-    d.disabled = ended || phase !== 'playing' || !to;
+    d.disabled = ended || !!online || phase !== 'playing' || !to;
     d.setAttribute('aria-label', `${n === 8 ? '8 or more' : n} letters, ${to} left. Get a hint`);
     d.onclick = () => openHint(n);
     bar.style.setProperty('--p', (all[n] ? (got[n] ?? 0) / all[n] * 100 : 0) + '%');
@@ -555,7 +655,7 @@ function fillList() {
   $('sortChips').hidden = rows.length < 2;
   chips($('sortChips'), [ended ? ['long', 'Longest'] : ['new', 'Newest'], ['az', 'A to Z']], az ? 'az' : ended ? 'long' : 'new', v => { if (ended) settings.sortAll = v; else settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
   $('listTitle').textContent = !ended || mine ? `${rows.length} found` : list === 'all' ? `${rows.length - gone} found, ${gone} missed` : list === 'rare' ? `${count(rows.length, 'rare word')}` : `${rows.length} missed`;
-  $('listEmpty').textContent = rows.length ? `Tap a word to see where it was and what it means.${ended ? '' : ' Tap a length above for a hint.'}` : ended ? 'Nothing here.' : 'Keep playing. Words you find are listed here. Tap a length above for a hint.';
+  $('listEmpty').textContent = rows.length ? `Tap a word to see where it was and what it means.${ended || online ? '' : ' Tap a length above for a hint.'}` : ended ? 'Nothing here.' : `Keep playing. Words you find are listed here.${online ? '' : ' Tap a length above for a hint.'}`;
   const box = $('wordList');
   box.replaceChildren();
   // A 10 × 10 board can hold thousands of words, so they are added as the list is scrolled.
@@ -656,7 +756,7 @@ $('lookup').onsubmit = e => { e.preventDefault(); const w = $('lookupBox').value
 /** Says what the next hint will tell and cost, before anything is spent. */
 $('hintButton').onclick = () => openHint(0);
 function openHint(slot) {
-  if (!round || phase !== 'playing') return;
+  if (!round || phase !== 'playing' || online) return;
   board.clear();
   const lengths = [3, 4, 5, 6, 7, 8].filter(n => round.missing(n).length);
   // Asking for the length of the word being hinted at just carries on with it.
@@ -674,6 +774,9 @@ async function tellHint(slot) {
   $('hintAbout').textContent = none ? 'You have found every word that counts at this level.' : ['', slot ? `Lights up the first letter of a word with ${slot === 8 ? '8 or more' : slot} letters.` : 'Lights up the first letter of a word you have not found, and tells you how long the word is.', 'Tells you what the word means.', 'Lights up the first half of the word on the board.', 'Shows you the whole word. You get no points for it.'][step];
   $('hintSoFar').textContent = same ? soFar(now) : now && !none ? 'It takes the place of the hint you have now.' : '';
   $('hintCost').textContent = none ? '' : cost ? `Costs ${count(cost, 'point')}` : 'Free';
+  const poor = !none && cost > purse();
+  $('hintPurse').textContent = none ? '' : `You have ${count(purse(), 'hint point')}${settings.bonus ? `: ${round.gameHintPoints} from this game and ${settings.bonus} bonus` : ''}.${poor ? ' Every point you score earns one, and every 5 bonus words earn 10.' : ''}`;
+  $('hintYes').disabled = poor;
   $('hintYes').hidden = none;
   $('hintYes').textContent = step === HINT.reveal ? 'Show the word' : 'Get the hint';
   $('hintCancel').textContent = none ? 'Close' : 'Cancel';
@@ -684,9 +787,12 @@ const soFar = hint => `So far: ${hint.text.length} letters, starting with ${roun
 
 $('hintYes').onclick = () => {
   if (card !== 'hint' || !round || phase !== 'playing') return;
+  const cost = round.rules.hintCost(round.hintFor(hintSlot), hintSlot);
+  if (cost > purse()) return;
   close();
-  const before = round.fraction, { hint, revealed } = round.takeHint(hintSlot);
+  const before = round.fraction, paid = round.paidByBonus, { hint, revealed } = round.takeHint(hintSlot);
   if (!hint) return;
+  settings.bonus -= round.paidByBonus - paid;
   sounds.play('hint');
   if (revealed) {
     board.light([]);
@@ -720,11 +826,234 @@ async function clueFor({ text: word, id }) {
   return `Meaning: ${senses[0].meaning.replace(new RegExp(`\\b(${word}|${of})\\w*`, 'gi'), '____')}${same ? '' : ' (in another form)'}.`;
 }
 
+// ---- Playing with friends ------------------------------------------------------------------------------------------------------------------
+// The room (OnlineRoom/room.js) keeps the clock, the board and the words. It sends its whole state whenever something changes, and this follows.
+
+const roomsAt = () => window.TEST_ROOMS ?? ROOMS;
+const WHY = { none: 'There is no room with that code. Ask your friend to check it. Rooms close three hours after the last game.', full: 'That room is full.', version: 'Your game and your friend’s are not the same version. Both of you, close the game, open it again and retry.', moved: 'You opened this room somewhere else, so it was closed here.', key: 'The room could not be opened. Try again.' };
+
+function openFriends(code = '', note = '') {
+  board.clear();
+  if (phase === 'playing') keep();
+  $('friendsNote').textContent = note || (code ? `You are invited to room ${code}. Type your name and tap Join.` : 'Everyone gets the same board at the same time, each on their own phone.');
+  $('friendName').value = settings.name;
+  $('friendCode').value = code;
+  $('hostBox').hidden = !!code && !note;
+  $('joinButton').classList.toggle('main', !!code);
+  open('friends');
+}
+/** The player's name, or nothing after asking for it. */
+function askName() {
+  const name = $('friendName').value.trim();
+  if (!name) { $('friendsNote').textContent = 'What should the others call you? Type your name first.'; $('friendName').focus(); return ''; }
+  settings.name = name;
+  return name;
+}
+$('joinButton').onclick = () => {
+  const code = $('friendCode').value.trim().toUpperCase();
+  if (!askName()) return;
+  if (!/^[A-Z]{4}$/.test(code)) { $('friendsNote').textContent = 'The code is four letters.'; $('friendCode').focus(); return; }
+  enterRoom(code, false);
+};
+$('friendCode').onkeydown = e => { if (e.key === 'Enter') $('joinButton').click(); };
+$('friendName').onkeydown = e => { if (e.key === 'Enter') e.target.blur(); };
+$('hostButton').onclick = () => { if (askName()) enterRoom(roomCode(), true); };
+
+const roomRules = () => ({ size: settings.size, mode: settings.mode, level: settings.level, extra: 0 });
+/** Puts the player's own game on hold and goes to the room. */
+function enterRoom(code, make) {
+  if (!lexicon || online) return;
+  document.activeElement?.blur();
+  recordFinal();
+  keep();
+  settings.me ||= secretKey();
+  entry = null;
+  browsing = false;
+  const hello = { t: 'hello', make, key: settings.me, name: settings.name, v: `1-${lexicon.count}`, rules: roomRules() };
+  online = { code, room: null, n: 0, shown: '', joined: false, tries: 0 };
+  clearTable();
+  $('lobbyCode').textContent = code;
+  $('lobbyNote').textContent = 'Connecting…';
+  $('lobbyPlayers').replaceChildren();
+  $('inviteButton').hidden = $('lobbyHost').hidden = $('roomStart').hidden = true;
+  $('lobbyGuest').textContent = '';
+  open('lobby');
+  online.link = new RoomLink(roomsAt(), code, hello, fromRoom, up => roomLine(up));
+}
+function roomLine(up) {
+  if (!online) return;
+  online.up = up;
+  if (!up && !online.joined && ++online.tries > 3) { const code = online.code; leaveRoom(); openFriends(code, 'The room could not be reached. Check your connection and try again.'); return; }
+  if (!up && online.room && phase === 'playing') say('Connection lost. Keep playing, your words are kept while I reconnect.', 6);
+  if (!up && card === 'lobby') $('lobbyNote').textContent = 'Connecting…';
+}
+
+/** Back to the player's own game, if there was one. */
+function leaveRoom() {
+  if (!online) return;
+  online.link.send({ t: 'leave' });
+  online.link.end();
+  online = settings.room = null;
+  clearTable();
+  keep();
+  if (!settings.game || !resume(settings.game)) openSetup();
+}
+$('leaveYes').onclick = leaveRoom;
+
+function fromRoom(m) {
+  if (!online) return;
+  if (m.t === 'no') {
+    const { code, joined } = online;
+    if (m.why === 'taken') { online.link.end(); online = null; enterRoom(roomCode(), true); return; }
+    leaveRoom();
+    openFriends(joined || m.why === 'none' ? '' : code, joined && m.why === 'none' ? 'That room has closed.' : WHY[m.why] ?? WHY.key);
+    return;
+  }
+  if (m.t === 'count') {
+    const p = online.room?.players.find(p => p.id === m.id);
+    if (p) p.count = m.count;
+    if (round && phase === 'playing') showRivals();
+    return;
+  }
+  if (m.t !== 'room') return;
+  online.room = m;
+  online.joined = true;
+  settings.room = { code: online.code, at: Date.now() };
+  const me = m.players.find(p => p.id === m.you);
+  if (m.phase !== 'lobby' && (online.n !== m.n || !round)) dealRoom(m, me);
+  // Words found while the line was down
+  if (m.phase === 'playing' && round && me.count < round.found.length) online.link.send({ t: 'words', n: m.n, list: round.found.map(w => w.text) });
+  const now = m.phase + m.n;
+  if (now !== online.shown) { online.shown = now; if (m.phase === 'results' && phase === 'playing') roomTimeUp(); if (m.phase === 'lobby') clearTable(); document.activeElement?.blur(); showRoom(); }
+  else if (card === 'lobby') fillLobby();
+  else if (card === 'standings') fillStandings();
+  if (round && phase === 'playing') showRivals();
+  keep();
+}
+
+/** The round's board. After a reload the words already sent are put back. */
+function dealRoom(m, me) {
+  online.n = m.n;
+  const r = new Round(lexicon, new Rules(m.rules.size, m.rules.mode, m.rules.level, m.rules.extra), new Board(m.rules.size, m.faces));
+  for (const w of me?.words ?? []) r.submit(w);
+  round = r;
+  timed = true;
+  entry = null;
+  hintSlot = 0;
+  spelled = fresh = '';
+  list = 'found';
+  browsing = false;
+  left = ROUND;
+  phase = m.phase === 'playing' && online.link.now < m.endAt ? 'playing' : 'timeup';
+  board.deal(r.board, true);
+  inform(null);
+  update();
+  if (phase === 'playing') sounds.play('rattle');
+}
+
+/** The screen that belongs to what the room is doing. */
+function showRoom() {
+  const m = online.room;
+  if (!m || m.phase === 'lobby') { if (m) fillLobby(); open('lobby'); }
+  else if (phase === 'playing') open(online.link.now < m.startAt ? 'count' : null);
+  else { fillStandings(); open('standings'); }
+}
+
+function roomTick() {
+  const m = online.room;
+  if (!m || m.phase !== 'playing' || phase !== 'playing') return;
+  const now = online.link.now;
+  if (now < m.startAt) {
+    const n = String(Math.min(3, Math.ceil((m.startAt - now) / 1000)));
+    if (card !== 'count') open('count');
+    if ($('countText').textContent !== n) { $('countText').textContent = n; sounds.play('tick'); }
+    $('countNote').textContent = `${m.rules.size} × ${m.rules.size} ${MODES[m.rules.mode]}, ${LEVELS[m.rules.level]}. ${m.scoring === 'classic' ? 'A word two of you find counts for nobody.' : 'Every word counts.'}`;
+    return;
+  }
+  if (card === 'count') { $('countText').textContent = ''; open(null); say('Go!', 2); }
+  const before = Math.ceil(left);
+  left = clamp((m.endAt - now) / 1000, 0, ROUND);
+  const after = Math.ceil(left);
+  if (after !== before && after <= 10 && after > 0) sounds.play('tick');
+  if (after !== before) showClock();
+  if (left <= 0) { roomTimeUp(); showRoom(); }
+}
+function roomTimeUp() {
+  board.clear();
+  phase = 'timeup';
+  left = 0;
+  sounds.play('gong');
+  update();
+}
+
+const nameOf = p => p.id === online.room.you ? `${p.name} (you)` : p.name;
+/** How many words each of the others has, under the tube. */
+function showRivals() {
+  $('bonus').textContent = online.room.players.filter(p => p.id !== online.room.you).map(p => `${p.name} ${p.count}`).join(' · ') || 'Nobody else is here';
+}
+
+const SCORING = { friendly: 'Every word counts for everyone who found it.', classic: 'A word found by more than one player counts for nobody.' };
+function fillLobby() {
+  const m = online.room, host = m.host === m.you, leader = m.players.find(p => p.id === m.host)?.name ?? 'the host', r = m.rules;
+  $('lobbyNote').textContent = m.players.length < 2 ? 'Send the invitation, or tell your friends the code.' : `${m.players.length} players.`;
+  $('inviteButton').hidden = false;
+  $('inviteButton').classList.toggle('main', m.players.length < 2);
+  $('lobbyPlayers').replaceChildren(...m.players.map(p => el('span', nameOf(p) + (p.id === m.host ? ', host' : '') + (p.here ? '' : ', away'), p.here ? '' : 'away')));
+  $('lobbyHost').hidden = $('roomStart').hidden = !host;
+  $('roomStart').disabled = m.players.filter(p => p.here).length < 2;
+  $('roomStart').textContent = $('roomStart').disabled ? 'Waiting for a friend…' : 'Shake the dice!';
+  $('roomStart').classList.toggle('main', !$('roomStart').disabled);
+  $('lobbyGuest').textContent = host ? '' : `${r.size} × ${r.size} ${MODES[r.mode]} Mode, ${LEVELS[r.level]}, three minutes. ${SCORING[m.scoring]} ${r.mode ? 'Rebel Mode has strong language. ' : ''}Waiting for ${leader} to shake the dice.`;
+  if (!host) return;
+  const set = change => { const rules = { ...online.room.rules, ...change.rules }, scoring = change.scoring ?? online.room.scoring; Object.assign(settings, { size: rules.size, mode: rules.mode, level: rules.level, extra: 0, scoring }); Object.assign(online.room, { rules, scoring }); online.link.send({ t: 'setup', rules, scoring }); };
+  chips($('roomMode'), MODES.map((n, i) => [i, n]), r.mode, mode => set({ rules: { mode } }));
+  chips($('roomLevel'), LEVELS.map((n, i) => [i, n]), r.level, level => set({ rules: { level } }));
+  chips($('roomSize'), SIZES, r.size, size => set({ rules: { size } }));
+  chips($('roomScoring'), [['friendly', 'Friendly'], ['classic', 'Classic']], m.scoring, scoring => set({ scoring }));
+  $('scoringNote').textContent = SCORING[m.scoring] + (r.mode ? ' Rebel Mode has strong language.' : '');
+}
+$('roomStart').onclick = () => {
+  const m = online?.room;
+  if (!m || m.host !== m.you) return;
+  const next = Round.deal(lexicon, new Rules(m.rules.size, m.rules.mode, m.rules.level, m.rules.extra));
+  online.link.send({ t: 'start', rules: m.rules, scoring: m.scoring, faces: next.board.faces });
+};
+$('inviteButton').onclick = async () => {
+  const url = `${location.origin}${location.pathname}#room-${online.code}`, button = $('inviteButton');
+  try {
+    if (navigator.share) { await navigator.share({ title: NAME, text: `Play ${NAME} with me. Room ${online.code}:`, url }); return; }
+    await navigator.clipboard.writeText(url);
+    button.textContent = 'Link copied';
+  } catch (e) { if (e.name !== 'AbortError') button.textContent = url; }
+  setTimeout(() => { button.textContent = 'Send the invitation'; }, 4000);
+};
+
+function fillStandings() {
+  const m = online.room, host = m.host === m.you, ready = m.phase === 'results';
+  $('standingsTitle').textContent = 'Time!';
+  $('standingsNote').textContent = ready ? '' : 'Collecting everyone’s words…';
+  for (const id of ['standingsTable', 'everyWord', 'nobody']) $(id).replaceChildren();
+  $('everyTitle').hidden = $('nobodyTitle').hidden = $('againButton').hidden = !ready;
+  if (!ready) return;
+  const { table, words, missed } = standings(round, m.players, m.scoring), winners = table.filter(p => p.won), name = id => m.players.find(p => p.id === id).name;
+  $('standingsTitle').textContent = !winners.length ? 'Nobody scored' : winners.length > 1 ? `A tie: ${winners.map(p => p.name).join(' and ')}!` : winners[0].id === m.you ? 'You won!' : `${winners[0].name} won!`;
+  $('standingsTable').replaceChildren(...table.map(p => { const row = el('div', undefined, p.won ? 'won' : ''); row.append(el('span', table.findIndex(o => o.score === p.score) + 1), el('b', nameOf(p)), el('small', count(p.count, 'word')), el('span', p.score, 'points')); return row; }));
+  const everyone = m.players.length > 1;
+  $('everyWord').replaceChildren(...words.map(w => { const row = el('div'); row.append(el('b', w.text), el('small', everyone && w.by.length === m.players.length ? 'everyone' : w.by.map(name).join(', ')), el('span', w.points)); return row; }));
+  $('everyTitle').textContent = words.length ? `${count(words.length, 'word')} found` : 'No words found';
+  missed.sort((a, b) => lexicon.text(b).length - lexicon.text(a).length);
+  $('nobodyTitle').textContent = `${missed.length} that nobody found${missed.length > 40 ? ', the longest' : ''}`;
+  $('nobody').textContent = missed.slice(0, 40).map(id => lexicon.text(id)).join(', ');
+  $('againButton').disabled = !host;
+  $('againButton').textContent = host ? 'Play again' : `Waiting for ${m.players.find(p => p.id === m.host)?.name ?? 'the host'}…`;
+}
+$('againButton').onclick = () => online?.link.send({ t: 'again' });
+
 // ---- Keys, for an iPad or a computer ------------------------------------------------------------------------------------------------------
 
 document.addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey || e.target.matches('input')) return;
-  if (card) { if (e.key === 'Escape' && !['time', 'setup'].includes(card)) close(); return; }
+  if (card) { if (e.key === 'Escape' && !['time', 'setup', 'lobby', 'count', 'standings'].includes(card)) close(); return; }
   if (/^[a-z]$/i.test(e.key)) board.type(e.key);
   else if (e.key === 'Enter' && board.typed) board.enter();
   else if (e.key === 'Backspace') board.backspace();
@@ -737,6 +1066,7 @@ document.addEventListener('keydown', e => {
 
 // Leaving the page pauses the game and saves it.
 document.addEventListener('visibilitychange', () => {
+  if (online) { if (document.hidden) keep(); else online.link.check(true); return; }
   if (document.hidden) { recordFinal(); if (phase === 'playing' && !card) $('pauseButton').onclick(); else keep(); }
 });
 addEventListener('pagehide', () => { recordFinal(); keep(); });
@@ -748,6 +1078,7 @@ function resume(game) {
   const r = Round.restore(lexicon, game);
   if (!r) { settings.game = null; return false; }
   round = r;
+  settings.bonus ??= r.bonusEarned;      // the first time with this version, start with the bonus this game has earned
   timed = !!game.timed;
   left = Number.isFinite(game.left) ? clamp(game.left, 0, ROUND) : ROUND;
   extensions = game.extensions || 0;
@@ -782,6 +1113,9 @@ async function load() {
     note.textContent = '';
     $('playButton').disabled = false;
     if (settings.game && !round && !resume(settings.game)) openSetup();
+    if (invited && roomsAt()) openFriends(invited);
+    else if (settings.room && roomsAt() && Date.now() - settings.room.at < 3600000) enterRoom(settings.room.code, false);
+    invited = '';
   } catch {
     const retry = el('button', 'Try again');
     retry.onclick = load;
@@ -791,7 +1125,7 @@ async function load() {
 }
 
 // The address can reach the page a moment after it starts.
-addEventListener('hashchange', () => { if (!round && !settings.game && useSpare()) { if (lexicon) { if (!resume(settings.game)) openSetup(); } else openPause('Welcome back', 'Opening your game…', false); } });
+addEventListener('hashchange', () => { readInvitation(); if (invited && lexicon && roomsAt() && !online) { openFriends(invited); invited = ''; return; } if (!round && !settings.game && useSpare()) { if (lexicon) { if (!resume(settings.game)) openSetup(); } else openPause('Welcome back', 'Opening your game…', false); } });
 
 showSize();
 board.setUpright(settings.upright);
@@ -800,5 +1134,5 @@ inform(null);
 update();
 if (settings.game) openPause('Welcome back', 'Opening your game…', false); else openSetup();
 load();
-if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') window.game = { board, settings, begin, advance, get round() { return round; }, get phase() { return phase; }, get card() { return card; }, get lexicon() { return lexicon; } };
+if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') window.game = { board, settings, begin, advance, get round() { return round; }, get online() { return online; }, get phase() { return phase; }, get card() { return card; }, get lexicon() { return lexicon; } };
 }
