@@ -9,7 +9,7 @@ const stillness = matchMedia('(prefers-reduced-motion: reduce)');
 
 // ---- What is kept on the phone -----------------------------------------------------------------------------------------
 
-const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', scores: [], game: null, over: 0 };
+const defaults = { mode: 0, level: 0, size: 4, extra: 0, timed: true, big: true, upright: true, sound: true, sort: 'new', listing: false, scores: [], game: null, over: 0 };
 let settings = { ...defaults };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SAVE)) ?? {}); } catch { }
 if (!Array.isArray(settings.scores)) settings.scores = [];
@@ -52,7 +52,7 @@ function keepSpare() {
   try { location.replace('#' + next); } catch { }       // replace, so the Back button is not filled with old boards
 }
 
-let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found';
+let round = null, phase = 'setup', timed = true, left = ROUND, extensions = 0, entry = null, lexicon = null, card = null, sinceKept = 0, list = 'found', browsing = false, fresh = '';
 
 /** Saves everything, with the game in progress. False when the browser refuses, as in some private windows. */
 function keep() {
@@ -86,7 +86,7 @@ stillness.addEventListener('change', () => { board.still = stillness.matches; })
 
 /** Upright, the big board covers the word and definition strips. On its side the phone has room for everything. */
 const sideways = matchMedia('(min-aspect-ratio: 1/1)');
-const covered = () => settings.big && !sideways.matches;
+const covered = () => listing() || settings.big && !sideways.matches;
 function showSize() {
   $('app').classList.toggle('big', settings.big);
   $('growText').textContent = settings.big ? 'Shrink' : 'Grow';
@@ -101,22 +101,19 @@ $('growButton').onclick = () => { settings.big = !settings.big; showSize(); keep
 
 /** Shows one panel, or none. While any is open the clock waits; the letters are covered unless the board matters to it. */
 function open(id) {
-  document.querySelectorAll('.sheet').forEach(s => { s.hidden = s.id !== id; });
+  document.querySelectorAll('.sheet').forEach(s => { if (s.id !== 'words') s.hidden = s.id !== id; });
   card = id ?? null;
   $('veil').hidden = !id;
-  // The Found list shares the screen with the dice instead of covering them. Their letters show only when no timer is on,
-  // because the clock waits and the board could be studied for free.
-  $('veil').classList.toggle('clear', id === 'words');
-  $('app').classList.toggle('listing', id === 'words');
   $('bubble').hidden = true;
   $('app').inert = !!id;
-  board.setHidden(!!id && (id !== 'words' || timed) && (phase === 'playing' || phase === 'timeup'));
+  board.setHidden(!!id && (phase === 'playing' || phase === 'timeup'));
   board.canPlay = !id && phase === 'playing';
   if (id) { $(id).scrollTop = 0; $(id).querySelector('button.main:not(:disabled)')?.focus({ preventScroll: true }); }
+  showList();
 }
 /** Back to the board, or to New game when there is no board yet. */
 const close = () => { document.activeElement?.blur(); if (!round) openSetup(); else open(phase === 'timeup' ? 'time' : null); };
-$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'pick', 'words', 'dictionary', 'help', 'scores', 'result'].includes(card) || card === 'setup' && round) close(); });
+$('veil').addEventListener('click', () => { if (['menu', 'pause', 'hint', 'pick', 'dictionary', 'help', 'scores', 'result'].includes(card) || card === 'setup' && round) close(); });
 
 function chips(box, items, now, pick) {
   box.replaceChildren(...items.map(([value, name]) => {
@@ -228,6 +225,7 @@ function begin(next, useTimer) {
   entry = null;
   phase = 'playing';
   list = 'found';
+  browsing = false;
   board.deal(round.board, true);
   open(null);
   keep();
@@ -330,7 +328,7 @@ function endGame() {
   inform(null);
   open('result');
 }
-$('browseButton').onclick = () => { list = 'missed'; openWords(); };
+$('browseButton').onclick = () => { list = 'missed'; openList(); };
 
 // ---- Words -------------------------------------------------------------------------------------------------------------------
 
@@ -368,6 +366,7 @@ board.onEnter = (text, path) => {
     board.pop(word.path, `+${word.points}`, big);
     if (verdict === 'bonus') sounds.play('bonus'); else sounds.play('good', clamp(word.text.length - 3, 0, 5));
     explain(word.text);
+    fresh = word.text;
     update();
     keep();
     cheer(before);
@@ -410,13 +409,34 @@ function update() {
   $('bonus').textContent = [r.classicScore !== null ? `Classic: ${r.classicScore}` : r.hintPoints ? `Hints: −${r.hintPoints}` : '', bonusAll ? `Bonus: ${r.bonusFound} of ${bonusAll}` : ''].filter(Boolean).join('   ');
   $('foundNote').textContent = phase === 'ended' ? 'all words' : count(r.found.length, 'word');
   if (!r.hint) board.light([]);
+  showList();
 }
 
-function openWords() {
+/** With the Found list open the game goes on: dice above, words below, until Close. It is kept as a way to play, but looking through a finished game is not. */
+const listing = () => !!round && (browsing || settings.listing && phase !== 'setup');
+function openList() {
   board.clear();
+  if (phase === 'ended') browsing = true; else settings.listing = true;
+  keep();
+  open(null);
+}
+$('wordsButton').onclick = openList;
+$('closeList').onclick = () => { browsing = settings.listing = false; board.clear(); keep(); open(null); };
+
+/** Puts the list on the screen or takes it off. Other panels hide it while they are open. */
+function showList() {
+  const on = listing(), sheet = $('words'), before = sheet.hidden;
+  $('app').classList.toggle('listing', on);
+  sheet.hidden = !on || !!card;
+  if (sheet.hidden) return;
+  fillWords();
+  if (before) sheet.scrollTop = 0;
+}
+
+function fillWords() {
   const r = round, ended = phase === 'ended', tabs = $('listTabs');
   tabs.hidden = !ended;
-  if (ended) chips(tabs, [['found', 'Found'], ['missed', 'Missed'], ['rare', 'Rare']], list, v => { list = v; fillList(); });
+  if (ended) chips(tabs, [['found', 'Found'], ['missed', 'Missed'], ['rare', 'Rare']], list, v => { list = v; fillList(); $('words').scrollTop = 0; });
   const slot = n => Math.min(n, 8), all = {}, got = {};
   for (const id of r.targets) { const n = slot(r.lexicon.text(id).length); all[n] = (all[n] ?? 0) + 1; }
   for (const w of r.found) if (!w.bonus) { const n = slot(w.text.length); got[n] = (got[n] ?? 0) + 1; }
@@ -427,33 +447,37 @@ function openWords() {
     return d;
   }));
   fillList();
-  open('words');
 }
-$('wordsButton').onclick = openWords;
 
 const noteFor = (kind, bonus, revealed) => revealed ? 'shown' : [['', 'name', 'slang', 'curse'][kind], bonus ? 'bonus' : ''].filter(Boolean).join(', ');
 function fillList() {
-  const r = round, ended = phase === 'ended';
+  const r = round, ended = phase === 'ended', sheet = $('words'), at = sheet.scrollTop;
   const mine = list === 'found' || !ended, rows = mine ? r.found.map(w => ({ ...w, note: noteFor(w.kind, w.bonus, w.revealed) })).reverse()
     : [...r.playable].filter(([id]) => !r.have.has(id) && r.targets.has(id) === (list === 'missed')).map(([id, path]) => { const text = r.lexicon.text(id); return { text, path, points: Rules.points(text.length), note: noteFor(r.lexicon.kind(id), false, false) }; })
       .sort((a, b) => b.text.length - a.text.length || (a.text < b.text ? -1 : 1));
   if (mine && settings.sort === 'az') rows.sort((a, b) => a.text < b.text ? -1 : 1);
   $('sortChips').hidden = !mine || rows.length < 2;
-  chips($('sortChips'), [['new', 'Newest first'], ['az', 'A to Z']], settings.sort === 'az' ? 'az' : 'new', v => { settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
-  $('listTitle').textContent = !ended ? 'Your words' : list === 'found' ? `${count(rows.length, 'word')} found` : list === 'rare' ? `${count(rows.length, 'rare word')} missed` : `${count(rows.length, 'word')} missed`;
-  $('listEmpty').textContent = rows.length ? 'Tap a word to see where it was and what it means.' : ended ? 'Nothing here.' : 'Words you find are listed here.';
+  chips($('sortChips'), [['new', 'Newest'], ['az', 'A to Z']], settings.sort === 'az' ? 'az' : 'new', v => { settings.sort = v; keep(); fillList(); $('words').scrollTop = 0; });
+  $('listTitle').textContent = mine ? `${rows.length} found` : list === 'rare' ? `${count(rows.length, 'rare word')} missed` : `${count(rows.length, 'word')} missed`;
+  $('listEmpty').textContent = rows.length ? 'Tap a word to see where it was and what it means.' : ended ? 'Nothing here.' : 'Keep playing. Words you find are listed here.';
   const box = $('wordList');
   box.replaceChildren();
   // A 10 × 10 board can hold thousands of words, so they are added as the list is scrolled.
   const more = () => {
     for (const w of rows.splice(0, 120)) {
-      const b = el('button');
+      const b = el('button', undefined, w.text === fresh ? 'fresh' : '');
       b.append(el('b', w.text), el('small', w.note), el('span', w.points));
-      b.onclick = () => { open(null); board.showTrace(w.path); explain(w.text, w.path); };
+      b.onclick = () => { board.clear(); board.showTrace(w.path); explain(w.text, w.path); };
       box.append(b);
     }
   };
   more();
+  // A new word is brought into sight. Otherwise the list stays where it was.
+  const isNew = fresh && mine;
+  while (rows.length && (isNew ? !box.querySelector('.fresh') : sheet.scrollHeight < at + sheet.clientHeight)) more();
+  const row = isNew && box.querySelector('.fresh');
+  sheet.scrollTop = !row ? at : settings.sort === 'az' ? sheet.scrollTop + row.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.clientHeight * 0.6 : 0;
+  fresh = '';
   $('words').onscroll = () => { const s = $('words'); if (rows.length && s.scrollTop + s.clientHeight > s.scrollHeight - 600) more(); };
 }
 

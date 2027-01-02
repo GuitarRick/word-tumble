@@ -130,23 +130,14 @@ a { color: var(--accent); font-weight: 600; padding: 10px 0; }
 #lengths div { flex: 1; text-align: center; font-size: 13px; line-height: 1.2; }
 #lengths i { display: block; height: 7px; border-radius: 4px; margin-bottom: 3px; background: linear-gradient(90deg, var(--second) var(--p), color-mix(in srgb, var(--text) 18%, transparent) var(--p)); }
 #listTabs { margin-top: 8px; }
-#listTools { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
-#listTools .note { margin: 0; flex: 1; line-height: 1.25; }
-#sortChips { flex: none; flex-wrap: nowrap; }
-/* The Found list takes the bottom of the screen and the dice get everything above it */
+#sortChips { flex: none; flex-wrap: nowrap; gap: 5px; margin-left: auto; }
+#sortChips button { padding: 6px 10px; }
+#words h2 { font-size: 20px; }
 #wordList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
 #wordList button { gap: 6px; padding: 4px 6px; }
 #wordList b { font-size: 16px; line-height: 1.15; overflow-wrap: anywhere; }
 #wordList small { font-size: 13px; }
 #wordList span { min-width: 16px; }
-#veil.clear { background: none; }
-@media (max-aspect-ratio: 9999/10000) {
-  #app, #sheets { --list: max(42%, 100% - min(100vw, 620px) - 16px); }
-  #words { height: var(--list); max-height: none; }
-  #app.listing { bottom: var(--list); margin-bottom: 0; padding-bottom: 6px; grid-template-rows: minmax(0, 1fr); }
-  #app.listing > :not(#board) { display: none; }
-  #app.listing #board { grid-area: 1 / 1; }
-}
 #scoreList { display: grid; gap: 2px; }
 #scoreList div { display: grid; grid-template-columns: 26px 54px minmax(0, 1fr) auto; align-items: baseline; gap: 8px; padding: 7px 0; border-bottom: 1px solid color-mix(in srgb, var(--text) 14%, transparent); }
 #scoreList b { font-size: 22px; color: var(--accent); }
@@ -181,7 +172,27 @@ pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-
   #sheets { justify-content: flex-end; }
   .sheet { max-width: 54%; }
   .sheet.small { max-width: 360px; margin: 0 auto; }
-  #words { max-width: max(300px, 46%); }
 }
 @media (min-aspect-ratio: 1/1) and (max-height: 400px) { #info span { -webkit-line-clamp: 3; } }
 @media (prefers-reduced-motion: reduce) { .sheet { animation: none !important; } #tube i { transition: none; } }
+/* Playing with the Found list open: a slim score row, the dice, and the list */
+#app.listing :is(header, #wordRow, #info, #foot, #sizeButton, #modeButton, #levelButton, #rank, #bonus) { display: none; }
+#app.listing #status { padding: 5px 9px; }
+#app.listing #status nav { display: contents; }
+#app.listing #status { grid-template-columns: auto auto minmax(0, 1fr) auto; }
+#app.listing #clock { width: 50px; height: 50px; font-size: 15px; }
+#app.listing #live:not(:empty) { display: grid; font-size: 22px; }
+#app.listing #live.long { font-size: 15px; } #app.listing #live.said { font-size: 14px; }
+#words { padding-top: 10px; } #words .top { top: -10px; }
+#wordList .fresh { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+@media (max-aspect-ratio: 9999/10000) {
+  #app, #sheets { --list: max(34%, 100% - min(100vw, 620px) - 84px); }
+  #words { height: var(--list); max-height: none; }
+  #app.listing { bottom: var(--list); margin-bottom: 0; padding-bottom: 6px; grid-template-rows: auto minmax(0, 1fr); gap: 6px; }
+  #app.listing #status { grid-area: 1 / 1; }
+  #app.listing :is(#board, #bubble) { grid-area: 2 / 1; }
+}
+@media (min-aspect-ratio: 1/1) {
+  #words { max-width: max(300px, 46%); height: calc(100% - 78px); max-height: none; }
+  #app.listing #bubble { grid-area: 1 / 1 / -1 / 2; }
+}
