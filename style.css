@@ -188,7 +188,7 @@ pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-
 #app.listing #clock { width: 50px; height: 50px; font-size: 15px; }
 #app.listing #live:not(:empty) { display: grid; font-size: 22px; }
 #app.listing #live.long { font-size: 15px; } #app.listing #live.said { font-size: 14px; }
-#words { padding-top: 10px; } #words .top { top: -10px; }
+#words { padding-top: 0; } #words .top { top: 0; padding-top: 10px; }
 #wordList .fresh { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 @media (max-aspect-ratio: 9999/10000) {
   #app, #sheets { --list: max(34%, 100% - min(100vw, 620px) - 84px); }
@@ -257,3 +257,6 @@ pre { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-
 @media (prefers-reduced-motion: reduce) { #coach div, .diceRow canvas { animation: none !important; } }
 /* A phone on its side: the cost of a hint must show without scrolling */
 @media (max-height: 420px) { .sheet.small { max-width: 540px; max-height: 98%; padding: 10px 16px 12px; } .sheet.small h2 { font-size: 22px; } #hintAbout { font-size: 15px; line-height: 1.25; } #hint p { margin-top: 4px; } #hintAsk { margin-top: 8px; } #hintCost { font-size: 18px; margin-top: 6px !important; } .sheet.small .actions { margin-top: 8px; } }
+/* The length bars stay under the title row while the words scroll */
+#lengths { position: sticky; top: var(--head, 54px); z-index: 1; margin: 0; padding: 6px 0; background: var(--card); }
+@media (max-height: 590px) { #lengths :is(br, small) { display: none; } #lengths b::after { content: ' '; } #lengths { padding: 3px 0 4px; } #lengths button { padding: 4px 2px; white-space: pre; } #words .top { padding: 5px 0 0; } #words .top button { padding-block: 5px; min-height: 36px; } }

@@ -518,6 +518,10 @@ function showList() {
   if (before) sheet.scrollTop = 0;
 }
 
+/** How much of the list's top stays put while the words scroll: the title row and the length bars. */
+const pinned = () => $('words').querySelector('.top').offsetHeight + $('lengths').offsetHeight;
+new ResizeObserver(() => $('words').style.setProperty('--head', $('words').querySelector('.top').offsetHeight + 'px')).observe($('words').querySelector('.top'));
+
 function fillWords() {
   const r = round, ended = phase === 'ended', tabs = $('listTabs');
   tabs.hidden = !ended;
@@ -531,7 +535,7 @@ function fillWords() {
     d.setAttribute('aria-label', `${n === 8 ? '8 or more' : n} letters, ${to} left. Get a hint`);
     d.onclick = () => openHint(n);
     bar.style.setProperty('--p', (all[n] ? (got[n] ?? 0) / all[n] * 100 : 0) + '%');
-    d.append(bar, el('b', n === 8 ? '8+' : n), el('br'), `${to} left`);
+    d.append(bar, el('b', n === 8 ? '8+' : n), el('br'), el('span', `${to}`), el('small', ' left'));
     return d;
   }));
   fillList();
@@ -572,13 +576,13 @@ function fillList() {
     const place = az ? rows.length + box.children.length : 0;
     while (az && rows.length && [...box.children].every(b => b.firstChild.textContent < typed)) more();
     const to = place && [...box.children].find(b => b.firstChild.textContent >= typed);
-    sheet.scrollTop = az ? to ? sheet.scrollTop + to.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.querySelector('.top').offsetHeight - 4 : sheet.scrollHeight : Math.max(0, sheet.scrollTop + box.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.querySelector('.top').offsetHeight - 4);
+    sheet.scrollTop = az ? to ? sheet.scrollTop + to.getBoundingClientRect().top - sheet.getBoundingClientRect().top - pinned() - 4 : sheet.scrollHeight : Math.max(0, sheet.scrollTop + box.getBoundingClientRect().top - sheet.getBoundingClientRect().top - pinned() - 4);
     watch();
     return;
   }
   while (rows.length && (isNew ? !box.querySelector('.fresh') : sheet.scrollHeight < at + sheet.clientHeight)) more();
   const row = isNew && box.querySelector('.fresh');
-  sheet.scrollTop = !row ? at : settings.sort === 'az' ? sheet.scrollTop + row.getBoundingClientRect().top - sheet.getBoundingClientRect().top - sheet.clientHeight * 0.6 : 0;
+  sheet.scrollTop = !row ? at : settings.sort === 'az' ? sheet.scrollTop + row.getBoundingClientRect().top - sheet.getBoundingClientRect().top - pinned() - (sheet.clientHeight - pinned()) * 0.35 : 0;
   fresh = '';
   watch();
   function watch() { sheet.onscroll = () => { if (rows.length && sheet.scrollTop + sheet.clientHeight > sheet.scrollHeight - 600) more(); }; }
